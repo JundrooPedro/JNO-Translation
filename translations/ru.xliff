@@ -12940,9 +12940,9 @@ Uses electricity.</source>
         <target state="final">Ретроград</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Flight.ManeuverNode.CurrentPeriod" maxwidth="182" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:182:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
+      <trans-unit id="Flight.ManeuverNode.CurrentPeriod" maxwidth="182" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:182:1,font-family:Primary,font-size:14" xml:space="preserve" approved="yes">
         <source>Current Period</source>
-        <target state="translated">Текущий Виток</target>
+        <target state="final">Текущий Виток</target>
         <note from="developer">Fits 182px at 14px. orbital period spinner value</note>
       </trans-unit>
       <trans-unit id="Flight.ManeuverNode.Error" extradata="font=Primary" xml:space="preserve" approved="yes">
@@ -12950,14 +12950,14 @@ Uses electricity.</source>
         <target state="final">Ошибка</target>
         <note from="developer">error placeholder</note>
       </trans-unit>
-      <trans-unit id="Flight.ManeuverNode.FuturePeriodFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
+      <trans-unit id="Flight.ManeuverNode.FuturePeriodFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="yes">
         <source>Future Period: {0}</source>
-        <target state="translated">Будущий Виток: {0}</target>
+        <target state="final">Будущий Виток: {0}</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Flight.ManeuverNode.NextPeriod" maxwidth="182" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:182:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
+      <trans-unit id="Flight.ManeuverNode.NextPeriod" maxwidth="182" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:182:1,font-family:Primary,font-size:14" xml:space="preserve" approved="yes">
         <source>Next Period</source>
-        <target state="translated">Следующий Виток</target>
+        <target state="final">Следующий Виток</target>
         <note from="developer">Fits 182px at 14px. orbital period spinner value</note>
       </trans-unit>
       <trans-unit id="Flight.ManeuverNode.OrbitalPeriodTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="yes">
@@ -13140,14 +13140,14 @@ Uses electricity.</source>
         <target state="final">Вы ещё не открыли карту. Её можно открыть в Техно-Древе.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Flight.NavSphere.IndicatorType.AntiNormal" extradata="font=Primary" xml:space="preserve" approved="no">
+      <trans-unit id="Flight.NavSphere.IndicatorType.AntiNormal" extradata="font=Primary" xml:space="preserve" approved="yes">
         <source>Anti Normal</source>
-        <target state="translated">Против Нормали</target>
+        <target state="final">Против Нормали</target>
         <note from="developer">nav sphere indicator name</note>
       </trans-unit>
-      <trans-unit id="Flight.NavSphere.IndicatorType.AntiTarget" extradata="font=Primary" xml:space="preserve" approved="no">
+      <trans-unit id="Flight.NavSphere.IndicatorType.AntiTarget" extradata="font=Primary" xml:space="preserve" approved="yes">
         <source>Anti Target</source>
-        <target state="translated">От Цели</target>
+        <target state="final">От Цели</target>
         <note from="developer">nav sphere indicator name</note>
       </trans-unit>
       <trans-unit id="Flight.NavSphere.IndicatorType.Down" extradata="font=Primary" xml:space="preserve" approved="yes">
@@ -13200,14 +13200,14 @@ Uses electricity.</source>
         <target state="final">Вверх</target>
         <note from="developer">nav sphere indicator name</note>
       </trans-unit>
-      <trans-unit id="Flight.NavSphere.IndicatorType.VelocityPrograde" extradata="font=Primary" xml:space="preserve" approved="no">
+      <trans-unit id="Flight.NavSphere.IndicatorType.VelocityPrograde" extradata="font=Primary" xml:space="preserve" approved="yes">
         <source>Velocity Prograde</source>
-        <target state="translated">По Движению</target>
+        <target state="final">По Движению</target>
         <note from="developer">nav sphere indicator name</note>
       </trans-unit>
-      <trans-unit id="Flight.NavSphere.IndicatorType.VelocityRetrograde" extradata="font=Primary" xml:space="preserve" approved="no">
+      <trans-unit id="Flight.NavSphere.IndicatorType.VelocityRetrograde" extradata="font=Primary" xml:space="preserve" approved="yes">
         <source>Velocity Retrograde</source>
-        <target state="translated">Против Движения</target>
+        <target state="final">Против Движения</target>
         <note from="developer">nav sphere indicator name</note>
       </trans-unit>
       <trans-unit id="Flight.NavSphere.IndicatorType.West" extradata="font=Primary" xml:space="preserve" approved="yes">
@@ -16275,9 +16275,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="final">Орбита — Ориентация по Планете</target>
         <note from="developer">camera mode name</note>
       </trans-unit>
-      <trans-unit id="Flight.Camera.Mode.OrbitSpaceAligned" extradata="font=Primary" xml:space="preserve" approved="no">
+      <trans-unit id="Flight.Camera.Mode.OrbitSpaceAligned" extradata="font=Primary" xml:space="preserve" approved="yes">
         <source>Orbit - Space Aligned</source>
-        <target state="translated">Орбита — Ориентация по Космосу</target>
+        <target state="final">Орбита — Ориентация по Космосу</target>
         <note from="developer">camera mode name</note>
       </trans-unit>
       <trans-unit id="Flight.Camera.Mode.OrbitViewAutoSwitch" extradata="font=Primary" xml:space="preserve" approved="yes">
@@ -16310,14 +16310,14 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="final">ИПК (Индикатор Положения Крафта)</target>
         <note from="developer">camera reference plane name</note>
       </trans-unit>
-      <trans-unit id="Flight.Camera.ReferencePlane.PlanetPositionNormal" extradata="font=Primary" xml:space="preserve" approved="no">
+      <trans-unit id="Flight.Camera.ReferencePlane.PlanetPositionNormal" extradata="font=Primary" xml:space="preserve" approved="yes">
         <source>Planet Aligned</source>
-        <target state="translated">Ориентация по Планете</target>
+        <target state="final">Ориентация по Планете</target>
         <note from="developer">camera reference plane name</note>
       </trans-unit>
-      <trans-unit id="Flight.Camera.ReferencePlane.SolarSystem" extradata="font=Primary" xml:space="preserve" approved="no">
+      <trans-unit id="Flight.Camera.ReferencePlane.SolarSystem" extradata="font=Primary" xml:space="preserve" approved="yes">
         <source>Space Aligned</source>
-        <target state="translated">Ориентация По Космосу</target>
+        <target state="final">Ориентация По Космосу</target>
         <note from="developer">camera reference plane name</note>
       </trans-unit>
       <trans-unit id="Flight.Camera.ReferencePlane.Target" extradata="font=Primary" xml:space="preserve" approved="yes">
@@ -16325,9 +16325,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="final">Цель</target>
         <note from="developer">camera reference plane name</note>
       </trans-unit>
-      <trans-unit id="Flight.Camera.SpaceAligned" extradata="font=Primary" xml:space="preserve" approved="no">
+      <trans-unit id="Flight.Camera.SpaceAligned" extradata="font=Primary" xml:space="preserve" approved="yes">
         <source>Space Aligned</source>
-        <target state="translated">Ориентация По Космосу</target>
+        <target state="final">Ориентация По Космосу</target>
         <note from="developer">camera mode name</note>
       </trans-unit>
       <trans-unit id="Flight.Camera.ThirdPerson" extradata="font=Primary" xml:space="preserve" approved="yes">
@@ -16585,9 +16585,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="final">Трос {0} до {1:0.0} м</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Flight.Eva.TetherExtended" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
+      <trans-unit id="Flight.Eva.TetherExtended" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="yes">
         <source>extended</source>
-        <target state="translated">размотан</target>
+        <target state="final">размотан</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Flight.Eva.TetherMaxLengthFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="yes">
@@ -17945,14 +17945,14 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="final">Открыть НАВИСФЕРУ (авиагоризонт).</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Flight.NavPanel.LockAntiNormal" extradata="font=Primary" xml:space="preserve" approved="no">
+      <trans-unit id="Flight.NavPanel.LockAntiNormal" extradata="font=Primary" xml:space="preserve" approved="yes">
         <source>Lock Anti-Normal</source>
-        <target state="translated">Напр. Против Нормали</target>
+        <target state="final">Напр. Против Нормали</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Flight.NavPanel.LockAntiTarget" extradata="font=Primary" xml:space="preserve" approved="no">
+      <trans-unit id="Flight.NavPanel.LockAntiTarget" extradata="font=Primary" xml:space="preserve" approved="yes">
         <source>Lock Anti-Target</source>
-        <target state="translated">Напр. от Цели</target>
+        <target state="final">Напр. от Цели</target>
         <note from="developer">property label</note>
       </trans-unit>
       <trans-unit id="Flight.NavPanel.LockDown" extradata="font=Primary" xml:space="preserve" approved="yes">
@@ -17975,9 +17975,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="final">Напр. на Текущий Курс</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Flight.NavPanel.LockManeuver" extradata="font=Primary" xml:space="preserve" approved="no">
+      <trans-unit id="Flight.NavPanel.LockManeuver" extradata="font=Primary" xml:space="preserve" approved="yes">
         <source>Lock Maneuver</source>
-        <target state="translated">Напр. по Манёвру</target>
+        <target state="final">Напр. по Манёвру</target>
         <note from="developer">property label</note>
       </trans-unit>
       <trans-unit id="Flight.NavPanel.LockNormal" extradata="font=Primary" xml:space="preserve" approved="yes">
@@ -17990,9 +17990,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="final">Напр. на Север</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Flight.NavPanel.LockPrograde" extradata="font=Primary" xml:space="preserve" approved="no">
+      <trans-unit id="Flight.NavPanel.LockPrograde" extradata="font=Primary" xml:space="preserve" approved="yes">
         <source>Lock Velocity Prograde</source>
-        <target state="translated">Направить по Движению</target>
+        <target state="final">Направить по Движению</target>
         <note from="developer">property label</note>
       </trans-unit>
       <trans-unit id="Flight.NavPanel.LockRadialIn" extradata="font=Primary" xml:space="preserve" approved="yes">
@@ -18005,9 +18005,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="final">Напр. Радиально Наружу</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Flight.NavPanel.LockRetrograde" extradata="font=Primary" xml:space="preserve" approved="no">
+      <trans-unit id="Flight.NavPanel.LockRetrograde" extradata="font=Primary" xml:space="preserve" approved="yes">
         <source>Lock Velocity Retrograde</source>
-        <target state="translated">Направить против Движения</target>
+        <target state="final">Направить против Движения</target>
         <note from="developer">property label</note>
       </trans-unit>
       <trans-unit id="Flight.NavPanel.LockSouth" extradata="font=Primary" xml:space="preserve" approved="yes">
@@ -18085,14 +18085,14 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="final">Напр. на Цель</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Flight.NavSphere.LockedVelocityPrograde" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
+      <trans-unit id="Flight.NavSphere.LockedVelocityPrograde" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="yes">
         <source>Locked Velocity Prograde</source>
-        <target state="translated">Направлен по Движению</target>
+        <target state="final">Направлен по Движению</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Flight.NavSphere.LockedVelocityRetrograde" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
+      <trans-unit id="Flight.NavSphere.LockedVelocityRetrograde" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="yes">
         <source>Locked Velocity Retrograde</source>
-        <target state="translated">Направлен Против Движения</target>
+        <target state="final">Направлен Против Движения</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Flight.NavSphere.NoTargetSelected" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="yes">
@@ -18115,14 +18115,14 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="final">Не Напр. на Цель</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Flight.NavSphere.UnlockedVelocityPrograde" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
+      <trans-unit id="Flight.NavSphere.UnlockedVelocityPrograde" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="yes">
         <source>Unlocked Velocity Prograde</source>
-        <target state="translated">Не направлен по Движению</target>
+        <target state="final">Не направлен по Движению</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Flight.NavSphere.UnlockedVelocityRetrograde" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
+      <trans-unit id="Flight.NavSphere.UnlockedVelocityRetrograde" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="yes">
         <source>Unlocked Velocity Retrograde</source>
-        <target state="translated">Не направлен против Движения</target>
+        <target state="final">Не направлен против Движения</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Flight.NavSphere.VelocityMode.Orbit.Initial" maxwidth="70" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:70:1,font-family:Primary,font-size:11" xml:space="preserve" approved="yes">
@@ -18656,14 +18656,14 @@ Your craft is on a collision course with the planet and will crash if left unatt
         <target state="final">ПЕРЕКЛЮЧИТЬ FPS</target>
         <note from="developer">Fits 183px at 16px. menu flyout button label</note>
       </trans-unit>
-      <trans-unit id="Flight.TranslationMode.Disabled" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
+      <trans-unit id="Flight.TranslationMode.Disabled" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="yes">
         <source>Translation Mode Disabled</source>
-        <target state="translated">Режим Смещения Отключён</target>
+        <target state="final">Режим Смещения Отключён</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Flight.TranslationMode.Enabled" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
+      <trans-unit id="Flight.TranslationMode.Enabled" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="yes">
         <source>Translation Mode Enabled</source>
-        <target state="translated">Режим Смещения Включён</target>
+        <target state="final">Режим Смещения Включён</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Flight.Tutorial.AutoActivatedStage" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="yes">
@@ -18775,9 +18775,9 @@ Retry this flight, or just undo and exit?</source>
         <target state="final">Нажмите чтобы отцентровать камеру.</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Flight.ViewPanel.RecenterView" extradata="font=Primary" xml:space="preserve" approved="no">
+      <trans-unit id="Flight.ViewPanel.RecenterView" extradata="font=Primary" xml:space="preserve" approved="yes">
         <source>Re-center View on Target</source>
-        <target state="translated">Отцентровать Вид на Цель</target>
+        <target state="final">Отцентровать Вид на Цель</target>
         <note from="developer">property label</note>
       </trans-unit>
       <trans-unit id="Flight.ViewPanel.SearchPlanetsAndCrafts" extradata="font=Primary" xml:space="preserve" approved="yes">
@@ -24383,7 +24383,7 @@ Cubemap - [MapName]: Определён, если для планеты суще
       </trans-unit>
       <trans-unit id="Parts.CommandPodData.AutoPilot.Derivative.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="yes">
         <source>Derivative</source>
-        <target state="final">Дифференциал</target>
+        <target state="final">Дифференциальная</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.CommandPodData.AutoPilot.DescriptionLabel" extradata="font=Primary" xml:space="preserve" approved="yes">
@@ -25949,9 +25949,9 @@ Note: The primary command pod cannot be deleted.</source>
         <target state="final">Лог - {0} #{1}</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.FlightProgramScript.OutOfBattery" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
+      <trans-unit id="Parts.FlightProgramScript.OutOfBattery" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="yes">
         <source>Your vizzy program has run out of juice, charge your batteries for it to resume its program.</source>
-        <target state="translated">Нет доступной энергии для работы Виззи программы! Зарядите аккумуляторы, чтобы программа возобновила работу.</target>
+        <target state="final">Нет доступной энергии для работы Виззи программы! Зарядите аккумуляторы, чтобы программа возобновила работу.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.FlightProgramScript.OutOfBatteryEllipsis" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="yes">
@@ -46958,7 +46958,7 @@ Upgrade to the {0} to fully unlock Vizzy.</source>
       </trans-unit>
       <trans-unit id="Design.PartConnections.AttachPointName.Right" maxwidth="174" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:174:1,font-family:Primary,font-size:16,priority:129" xml:space="preserve" approved="yes">
         <source>Right</source>
-        <target state="final">Правый</target>
+        <target state="final">Правое</target>
       </trans-unit>
       <trans-unit id="Design.PartConnections.AttachPointName.RightSide" maxwidth="174" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:174:1,font-family:Primary,font-size:16,priority:129" xml:space="preserve" approved="yes">
         <source>Right Side</source>
