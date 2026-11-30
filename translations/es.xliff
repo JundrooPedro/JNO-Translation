@@ -319,7 +319,7 @@
       </trans-unit>
       <trans-unit id="Career.Contracts.TrackedLaunch.WrongCraft" maxwidth="90" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:90:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Wrong Craft</source>
-        <target state="needs-translation">Vehiculo Incorrecto</target>
+        <target state="translated">Nave Incorrecta</target>
         <note from="developer">Fits 90px at 16px. display value</note>
       </trans-unit>
       <trans-unit id="Career.Contracts.TrackSpawnedCraft.Destroyed" maxwidth="90" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:90:1,font-family:Primary,font-size:16" xml:space="preserve" approved="yes">
@@ -9768,7 +9768,7 @@
       </trans-unit>
       <trans-unit id="CategoryNode.LandingLegs" maxwidth="276" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:276:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Landing Legs</source>
-        <target state="translated">Tramos de aterrizaje</target>
+        <target state="translated">Patas de aterrizaje</target>
         <note from="developer">Fits 276px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="CategoryNode.None" maxwidth="276" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:276:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -10408,52 +10408,64 @@ Rotate Speed</source>
         <target state="translated">Ruta de Archivo</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Common.Details.ModifiedDate" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Common.Details.ModifiedDate" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Modified Date</source>
+        <target state="translated">Fecha de modificación</target>
         <note from="developer">Fits 200px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Common.Details.Version" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Common.Details.Version" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Version</source>
+        <target state="translated">Versión</target>
         <note from="developer">Fits 200px at 16px. planet studio inspector property label</note>
       </trans-unit>
-      <trans-unit id="Common.Details.Warnings" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Common.Details.Warnings" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Warnings</source>
+        <target state="translated">Advertencias</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Common.No" maxwidth="130" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:130:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="Common.No" maxwidth="130" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:130:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>No</source>
+        <target state="translated">No</target>
         <note from="developer">Fits 130px at 14px. common short label</note>
       </trans-unit>
-      <trans-unit id="Common.None" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Common.None" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>None</source>
+        <target state="translated">Ninguna</target>
         <note from="developer">Fits 98px at 16px. common short label</note>
       </trans-unit>
-      <trans-unit id="Common.NotAvailable" maxwidth="90" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:90:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Common.NotAvailable" maxwidth="90" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:90:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>N/A</source>
+        <target state="translated">N/A</target>
         <note from="developer">Fits 90px at 16px. common short label</note>
       </trans-unit>
-      <trans-unit id="Common.NotFound" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Common.NotFound" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>NOT FOUND</source>
+        <target state="translated">No Encontrado</target>
         <note from="developer">Fits 200px at 16px. common short label</note>
       </trans-unit>
-      <trans-unit id="Common.TruncatedMessage" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Common.TruncatedMessage" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>&lt;&lt;Truncated&gt;&gt;</source>
+        <target state="translated">&lt;&lt;Truncado&gt;&gt;</target>
         <note from="developer">fallback when long message text is auto-truncated</note>
       </trans-unit>
-      <trans-unit id="Common.Unbound" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Common.Unbound" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Unbound</source>
+        <target state="translated">Libre</target>
         <note from="developer">substituted for an input binding name when no binding is set; appears in tooltips and on-screen instructions where {input:...} tokens are unresolved</note>
       </trans-unit>
-      <trans-unit id="Common.Unknown" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Common.Unknown" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Unknown</source>
+        <target state="translated">Desconocido</target>
         <note from="developer">Fits 98px at 16px. common short label</note>
       </trans-unit>
-      <trans-unit id="Common.Unlimited" maxwidth="130" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:130:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="Common.Unlimited" maxwidth="130" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:130:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Unlimited</source>
+        <target state="translated">Ilimitado</target>
         <note from="developer">Fits 130px at 14px. common short label</note>
       </trans-unit>
-      <trans-unit id="Common.Yes" maxwidth="130" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:130:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="Common.Yes" maxwidth="130" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:130:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Yes</source>
+        <target state="translated">Sí</target>
         <note from="developer">Fits 130px at 14px. common short label</note>
       </trans-unit>
       <trans-unit id="Design.CameraControls.Message" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
@@ -10767,7 +10779,7 @@ You will be able to access it from the part list under the Subassemblies categor
       </trans-unit>
       <trans-unit id="Design.PartList.SubAssemblyLoadError" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>One or more sub-assemblies could not be loaded.</source>
-        <target state="translated">Uno o más subensamblajes no podían cargarse.</target>
+        <target state="translated">Uno o más subensamblajes no pudieron cargarse.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.PartManipulationMode.None" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
@@ -15007,76 +15019,94 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="translated">EJECUTAR</target>
         <note from="developer">Fits 100px at 16px. common short label</note>
       </trans-unit>
-      <trans-unit id="Dialog.Apply" maxwidth="157" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:157:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Dialog.Apply" maxwidth="157" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:157:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Apply</source>
+        <target state="translated">Aplicar</target>
         <note from="developer">Fits 157px at 16px. medium button label</note>
       </trans-unit>
-      <trans-unit id="Dialog.Cancel" maxwidth="157" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:157:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Dialog.Cancel" maxwidth="157" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:157:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>CANCEL</source>
+        <target state="translated">CANCELAR</target>
         <note from="developer">Fits 157px at 16px. medium button label</note>
       </trans-unit>
-      <trans-unit id="Dialog.Cancel.Short" maxwidth="105" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:105:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Dialog.Cancel.Short" maxwidth="105" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:105:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>CANCEL</source>
+        <target state="translated">CANCELAR</target>
         <note from="developer">Fits 105px at 16px. short cancel for tight 3-button rows</note>
       </trans-unit>
-      <trans-unit id="Dialog.Clone" maxwidth="157" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:157:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Dialog.Clone" maxwidth="157" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:157:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Clone</source>
+        <target state="translated">Clonar</target>
         <note from="developer">Fits 157px at 16px. medium button label</note>
       </trans-unit>
-      <trans-unit id="Dialog.Close" maxwidth="150" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:150:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Dialog.Close" maxwidth="150" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:150:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>CLOSE</source>
+        <target state="translated">CERRAR</target>
         <note from="developer">Fits 150px at 16px. common short label</note>
       </trans-unit>
-      <trans-unit id="Dialog.Close.Header" maxwidth="154" size-unit="pixel" extradata="px=derived;font=Header" weblate-flags="max-size:154:1,font-family:Header,font-size:16" xml:space="preserve">
+      <trans-unit id="Dialog.Close.Header" maxwidth="154" size-unit="pixel" extradata="px=derived;font=Header" weblate-flags="max-size:154:1,font-family:Header,font-size:16" xml:space="preserve" approved="no">
         <source>CLOSE</source>
+        <target state="translated">CERRAR</target>
         <note from="developer">Fits 154px at 16px. close label on the purchase card (header font)</note>
       </trans-unit>
-      <trans-unit id="Dialog.Continue" maxwidth="157" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:157:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Dialog.Continue" maxwidth="157" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:157:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>CONTINUE</source>
+        <target state="translated">CONTINUAR</target>
         <note from="developer">Fits 157px at 16px. medium button label</note>
       </trans-unit>
-      <trans-unit id="Dialog.Create" maxwidth="157" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:157:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Dialog.Create" maxwidth="157" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:157:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Create</source>
+        <target state="translated">Crear</target>
         <note from="developer">Fits 157px at 16px. medium button label</note>
       </trans-unit>
-      <trans-unit id="Dialog.Delete" maxwidth="150" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:150:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Dialog.Delete" maxwidth="150" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:150:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>DELETE</source>
+        <target state="translated">ELIMINAR</target>
         <note from="developer">Fits 150px at 16px. common short label</note>
       </trans-unit>
-      <trans-unit id="Dialog.Discard" maxwidth="157" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:157:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Dialog.Discard" maxwidth="157" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:157:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Discard</source>
+        <target state="translated">Descartar</target>
         <note from="developer">Fits 157px at 16px. medium button label</note>
       </trans-unit>
-      <trans-unit id="Dialog.FileNamePlaceholder" maxwidth="320" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:320:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Dialog.FileNamePlaceholder" maxwidth="320" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:320:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>FILE NAME</source>
+        <target state="translated">NOMBRE DE ARCHIVO</target>
         <note from="developer">Fits 320px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Dialog.FileNamePrompt" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Dialog.FileNamePrompt" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>File Name</source>
+        <target state="translated">Nombre De Archivo</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Dialog.Load" maxwidth="157" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:157:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Dialog.Load" maxwidth="157" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:157:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Load</source>
+        <target state="translated">Cargar</target>
         <note from="developer">Fits 157px at 16px. medium button label</note>
       </trans-unit>
-      <trans-unit id="Dialog.Okay" maxwidth="105" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:105:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Dialog.Okay" maxwidth="105" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:105:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>OKAY</source>
+        <target state="translated">OKEY</target>
         <note from="developer">Fits 105px at 16px. common short label</note>
       </trans-unit>
-      <trans-unit id="Dialog.Overwrite" maxwidth="157" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:157:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Dialog.Overwrite" maxwidth="157" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:157:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>OVERWRITE</source>
+        <target state="translated">SOBRESCRIBIR</target>
         <note from="developer">Fits 157px at 16px. medium button label</note>
       </trans-unit>
-      <trans-unit id="Dialog.Save" maxwidth="157" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:157:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Dialog.Save" maxwidth="157" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:157:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>SAVE</source>
+        <target state="translated">GUARDAR</target>
         <note from="developer">Fits 157px at 16px. medium button label</note>
       </trans-unit>
-      <trans-unit id="Dialog.SearchPlaceholder" maxwidth="202" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:202:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Dialog.SearchPlaceholder" maxwidth="202" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:202:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Search…</source>
+        <target state="translated">Buscar…</target>
         <note from="developer">Fits 202px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Dialog.Select" maxwidth="157" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:157:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Dialog.Select" maxwidth="157" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:157:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Select</source>
+        <target state="translated">Seleccionar</target>
         <note from="developer">Fits 157px at 16px. medium button label</note>
       </trans-unit>
       <trans-unit id="Flight.ActivationPanel.DefaultGroupName" maxwidth="148" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:148:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
@@ -17445,60 +17475,74 @@ Retry this flight, or just undo and exit?</source>
         <target state="translated">Ver contratos activos</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Fuel.Ar.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Fuel.Ar.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Argon</source>
+        <target state="translated">Argón</target>
         <note from="developer">Fits 98px at 16px. fuel name</note>
       </trans-unit>
-      <trans-unit id="Fuel.Ar.Description" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Fuel.Ar.Description" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Argon for ion engines, a cheaper stand-in for xenon at the cost of slightly lower efficiency. Where an atmosphere carries it at all it tends to be sparse, so gathering a useful amount takes a dedicated scoop and some patience.</source>
+        <target state="translated">Argón para motores iónicos, un sustituto más barato del xenón a cambio de una eficiencia ligeramente menor. Donde hay atmósfera que lo contenga, suele ser escaso, por lo que reunir una cantidad útil requiere un colector dedicado y algo de paciencia.</target>
         <note from="developer">fuel description</note>
       </trans-unit>
-      <trans-unit id="Fuel.Battery.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Fuel.Battery.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Battery</source>
+        <target state="translated">Batería</target>
         <note from="developer">Fits 98px at 16px. fuel name</note>
       </trans-unit>
-      <trans-unit id="Fuel.Battery.Description" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Fuel.Battery.Description" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Battery is used to power many components of a craft, and unlike fuel, it can be regenerated.</source>
+        <target state="translated">La batería se usa para alimentar muchos componentes de una nave, y a diferencia del combustible, puede regenerarse.</target>
         <note from="developer">fuel description</note>
       </trans-unit>
-      <trans-unit id="Fuel.CH4.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Fuel.CH4.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Methane</source>
+        <target state="translated">Metano</target>
         <note from="developer">Fits 98px at 16px. fuel name</note>
       </trans-unit>
-      <trans-unit id="Fuel.CH4.Description" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Fuel.CH4.Description" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Methane for use as the fuel component in Methalox rocket engines. It turns up as atmospheric gas, surface ice, and even liquid lakes, so a harvester can often top up in the field. Store alongside an Oxygen tank and the engine will burn them together when the combined Methalox mixture tank is depleted.</source>
+        <target state="translated">Metano para usar como componente de combustible en motores de cohete de metalox. Aparece como gas atmosférico, hielo en la superficie e incluso lagos líquidos, por lo que una cosechadora a menudo puede repostar en el campo. Guárdalo junto a un tanque de oxígeno y el motor los quemará juntos cuando se agote el tanque combinado de mezcla de metalox.</target>
         <note from="developer">fuel description</note>
       </trans-unit>
-      <trans-unit id="Fuel.CO2.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Fuel.CO2.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Carbon Dioxide</source>
+        <target state="translated">Dióxido de Carbono</target>
         <note from="developer">Fits 98px at 16px. fuel name</note>
       </trans-unit>
-      <trans-unit id="Fuel.CO2.Description" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Fuel.CO2.Description" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Carbon dioxide, harvested from the atmosphere where a world has one or mined from frozen surface deposits. On its own it's just cargo, but feed it to a Sabatier converter with some hydrogen and it becomes methane fuel.</source>
+        <target state="translated">Dióxido de carbono, recolectado de la atmósfera donde un mundo tenga una o extraído de depósitos congelados en la superficie. Por sí solo es solo carga, pero aliméntalo a un convertidor Sabatier con algo de hidrógeno y se convierte en combustible de metano.</target>
         <note from="developer">fuel description</note>
       </trans-unit>
-      <trans-unit id="Fuel.H2O.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Fuel.H2O.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Water</source>
+        <target state="translated">Agua</target>
         <note from="developer">Fits 98px at 16px. fuel name</note>
       </trans-unit>
-      <trans-unit id="Fuel.H2O.Description" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Fuel.H2O.Description" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Now that's what I call high-quality H2O.</source>
+        <target state="translated">A eso sí que le llamo H2O de alta calidad.</target>
         <note from="developer">fuel description</note>
       </trans-unit>
-      <trans-unit id="Fuel.H2O2.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve">
-        <source>Hydrogen Peroxide</source>
+      <trans-unit id="Fuel.H2O2.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
+        <source>Peroxide</source>
+        <target state="translated">Perióxido</target>
         <note from="developer">Fits 98px at 16px. fuel name</note>
       </trans-unit>
-      <trans-unit id="Fuel.H2O2.Description" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Fuel.H2O2.Description" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>A storable monopropellant that runs without a separate oxidizer, handy for RCS and small thrusters. It's less efficient than hydrazine, but you can make it from nothing but water, so it's the easy choice for a self-sufficient base.</source>
+        <target state="translated">Un monopropelente almacenable que funciona sin oxidante aparte, útil para el RCS y pequeños propulsores. Es menos eficiente que la hidracina, pero puedes fabricarlo solo a partir de agua, así que es la opción más sencilla para una base autosuficiente.</target>
         <note from="developer">fuel description</note>
       </trans-unit>
-      <trans-unit id="Fuel.Jet.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Fuel.Jet.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Jet Fuel</source>
+        <target state="translated">Combustible jet</target>
         <note from="developer">Fits 98px at 16px. fuel name</note>
       </trans-unit>
-      <trans-unit id="Fuel.Jet.Description" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Fuel.Jet.Description" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Special kerosene for use in jet engines. Note: Jet engines don't need to be directly connected to fuel tanks with jet fuel. As long as your craft has some, they will work.</source>
+        <target state="translated">Queroseno especial para uso en motores de reacción. Nota: los motores de reacción no necesitan estar conectados directamente a los tanques de combustible para combustible para reacción. Mientras tu creación tenga algo, funcionarán.</target>
         <note from="developer">fuel description</note>
       </trans-unit>
       <trans-unit id="Fuel.Jetpack.Name" extradata="font=Primary" xml:space="preserve">
@@ -17509,56 +17553,68 @@ Retry this flight, or just undo and exit?</source>
         <source>It's for jetpacks…also this shouldn't be showing up anywhere.</source>
         <note from="developer">fuel description</note>
       </trans-unit>
-      <trans-unit id="Fuel.LH2.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Fuel.LH2.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Hydrogen</source>
+        <target state="translated">Hidrogeno</target>
         <note from="developer">Fits 98px at 16px. fuel name</note>
       </trans-unit>
-      <trans-unit id="Fuel.LH2.Description" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Fuel.LH2.Description" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Hydrogen for use in rocket engines. Without an oxidizer it is even more efficient, but can then only be used in nuclear rocket engines. Also serves as the fuel component for Hydrolox engines when stored alongside Oxygen tanks, and a scoop can harvest it from any atmosphere rich enough in it.</source>
+        <target state="translated">Hidrógeno para uso en motores de cohete. Sin un oxidante es aún más eficiente, pero entonces solo puede usarse en motores de cohete nucleares. También sirve como componente de combustible para motores hidrolox cuando se almacena junto a tanques de oxígeno, y un colector puede recolectarlo de cualquier atmósfera lo bastante rica en él.</target>
         <note from="developer">fuel description</note>
       </trans-unit>
-      <trans-unit id="Fuel.LOX.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Fuel.LOX.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Oxygen</source>
+        <target state="translated">Oxígeno</target>
         <note from="developer">Fits 98px at 16px. fuel name</note>
       </trans-unit>
-      <trans-unit id="Fuel.LOX.Description" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Fuel.LOX.Description" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Oxygen for use as the oxidizer component in bipropellant rocket engines. Cryogenic in storage, but a scoop can pull it straight from an atmosphere that carries it. Store alongside a compatible fuel (Kerosene, Hydrogen, or Methane) and the engine will burn them together when the combined mixture tank is depleted.</source>
+        <target state="translated">Oxígeno para uso como componente oxidante en motores de cohete bipropelentes. Criogénico en almacenamiento, pero un colector puede extraerlo directamente de una atmósfera que lo contenga. Guárdalo junto a un combustible compatible (queroseno, hidrógeno o metano) y el motor los quemará juntos cuando se agote el tanque combinado de mezcla.</target>
         <note from="developer">fuel description</note>
       </trans-unit>
-      <trans-unit id="Fuel.LOX/CH4.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Fuel.LOX/CH4.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Methalox</source>
+        <target state="translated">Methalox</target>
         <note from="developer">Fits 98px at 16px. fuel name</note>
       </trans-unit>
-      <trans-unit id="Fuel.LOX/CH4.Description" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Fuel.LOX/CH4.Description" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Oxygen and methane for use in rocket engines. Somewhat more efficient than kerolox, but easier to work with than hydrolox.</source>
+        <target state="translated">Oxígeno y metano para uso en motores de cohete. Algo más eficiente que el querolox, pero más fácil de manejar que el hidrolox.</target>
         <note from="developer">fuel description</note>
       </trans-unit>
-      <trans-unit id="Fuel.LOX/LH2.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Fuel.LOX/LH2.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Hydrolox</source>
+        <target state="translated">Hidrolox</target>
         <note from="developer">Fits 98px at 16px. fuel name</note>
       </trans-unit>
-      <trans-unit id="Fuel.LOX/LH2.Description" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Fuel.LOX/LH2.Description" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Oxygen and hydrogen for use in rocket engines. Hydrolox is very efficient, but it has extremely low density and therefore requires larger fuel tanks.</source>
+        <target state="translated">Oxígeno e hidrógeno para uso en motores de cohete. El hidrolox es muy eficiente, pero tiene una densidad extremadamente baja y, por lo tanto, requiere tanques de combustible más grandes.</target>
         <note from="developer">fuel description</note>
       </trans-unit>
-      <trans-unit id="Fuel.LOX/RP1.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Fuel.LOX/RP1.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Kerolox</source>
+        <target state="translated">Querolox</target>
         <note from="developer">Fits 98px at 16px. fuel name</note>
       </trans-unit>
-      <trans-unit id="Fuel.LOX/RP1.Description" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Fuel.LOX/RP1.Description" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Oxygen and kerosene for use in rocket engines. It's cheap and only moderately cryogenic so it's safer and easier to work with. The downside is that it's not as efficient as some of the other fuels.</source>
+        <target state="translated">Oxígeno y queroseno para uso en motores de cohete. Es barato y solo moderadamente criogénico, por lo que es más seguro y fácil de manipular. La desventaja es que no es tan eficiente como algunos de los otros combustibles.</target>
         <note from="developer">fuel description</note>
       </trans-unit>
       <trans-unit id="Fuel.Monopropellant.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Hydrazine</source>
         <note from="developer">Fits 98px at 16px. fuel name</note>
       </trans-unit>
-      <trans-unit id="Fuel.Monopropellant.Description" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Fuel.Monopropellant.Description" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Toxic? Maybe. But its flexibility is perfect for RCS and simple engines. If you smell ammonia, run.</source>
+        <target state="translated">¿Tóxico? Quizá. Pero su flexibilidad es perfecta para el RCS y motores sencillos. Si huele a amoníaco, corre.</target>
         <note from="developer">fuel description</note>
       </trans-unit>
-      <trans-unit id="Fuel.N2.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Fuel.N2.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Nitrogen</source>
+        <target state="translated">Nitrogeno</target>
         <note from="developer">Fits 98px at 16px. fuel name</note>
       </trans-unit>
       <trans-unit id="Fuel.N2.Description" extradata="font=Primary" xml:space="preserve">
@@ -18650,7 +18706,7 @@ DESACTIVAR</target>
       </trans-unit>
       <trans-unit id="MenuUi.ActiveJobs.Label" maxwidth="150" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:150:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>ACTIVE JOBS</source>
-        <target state="translated">PROYECTOSACTIVOS</target>
+        <target state="needs-translation">PROYECTOS ACTIVOS</target>
         <note from="developer">Fits 150px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="MenuUi.Craft.Mass.Label" extradata="font=Primary" xml:space="preserve" approved="no">
@@ -18689,12 +18745,12 @@ DESACTIVAR</target>
       </trans-unit>
       <trans-unit id="MenuUi.WhatsNew.Title" maxwidth="500" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:500:1,font-family:Primary,font-size:18" xml:space="preserve" approved="no">
         <source>WHAT'S NEW</source>
-        <target state="translated">QUE ES LO NUEVO.</target>
+        <target state="translated">QUÉ HAY DE NUEVO.</target>
         <note from="developer">Fits 500px at 18px. What's New panel title</note>
       </trans-unit>
       <trans-unit id="MenuUi.WhatsNew.Title.Header" extradata="font=Header" xml:space="preserve" approved="no">
         <source>WHAT'S NEW</source>
-        <target state="translated">QUE ES LO NUEVO.</target>
+        <target state="translated">QUÉ HAY DE NUEVO</target>
         <note from="developer">What's New glass button label (header font)</note>
       </trans-unit>
       <trans-unit id="Modifier.AddBiome.DataIndexInputDataSlotTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -25620,16 +25676,18 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <source>Graphite</source>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.RocketEngineData.NozzleTypeId.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.RocketEngineData.NozzleTypeId.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Nozzle</source>
+        <target state="translated">Tobera</target>
         <note from="developer">Fits 115px at 16px. part modifier spinner property label</note>
       </trans-unit>
       <trans-unit id="Parts.RocketEngineData.NozzleTypeId.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The nozzle style.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.RocketEngineData.Size.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.RocketEngineData.Size.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Tamaño</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.RocketEngineData.Size.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -29289,7 +29347,7 @@ Si no, puedes eliminar algunas de las artesanías que están activas actualmente
       </trans-unit>
       <trans-unit id="Play.UpgradeRequired.RemoveCraft" maxwidth="105" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:105:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>REMOVE CRAFT</source>
-        <target state="translated">ELIMINAR NAVES</target>
+        <target state="translated">ELIMINAR NAVE</target>
         <note from="developer">Fits 105px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Purchase.Card.Loading" maxwidth="160" size-unit="pixel" extradata="font=Header" weblate-flags="max-size:160:1,font-family:Header,font-size:18,font-weight:bold" xml:space="preserve" approved="no">
@@ -34894,12 +34952,14 @@ Current {1}: {3}</source>
         <source>M</source>
         <note from="developer">money magnitude abbreviation (millions)</note>
       </trans-unit>
-      <trans-unit id="Units.Money.Abbrev.Thousand" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Money.Abbrev.Thousand" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>k</source>
+        <target state="translated">K</target>
         <note from="developer">money magnitude abbreviation (thousands)</note>
       </trans-unit>
-      <trans-unit id="Units.Money.Symbol" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Money.Symbol" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>$</source>
+        <target state="translated">$</target>
         <note from="developer">currency symbol</note>
       </trans-unit>
       <trans-unit id="Units.NotAvailable" extradata="font=Primary" xml:space="preserve" approved="no">
@@ -39948,7 +40008,7 @@ Upgrade to the {0} to fully unlock Vizzy.</source>
       </trans-unit>
       <trans-unit id="Menu.LanguageSelection.Message" extradata="font=Primary" weblate-flags="priority:137" xml:space="preserve" approved="no">
         <source>You can change the language at any time in\nSettings &gt; General &gt; Language\n\nTranslations are an ongoing community effort, so some text may still appear in English. You can help improve them or bring in new languages on our Weblate.</source>
-        <target state="translated">Puedes cambiar el idioma en cualquier momento en\nAjustes &gt; General &gt; Idiomas\n\nLas traducciones son un esfuerzo continuo de la comunidad, así que puede haber texto que siga apareciendo en Inglés. Puedes ayudar a mejorarlas o haciendolas en otros idiomas en nuestro Weblate.</target>
+        <target state="translated">Puedes cambiar el idioma en cualquier momento en\nAjustes &gt; General &gt; Idiomas\n\nLas traducciones son un esfuerzo continuo de la comunidad, así que puede haber texto que siga apareciendo en Inglés. Puedes ayudar a mejorarlas o haciéndolas en otros idiomas en nuestro Weblate.</target>
       </trans-unit>
       <trans-unit id="Menu.LanguageSelection.Title" maxwidth="350" size-unit="pixel" extradata="font=Header" weblate-flags="max-size:350:1,font-family:Header,font-size:24,font-weight:bold,priority:137" xml:space="preserve" approved="no">
         <source>LANGUAGE</source>
