@@ -10664,9 +10664,9 @@ Mass: {2}&lt;/b&gt;</source>
         <target state="final">Вращение</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.CameraMovementMode.Translation" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="yes">
+      <trans-unit id="Design.CameraMovementMode.Translation" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Translation</source>
-        <target state="final">Перемещение</target>
+        <target state="translated">Перемещение</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.CraftLoader.LoadErrorFormat" extradata="font=Primary;limitless" xml:space="preserve" approved="yes">
@@ -11013,9 +11013,9 @@ You will be able to access it from the part list under the Subassemblies categor
         <target state="final">Поворот по Оси Z</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.PartManipulationMode.TranslateX" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="yes">
+      <trans-unit id="Design.PartManipulationMode.TranslateX" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Translation X-Axis</source>
-        <target state="final">Перемещение по оси X</target>
+        <target state="translated">Перемещение по оси X</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.PartManipulationMode.TranslateY" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="yes">
@@ -12910,14 +12910,14 @@ Uses electricity.</source>
         <target state="final">Нормаль</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Flight.Inspector.DeltaV.Prograde" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="yes">
+      <trans-unit id="Flight.Inspector.DeltaV.Prograde" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Prograde</source>
-        <target state="final">Проград</target>
+        <target state="translated">По Движению</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Flight.Inspector.DeltaV.ProgradeRetrograde" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="yes">
+      <trans-unit id="Flight.Inspector.DeltaV.ProgradeRetrograde" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Prograde / Retrograde Delta-V</source>
-        <target state="final">Дельта-V по Програду / Ретрограду</target>
+        <target state="translated">Дельта-V по/против Движения</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Flight.Inspector.DeltaV.RadialIn" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="yes">
@@ -13400,9 +13400,9 @@ Uses electricity.</source>
         <target state="final">Включите аналоговые стики, чтобы управлять крафтом.</target>
         <note from="developer">docking practice step prompting the analog sticks to be enabled</note>
       </trans-unit>
-      <trans-unit id="Levels.DockingPractice.EnableTranslationMode" extradata="kind=toast;font=Primary" xml:space="preserve" approved="yes">
+      <trans-unit id="Levels.DockingPractice.EnableTranslationMode" extradata="kind=toast;font=Primary" xml:space="preserve" approved="no">
         <source>Now enable Translation Mode so that you can move your craft in straight lines instead of rotating.</source>
-        <target state="final">Теперь включите Режим Перемещения, чтобы вы могли перемещать ваш крафт вдоль прямых линий, вместо вращения.</target>
+        <target state="translated">Теперь включите Режим Смещения, чтобы вы могли перемещать ваш крафт вдоль прямых линий, вместо вращения.</target>
         <note from="developer">docking practice step prompting translation mode to be enabled</note>
       </trans-unit>
       <trans-unit id="Levels.DockingPractice.GoalDockWithSatellite" maxwidth="250" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:250:1,font-family:Primary,font-size:16" xml:space="preserve" approved="yes">
@@ -16790,9 +16790,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="final">Апоцентр</target>
         <note from="developer">Fits 236px at 14px. property label</note>
       </trans-unit>
-      <trans-unit id="Flight.Inspector.AutoPilot" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:14" xml:space="preserve" approved="yes">
+      <trans-unit id="Flight.Inspector.AutoPilot" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Auto-pilot</source>
-        <target state="final">Автопилот</target>
+        <target state="translated">Автопилот (Коэф-ты)</target>
         <note from="developer">Fits 236px at 14px. section header</note>
       </trans-unit>
       <trans-unit id="Flight.Inspector.Battery" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:14" xml:space="preserve" approved="yes">
@@ -16870,9 +16870,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="final">Деактивировать эту деталь</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Flight.Inspector.Derivative" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:14" xml:space="preserve" approved="yes">
+      <trans-unit id="Flight.Inspector.Derivative" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Derivative</source>
-        <target state="final">Дифференциал</target>
+        <target state="translated">Дифференциальный</target>
         <note from="developer">Fits 236px at 14px. property label</note>
       </trans-unit>
       <trans-unit id="Flight.Inspector.Docking" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:14" xml:space="preserve" approved="yes">
@@ -17035,9 +17035,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="final">Бесконечное Топливо</target>
         <note from="developer">Fits 236px at 14px. property label</note>
       </trans-unit>
-      <trans-unit id="Flight.Inspector.Integral" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:14" xml:space="preserve" approved="yes">
+      <trans-unit id="Flight.Inspector.Integral" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Integral</source>
-        <target state="final">Интеграл</target>
+        <target state="translated">Интегральный</target>
         <note from="developer">Fits 236px at 14px. property label</note>
       </trans-unit>
       <trans-unit id="Flight.Inspector.Lateral" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:14" xml:space="preserve" approved="yes">
@@ -17130,9 +17130,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="final">Н. Тело</target>
         <note from="developer">Fits 236px at 14px. property label</note>
       </trans-unit>
-      <trans-unit id="Flight.Inspector.Proportional" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:14" xml:space="preserve" approved="yes">
+      <trans-unit id="Flight.Inspector.Proportional" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Proportional</source>
-        <target state="final">Пропорциональная</target>
+        <target state="translated">Пропорциональный</target>
         <note from="developer">Fits 236px at 14px. property label</note>
       </trans-unit>
       <trans-unit id="Flight.Inspector.Range" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:14" xml:space="preserve" approved="yes">
@@ -18060,9 +18060,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="final">Переключить Панель ИПК</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Flight.NavPanel.ToggleTranslationMode" extradata="font=Primary" xml:space="preserve" approved="yes">
+      <trans-unit id="Flight.NavPanel.ToggleTranslationMode" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Toggle Translation Mode</source>
-        <target state="final">Переключить Режим Перемещения</target>
+        <target state="translated">Переключить Режим Смещения</target>
         <note from="developer">property label</note>
       </trans-unit>
       <trans-unit id="Flight.NavPanel.UnlockedCurrentHeading" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="yes">
@@ -24381,9 +24381,9 @@ Cubemap - [MapName]: Определён, если для планеты суще
         <target state="final">Настраивает интенсивность реакции автопилота на ошибки по соответствующей оси. Для высокоманёвренных самолётов это значение может потребоваться уменьшить, иначе возникнут колебания.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.CommandPodData.AutoPilot.Derivative.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="yes">
+      <trans-unit id="Parts.CommandPodData.AutoPilot.Derivative.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Derivative</source>
-        <target state="final">Дифференциальная</target>
+        <target state="translated">Дифференциальный</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.CommandPodData.AutoPilot.DescriptionLabel" extradata="font=Primary" xml:space="preserve" approved="yes">
@@ -24391,22 +24391,22 @@ Cubemap - [MapName]: Определён, если для планеты суще
         <target state="final">Изменяйте эти настройки, чтобы точнее настроить управление крафтом с помощью автопилота.</target>
         <note from="developer">spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.CommandPodData.AutoPilot.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="yes">
+      <trans-unit id="Parts.CommandPodData.AutoPilot.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="no">
         <source>Auto Pilot</source>
-        <target state="final">Автопилот</target>
+        <target state="translated">Автопилот (Коэф-ты)</target>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
-      <trans-unit id="Parts.CommandPodData.AutoPilot.Integral.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="yes">
+      <trans-unit id="Parts.CommandPodData.AutoPilot.Integral.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Integral</source>
-        <target state="final">Интегральная</target>
+        <target state="translated">Интегральный</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.CommandPodData.AutoPilot.Pid.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="yes">
+      <trans-unit id="Parts.CommandPodData.AutoPilot.Pid.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Auto-pilot uses a "PID" controller with 3 components: Proportional, Integral, and Derivative. Adjust them in-flight to find optimal values (View Panel-&gt;Auto-Pilot), then set them here to save with the craft.
 The hard part of PID tuning is controlling oscillation when the craft is nearly on-target. Values should be large enough to produce the desired response rate without introducing oscillation, across a range of airspeeds. Any value, if too high, can cause oscillation.
 
 To start tuning in flight: set integral and derivative to zero. Raise proportional until you reach the desired response rate with minimal oscillation (you may not eliminate it). Raise derivative until overshoot/oscillation is minimized. Add integral to fix any persistent error while keeping oscillation low. Tip: Display input sliders to monitor oscillation in inputs.</source>
-        <target state="final">Автопилот использует "ПИД" регулятор с 3 компонентами: Пропорциональным, Интегрирующим, и Дифференцирующим. Настраивайте их в полёте, чтобы найти оптимальные значения (Панель Обзора-&gt;Автопилот), затем задайте их здесь, чтобы сохранить вместе с крафтом.
+        <target state="translated">Автопилот использует "ПИД" регулятор с 3 компонентами: Пропорциональным, Интегрирующим, и Дифференцирующим. Настраивайте их коэффициенты в полёте, чтобы найти оптимальные значения (Панель Обзора-&gt;Автопилот), затем задайте их здесь, чтобы сохранить вместе с крафтом.
 Главной сложностью настройки ПИДа является контроль колебаний когда крафт рядом с целью. Значения должны быть достаточно большими для получения желаемой скорости отклика без колебаний, в широком диапазоне скоростей в воздухе. Любое значение, если оно превышено, способно вызвать колебания.
 
 Для начала настройки в полёте: обнулите И и Д. Повышайте П, пока не достигнете желаемой скорости отклика с минимальными колебаниями (полностью устранить их может не получиться). Повышайте Д, пока перерегулирование/колебания не станут минимальными. Добавляйте И, чтобы исправить постоянные ошибки, продолжая минимизировать колебания. Совет: Включите отображение ползунков управления, чтобы отслеживать колебания в управлении.</target>
@@ -24442,9 +24442,9 @@ To start tuning in flight: set integral and derivative to zero. Raise proportion
         <target state="final">Тангаж</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.CommandPodData.AutoPilot.Proportional.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="yes">
+      <trans-unit id="Parts.CommandPodData.AutoPilot.Proportional.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Proportional</source>
-        <target state="final">Пропорциональная</target>
+        <target state="translated">Пропорциональный</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.CommandPodData.AutoPilot.Roll.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="yes">
@@ -25949,9 +25949,9 @@ Note: The primary command pod cannot be deleted.</source>
         <target state="final">Лог - {0} #{1}</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.FlightProgramScript.OutOfBattery" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="yes">
+      <trans-unit id="Parts.FlightProgramScript.OutOfBattery" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Your vizzy program has run out of juice, charge your batteries for it to resume its program.</source>
-        <target state="final">Нет доступной энергии для работы Виззи программы! Зарядите аккумуляторы, чтобы программа возобновила работу.</target>
+        <target state="translated">Нет доступной энергии для работы Vizzy-программы! Зарядите аккумуляторы, чтобы программа возобновила работу.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.FlightProgramScript.OutOfBatteryEllipsis" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="yes">
@@ -26464,9 +26464,9 @@ Note: The primary command pod cannot be deleted.</source>
         <target state="final">Фиксация Курса</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.InputBasedActivator.LockPrograde" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="yes">
+      <trans-unit id="Parts.InputBasedActivator.LockPrograde" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Lock Prograde</source>
-        <target state="final">Направить на Проград</target>
+        <target state="translated">Направить по Движению</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.InputBasedActivator.LockRetrograde" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="yes">
@@ -34597,9 +34597,9 @@ INFO</source>
         <target state="final">Фиксация Курса</target>
         <note from="developer">Fits 222px at 16px. settings spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Settings.Controls.Action.LockPrograde" maxwidth="222" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:222:1,font-family:Primary,font-size:16" xml:space="preserve" approved="yes">
+      <trans-unit id="Settings.Controls.Action.LockPrograde" maxwidth="222" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:222:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Lock Prograde</source>
-        <target state="final">Направить на Проград</target>
+        <target state="translated">Направить по Движению</target>
         <note from="developer">Fits 222px at 16px. settings spinner / dropdown value</note>
       </trans-unit>
       <trans-unit id="Settings.Controls.Action.LockRetrograde" maxwidth="222" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:222:1,font-family:Primary,font-size:16" xml:space="preserve" approved="yes">
@@ -35062,9 +35062,9 @@ INFO</source>
         <target state="final">Анализ Производительности</target>
         <note from="developer">Fits 222px at 16px. settings spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Settings.Controls.Action.ToggleTranslationMode" maxwidth="222" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:222:1,font-family:Primary,font-size:16" xml:space="preserve" approved="yes">
+      <trans-unit id="Settings.Controls.Action.ToggleTranslationMode" maxwidth="222" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:222:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Toggle Translation Mode</source>
-        <target state="final">Режим Перемещения</target>
+        <target state="translated">Режим Смещения</target>
         <note from="developer">Fits 222px at 16px. settings spinner / dropdown value</note>
       </trans-unit>
       <trans-unit id="Settings.Controls.Action.ToolModifier" maxwidth="222" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:222:1,font-family:Primary,font-size:16" xml:space="preserve" approved="yes">
@@ -39695,14 +39695,14 @@ The Pixie Engine shouldn't turn on until after the large boosters have jettisone
         <target state="final">Нажмите кнопку Фиксация Курса, чтобы отключить Фиксацию Курса.</target>
         <note from="developer">FlightTutorialState.EnsureHeadingLock</note>
       </trans-unit>
-      <trans-unit id="Tutorial.FlightTutorial.LockOnPrograde" extradata="kind=toast;font=Primary" xml:space="preserve" approved="yes">
+      <trans-unit id="Tutorial.FlightTutorial.LockOnPrograde" extradata="kind=toast;font=Primary" xml:space="preserve" approved="no">
         <source>Click the Lock Velocity Prograde button on the right to lock your heading on your prograde.</source>
-        <target state="final">Нажмите кнопку "Направить на Проград Скорости" справа, чтобы навестись на Проград.</target>
+        <target state="translated">Нажмите кнопку "Направить по Движению" справа, чтобы навестись по Движению.</target>
         <note from="developer">FlightTutorialState.EnsureLockedOnPrograde</note>
       </trans-unit>
-      <trans-unit id="Tutorial.FlightTutorial.UnlockFromPrograde" extradata="kind=toast;font=Primary" xml:space="preserve" approved="yes">
+      <trans-unit id="Tutorial.FlightTutorial.UnlockFromPrograde" extradata="kind=toast;font=Primary" xml:space="preserve" approved="no">
         <source>Click the Lock Velocity Prograde button on the right to unlock your heading from prograde.</source>
-        <target state="final">Нажмите кнопку "Направить на Проград Скорости" справа, чтобы снять наведение на Проград.</target>
+        <target state="translated">Нажмите кнопку "Направить по Движению" справа, чтобы снять наведение по Движению.</target>
         <note from="developer">FlightTutorialState.EnsureLockedOnPrograde</note>
       </trans-unit>
       <trans-unit id="Tutorial.FlightTutorial.EnterMapViewMobile" extradata="kind=toast;font=Primary" xml:space="preserve" approved="yes">
@@ -39882,9 +39882,9 @@ Just line up the blue triangle with the flashing yellow triangle.</source>
         <target state="final">До апоцентра: {0:n0} секунд</target>
         <note from="developer">FlightTutorialState.EnsureTimeToApoapsis; {0}=time in seconds (numeric)</note>
       </trans-unit>
-      <trans-unit id="Tutorial.FlightTutorial.EnableTranslationMode" extradata="kind=toast;font=Primary" xml:space="preserve" approved="yes">
+      <trans-unit id="Tutorial.FlightTutorial.EnableTranslationMode" extradata="kind=toast;font=Primary" xml:space="preserve" approved="no">
         <source>Click on the highlighted button to enable Translation Mode.</source>
-        <target state="final">Нажмите на подсвеченную кнопку, чтобы включить Режим Перемещения.</target>
+        <target state="translated">Нажмите на подсвеченную кнопку, чтобы включить Режим Смещения.</target>
         <note from="developer">FlightTutorialState.EnsureTranslationModeEnabled</note>
       </trans-unit>
       <trans-unit id="Tutorial.FlightTutorial.SelectTimeWarp" extradata="kind=toast;font=Primary" xml:space="preserve" approved="yes">
@@ -40075,9 +40075,9 @@ Current {1}: {3}</source>
         <target state="final">Пока мы ждём, я просто хотел поблагодарить вас за то, что вы сыграли в нашу игру.</target>
         <note from="developer">LevelFlightTutorial Step 7</note>
       </trans-unit>
-      <trans-unit id="Tutorial.FlightTutorial.Step8.LockOnPrograde" extradata="kind=toast;font=Primary" xml:space="preserve" approved="yes">
+      <trans-unit id="Tutorial.FlightTutorial.Step8.LockOnPrograde" extradata="kind=toast;font=Primary" xml:space="preserve" approved="no">
         <source>Now we need to Heading Lock our 'prograde.' Prograde just means the direction the craft is moving. This ensures we burn efficiently as we reach the peak of our orbit.</source>
-        <target state="final">Теперь нам нужно зафиксировать курс на "проград". Проград — это просто направление движения крафта. Это обеспечит эффективный манёвр при достижении вершины орбиты.</target>
+        <target state="translated">Теперь нам нужно зафиксировать курс по направлению движения. Это обеспечит эффективный манёвр при достижении вершины орбиты.</target>
         <note from="developer">LevelFlightTutorial Step 8</note>
       </trans-unit>
       <trans-unit id="Tutorial.FlightTutorial.Step8.ContinueUntilFuelOut" extradata="kind=toast;font=Primary" xml:space="preserve" approved="yes">
@@ -41236,9 +41236,9 @@ To start a new game using this system, select 'New Game' in the main menu. In th
         <target state="final">Перемещение Вверх</target>
         <note from="developer">Fits 470px at 16px. Vizzy craft property</note>
       </trans-unit>
-      <trans-unit id="Vizzy.CraftProperty.Input.TranslationMode" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve" approved="yes">
+      <trans-unit id="Vizzy.CraftProperty.Input.TranslationMode" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Translation Mode</source>
-        <target state="final">Режим Перемещения</target>
+        <target state="translated">Режим Смещения</target>
         <note from="developer">Fits 470px at 16px. Vizzy craft property</note>
       </trans-unit>
       <trans-unit id="Vizzy.CraftProperty.Input.Yaw" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve" approved="yes">
@@ -42406,9 +42406,9 @@ To start a new game using this system, select 'New Game' in the main menu. In th
         <target state="final">Текущий ввод Перемещения вверх.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Vizzy.CraftProperty.Tooltip.Input.TranslationMode" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="yes">
+      <trans-unit id="Vizzy.CraftProperty.Tooltip.Input.TranslationMode" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>1 if Translation Mode is enabled, otherwise 0.</source>
-        <target state="final">1, если включен Режим Перемещения, в противном случае 0.</target>
+        <target state="translated">1, если включен Режим Смещения, в противном случае 0.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Vizzy.CraftProperty.Tooltip.Input.Yaw" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="yes">
@@ -43933,9 +43933,9 @@ Parameters can be used to pass data into your custom expression/instruction when
         <target state="final">Задает значение ввода "Перемещение Вверх" для крафта.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Vizzy.Instruction.CraftInput.Tooltip.translationMode" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="yes">
+      <trans-unit id="Vizzy.Instruction.CraftInput.Tooltip.translationMode" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Zero disables and non-zero enables Translation Mode.</source>
-        <target state="final">Нулевое значение отключает режим перемещения, ненулевое — включает.</target>
+        <target state="translated">Нулевое значение отключает Режим Смещения, ненулевое — включает.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Vizzy.Instruction.CraftInput.Tooltip.yaw" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="yes">
@@ -43958,9 +43958,9 @@ Parameters can be used to pass data into your custom expression/instruction when
         <target state="final">Перемещение Вверх</target>
         <note from="developer">Fits 470px at 16px. Vizzy block label</note>
       </trans-unit>
-      <trans-unit id="Vizzy.Instruction.CraftInput.TranslationMode" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve" approved="yes">
+      <trans-unit id="Vizzy.Instruction.CraftInput.TranslationMode" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Translation Mode</source>
-        <target state="final">Режим Перемещения</target>
+        <target state="translated">Режим Смещения</target>
         <note from="developer">Fits 470px at 16px. Vizzy block label</note>
       </trans-unit>
       <trans-unit id="Vizzy.Instruction.CraftInput.Yaw" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve" approved="yes">
@@ -44023,9 +44023,9 @@ Parameters can be used to pass data into your custom expression/instruction when
         <target state="final">Не указано</target>
         <note from="developer">Fits 470px at 16px. Vizzy block label</note>
       </trans-unit>
-      <trans-unit id="Vizzy.Instruction.LockNavSphere.Prograde" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve" approved="yes">
+      <trans-unit id="Vizzy.Instruction.LockNavSphere.Prograde" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Prograde</source>
-        <target state="final">Проград</target>
+        <target state="translated">По Движению</target>
         <note from="developer">Fits 470px at 16px. Vizzy block label</note>
       </trans-unit>
       <trans-unit id="Vizzy.Instruction.LockNavSphere.Retrograde" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve" approved="yes">
@@ -44053,9 +44053,9 @@ Parameters can be used to pass data into your custom expression/instruction when
         <target state="final">Разблокировать текущий курс.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Vizzy.Instruction.LockNavSphere.Tooltip.Prograde" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="yes">
+      <trans-unit id="Vizzy.Instruction.LockNavSphere.Tooltip.Prograde" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Lock heading on velocity prograde.</source>
-        <target state="final">Фиксация курса на Проград скорости.</target>
+        <target state="translated">Фиксация курса по направлению движения.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Vizzy.Instruction.LockNavSphere.Tooltip.Retrograde" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="yes">
