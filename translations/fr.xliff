@@ -64,7 +64,7 @@
       </trans-unit>
       <trans-unit id="Account.Dialog.DeleteAccount" maxwidth="118" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:118:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Delete Account</source>
-        <target state="needs-translation">Supprimer Compte</target>
+        <target state="needs-translation">Supprimer compte</target>
         <note from="developer">Fits 118px at 16px. danger button in the account dialog (half of a ~410px row, paired with View Profile)</note>
       </trans-unit>
       <trans-unit id="Account.Dialog.Header" extradata="font=Primary" xml:space="preserve" approved="yes">
@@ -10216,16 +10216,18 @@ Rotate Speed</source>
         <source>The quality mode is determined by the player's quality settings. All quality modes should be configured to provide a good balance of visuals and runtime performance.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="CelestialBodyProperties.RadiusLabel" maxwidth="152" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:152:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="CelestialBodyProperties.RadiusLabel" maxwidth="152" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:152:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Radius</source>
+        <target state="translated">Rayon</target>
         <note from="developer">Fits 152px at 16px. planet studio inspector property label</note>
       </trans-unit>
       <trans-unit id="CelestialBodyProperties.RadiusTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The radius of the celestial body in meters.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="CelestialBodyProperties.SurfaceGravityLabel" maxwidth="152" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:152:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="CelestialBodyProperties.SurfaceGravityLabel" maxwidth="152" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:152:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Surface Gravity</source>
+        <target state="translated">Gravité à la surface</target>
         <note from="developer">Fits 152px at 16px. planet studio inspector property label</note>
       </trans-unit>
       <trans-unit id="CelestialBodyProperties.SurfaceGravityTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -11585,7 +11587,7 @@ You will be able to access it from the part list under the Subassemblies categor
       </trans-unit>
       <trans-unit id="DesignerParts.DetacherSide1.SideInterstage.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Side Interstage</source>
-        <target state="needs-translation">Étage intermédiaire latéral</target>
+        <target state="translated">Séparateur latéral</target>
         <note from="developer">Fits 237px at 16px. DesignerPart presets from DetacherSide1.xml</note>
       </trans-unit>
       <trans-unit id="DesignerParts.DetacherSide1.SideInterstage.Description" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
@@ -11795,7 +11797,7 @@ You will be able to access it from the part list under the Subassemblies categor
       </trans-unit>
       <trans-unit id="DesignerParts.Generator2.RTG.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>RTG</source>
-        <target state="needs-translation">RTG</target>
+        <target state="translated">RTG</target>
         <note from="developer">Fits 237px at 16px. DesignerPart presets from Generator2.xml</note>
       </trans-unit>
       <trans-unit id="DesignerParts.Generator2.RTG.Description" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
@@ -11947,7 +11949,7 @@ Utilise de l'électricité.</target>
       </trans-unit>
       <trans-unit id="DesignerParts.LandingLeg1.LandingLeg.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Landing Leg</source>
-        <target state="translated">Patte d'atterrissage</target>
+        <target state="translated">Jambe d'atterrissage</target>
         <note from="developer">Fits 237px at 16px. DesignerPart presets from LandingLeg1.xml</note>
       </trans-unit>
       <trans-unit id="DesignerParts.LandingLeg1.LandingLeg.Description" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
@@ -12174,8 +12176,9 @@ Utilise de l'électricité.</target>
         <source>Mage Engine</source>
         <note from="developer">Fits 237px at 16px. part name</note>
       </trans-unit>
-      <trans-unit id="DesignerParts.RocketEngine1.MageEngine.Description" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="DesignerParts.RocketEngine1.MageEngine.Description" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Powerful engine that can be used for takeoff and orbiting. Not a great choice for landing on moons.</source>
+        <target state="translated">Moteur puissant, utilisable pour le décollage et la mise en orbite. Peu adapté à l'atterrissage sur des lunes.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="DesignerParts.RocketEngine1.WyvernEngine.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -12606,7 +12609,7 @@ Utilise de l'électricité.</target>
       </trans-unit>
       <trans-unit id="Flight.MapView.ContextMenu.PlannedBurnAscendingNodeTarget" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Planned Burn at Target Asc. Node</source>
-        <target state="needs-translation">Poussée Plan. au Nœud Asc. de la Cible</target>
+        <target state="translated">Allumage prévu au nœud ascendant</target>
         <note from="developer">Fits 246px at 14px. context menu item</note>
       </trans-unit>
       <trans-unit id="Flight.MapView.ContextMenu.PlannedBurnDescendingNode" extradata="font=Primary" xml:space="preserve" approved="no">
@@ -12716,7 +12719,7 @@ Utilise de l'électricité.</target>
       </trans-unit>
       <trans-unit id="Flight.MapView.Inspector.ItemType.Planet" maxwidth="246" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:246:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Planet</source>
-        <target state="needs-translation">Planète</target>
+        <target state="translated">Planète</target>
         <note from="developer">Fits 246px at 14px. map item type label</note>
       </trans-unit>
       <trans-unit id="Flight.MapView.Inspector.NodeType.EnterSoi" maxwidth="135" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:135:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
@@ -14183,8 +14186,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <source>Click on 'Part Properties' to customize this part.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.PartProperties.Mass.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.PartProperties.Mass.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Mass</source>
+        <target state="translated">Masse</target>
         <note from="developer">Fits 225px at 16px. part properties label</note>
       </trans-unit>
       <trans-unit id="Design.PartProperties.NoPropertiesText" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -14199,8 +14203,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <source>Part Name…</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.PartProperties.Price.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.PartProperties.Price.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Price</source>
+        <target state="translated">Prix</target>
         <note from="developer">Fits 225px at 16px. part properties label</note>
       </trans-unit>
       <trans-unit id="Design.PartProperties.Style.Label" extradata="px=derived;font=Primary" xml:space="preserve">
@@ -14309,7 +14314,7 @@ To prevent further crashes, loading of the selected craft and launch location wi
       </trans-unit>
       <trans-unit id="Design.Partslist.InfoPopup.MassAndPriceVaryWithSize" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Mass and price vary with size</source>
-        <target state="needs-translation">La masse et le prix varient selon la taille</target>
+        <target state="translated">La masse et le prix varient en fonction de la taille</target>
         <note from="developer">property label</note>
       </trans-unit>
       <trans-unit id="Design.Partslist.InfoPopup.PowerUsage" extradata="font=Primary" xml:space="preserve" approved="no">
@@ -14402,8 +14407,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <source>Environment</source>
         <note from="developer">Fits 216px at 16px bold. design info inspector header</note>
       </trans-unit>
-      <trans-unit id="Design.Performance.Height" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.Performance.Height" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Height</source>
+        <target state="translated">Hauteur</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Design.Performance.Isp" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -14414,16 +14420,19 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <source>Mach Number</source>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Design.Performance.Mass" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.Performance.Mass" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Mass</source>
+        <target state="translated">Masse</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Design.Performance.PartCount" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.Performance.PartCount" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Part Count</source>
+        <target state="translated">Nombre de pièces</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Design.Performance.Price" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.Performance.Price" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Price</source>
+        <target state="translated">Prix</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Design.Performance.PropellantMass" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -14874,7 +14883,7 @@ To prevent further crashes, loading of the selected craft and launch location wi
       </trans-unit>
       <trans-unit id="Design.ToolPanel.MovePart.AngleSnap.Text" maxwidth="79" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:79:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Angle Snap</source>
-        <target state="needs-translation">Verrouillage d'Angle</target>
+        <target state="needs-translation">Pas angulaire</target>
         <note from="developer">Fits 79px at 16px. tool panel slider label</note>
       </trans-unit>
       <trans-unit id="Design.ToolPanel.MovePart.AngleSnap.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -14901,7 +14910,7 @@ To prevent further crashes, loading of the selected craft and launch location wi
       </trans-unit>
       <trans-unit id="Design.ToolPanel.MovePart.AutoRotateParts.Text" maxwidth="226" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:226:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Auto Rotate Parts</source>
-        <target state="needs-translation">Rotation Auto des Pièces</target>
+        <target state="translated">Rotation auto des pièces</target>
         <note from="developer">Fits 226px at 16px. tool panel label</note>
       </trans-unit>
       <trans-unit id="Design.ToolPanel.MovePart.AutoRotateParts.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -14932,7 +14941,7 @@ To prevent further crashes, loading of the selected craft and launch location wi
       </trans-unit>
       <trans-unit id="Design.ToolPanel.MovePart.ShowResizeGizmos.Text" maxwidth="226" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:226:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Resize Gizmos</source>
-        <target state="needs-translation">Point d'Application Redimension</target>
+        <target state="needs-translation">Flèches de dimensionnement</target>
         <note from="developer">Fits 226px at 16px. tool panel label</note>
       </trans-unit>
       <trans-unit id="Design.ToolPanel.MovePart.ShowResizeGizmos.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -14941,7 +14950,7 @@ To prevent further crashes, loading of the selected craft and launch location wi
       </trans-unit>
       <trans-unit id="Design.ToolPanel.MovePart.ShowFuelFlow.Text" maxwidth="226" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:226:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Show Fuel Flow</source>
-        <target state="needs-translation">Afficher le Flux de Carburant</target>
+        <target state="needs-translation">Afficher le flux de carburant</target>
         <note from="developer">Fits 226px at 16px. tool panel label</note>
       </trans-unit>
       <trans-unit id="Design.ToolPanel.MovePart.ShowFuelFlow.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -15091,8 +15100,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="translated">Connecté</target>
         <note from="developer">Fits 87px at 16px. tool panel spinner value</note>
       </trans-unit>
-      <trans-unit id="Design.ToolPanel.Transform.Mode.Self" maxwidth="87" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:87:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.ToolPanel.Transform.Mode.Self" maxwidth="87" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:87:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Self</source>
+        <target state="translated">Isolé</target>
         <note from="developer">Fits 87px at 16px. tool panel spinner value</note>
       </trans-unit>
       <trans-unit id="Design.ToolPanel.Transform.Mode.Text" maxwidth="79" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:79:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -15102,7 +15112,7 @@ To prevent further crashes, loading of the selected craft and launch location wi
       </trans-unit>
       <trans-unit id="Design.Trash.Text" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Drag to Delete</source>
-        <target state="needs-translation">Glisser pour Supprimer</target>
+        <target state="translated">Glisser pour supprimer</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Design.Tutorial.BackupCraft.Text" maxwidth="120" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:120:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -15880,7 +15890,7 @@ To prevent further crashes, loading of the selected craft and launch location wi
       </trans-unit>
       <trans-unit id="Flight.InputSlider.AddSlider" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>ADD SLIDER</source>
-        <target state="needs-translation">AJOUT CURSEUR</target>
+        <target state="translated">AJOUTER CURSEUR</target>
         <note from="developer">Fits 110px at 16px. spinner / dropdown value</note>
       </trans-unit>
       <trans-unit id="Flight.InputSlider.AddTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -16180,8 +16190,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <source>Heat Damage</source>
         <note from="developer">Fits 236px at 14px. property label</note>
       </trans-unit>
-      <trans-unit id="Flight.Inspector.HeatShield" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="Flight.Inspector.HeatShield" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Heat Shield</source>
+        <target state="translated">Bouclier thermique</target>
         <note from="developer">Fits 236px at 14px. property label</note>
       </trans-unit>
       <trans-unit id="Flight.Inspector.InfiniteFuel" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:14" xml:space="preserve">
@@ -16204,12 +16215,14 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <source>Mach Number</source>
         <note from="developer">Fits 236px at 14px. property label</note>
       </trans-unit>
-      <trans-unit id="Flight.Inspector.Mass" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="Flight.Inspector.Mass" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Mass</source>
+        <target state="translated">Masse</target>
         <note from="developer">Fits 236px at 14px. property label</note>
       </trans-unit>
-      <trans-unit id="Flight.Inspector.Max" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="Flight.Inspector.Max" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Max</source>
+        <target state="translated">Max</target>
         <note from="developer">Fits 236px at 14px. property label</note>
       </trans-unit>
       <trans-unit id="Flight.Inspector.Mono" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:14" xml:space="preserve">
@@ -16343,8 +16356,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <source>Upgrade to Unlock Cheats</source>
         <note from="developer">Fits 236px at 14px. large button label</note>
       </trans-unit>
-      <trans-unit id="Flight.Inspector.Velocity" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="Flight.Inspector.Velocity" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Velocity</source>
+        <target state="translated">Vitesse</target>
         <note from="developer">Fits 236px at 14px. section header</note>
       </trans-unit>
       <trans-unit id="Flight.Inspector.Vertical" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
@@ -16529,12 +16543,12 @@ To prevent further crashes, loading of the selected craft and launch location wi
       </trans-unit>
       <trans-unit id="Flight.MapView.GizmoAlignmentType.NewOrbit" maxwidth="100" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:100:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>New Orbit</source>
-        <target state="needs-translation">Nouvelle Orbite</target>
+        <target state="needs-translation">Nouvelle orbite</target>
         <note from="developer">Fits 100px at 14px. spinner / dropdown value</note>
       </trans-unit>
       <trans-unit id="Flight.MapView.GizmoAlignmentType.ReferenceOrbit" maxwidth="100" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:100:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Reference Orbit</source>
-        <target state="needs-translation">Orbite Référence</target>
+        <target state="needs-translation">Orbite référence</target>
         <note from="developer">Fits 100px at 14px. spinner / dropdown value</note>
       </trans-unit>
       <trans-unit id="Flight.MapView.Inspector.Title" maxwidth="246" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:246:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
@@ -16569,7 +16583,7 @@ To prevent further crashes, loading of the selected craft and launch location wi
       </trans-unit>
       <trans-unit id="Flight.MapView.Options.GizmoAlign" maxwidth="246" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:246:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Gizmo Align</source>
-        <target state="needs-translation">Alignement Point d'Application</target>
+        <target state="translated">Alignement des curseurs</target>
         <note from="developer">Fits 246px at 14px. property label</note>
       </trans-unit>
       <trans-unit id="Flight.MapView.Options.GizmoAlign.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -16578,7 +16592,7 @@ To prevent further crashes, loading of the selected craft and launch location wi
       </trans-unit>
       <trans-unit id="Flight.MapView.Options.GizmoSensitivity" maxwidth="246" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:246:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Gizmo Sensitivity (Global)</source>
-        <target state="needs-translation">Sensi. du Point d'Application (Global)</target>
+        <target state="translated">Sensibilité du point d'application (Global)</target>
         <note from="developer">Fits 246px at 14px. property label</note>
       </trans-unit>
       <trans-unit id="Flight.MapView.Options.GizmoSensitivity.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -16592,7 +16606,7 @@ To prevent further crashes, loading of the selected craft and launch location wi
       </trans-unit>
       <trans-unit id="Flight.MapView.Options.UiFontSize" maxwidth="246" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:246:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>UI Font Size</source>
-        <target state="needs-translation">Taille de Police de l'IU</target>
+        <target state="translated">Taille de police de l'interface</target>
         <note from="developer">Fits 246px at 14px. property label</note>
       </trans-unit>
       <trans-unit id="Flight.MapView.Options.UiVerbosity" maxwidth="246" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:246:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
@@ -16943,17 +16957,17 @@ To prevent further crashes, loading of the selected craft and launch location wi
       </trans-unit>
       <trans-unit id="Flight.MapView.Visibility.SelectedIcon" maxwidth="246" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:246:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Selected Icon</source>
-        <target state="needs-translation">Icône Sélectionnée</target>
+        <target state="translated">Icône sélectionnée</target>
         <note from="developer">Fits 246px at 14px. property label</note>
       </trans-unit>
       <trans-unit id="Flight.MapView.Visibility.SelectedOrbit" maxwidth="246" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:246:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Selected Orbit</source>
-        <target state="needs-translation">Orbite Sélectionnée</target>
+        <target state="translated">Orbite sélectionnée</target>
         <note from="developer">Fits 246px at 14px. property label</note>
       </trans-unit>
       <trans-unit id="Flight.MapView.Visibility.SelectedSOI" maxwidth="246" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:246:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Selected SOI</source>
-        <target state="needs-translation">SOI Sélectionnée</target>
+        <target state="needs-translation">Sphère d'influence sélectionnée</target>
         <note from="developer">Fits 246px at 14px. property label</note>
       </trans-unit>
       <trans-unit id="Flight.MapView.Visibility.StructureIcons" maxwidth="246" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:246:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
@@ -17432,8 +17446,9 @@ Your craft is on a collision course with the planet and will crash if left unatt
         <source>Interstages</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Flight.Staging.LandingLeg.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Flight.Staging.LandingLeg.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Landing Leg</source>
+        <target state="translated">Jambe d'atterrissage</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Flight.Staging.Parachutes.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
@@ -18410,8 +18425,9 @@ When you send your fireworks high enough, hitting a house in the village can bec
         <source>Resumable</source>
         <note from="developer">Fits 200px at 16px. list view detail field</note>
       </trans-unit>
-      <trans-unit id="Menu.ActiveCrafts.Details.Velocity" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Menu.ActiveCrafts.Details.Velocity" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Velocity</source>
+        <target state="translated">Vitesse</target>
         <note from="developer">Fits 200px at 16px. list view detail field</note>
       </trans-unit>
       <trans-unit id="Menu.ActiveCrafts.ErrorLoadingCraftMessage" extradata="font=Primary" xml:space="preserve">
@@ -18476,20 +18492,23 @@ When you send your fireworks high enough, hitting a house in the village can bec
         <source>Depth</source>
         <note from="developer">Fits 200px at 16px. list view detail field</note>
       </trans-unit>
-      <trans-unit id="Menu.CraftDesigns.Details.Height" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Menu.CraftDesigns.Details.Height" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Height</source>
+        <target state="translated">Hauteur</target>
         <note from="developer">Fits 200px at 16px. list view detail field</note>
       </trans-unit>
-      <trans-unit id="Menu.CraftDesigns.Details.Mass" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Menu.CraftDesigns.Details.Mass" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Mass</source>
+        <target state="translated">Masse</target>
         <note from="developer">Fits 200px at 16px. list view detail field</note>
       </trans-unit>
       <trans-unit id="Menu.CraftDesigns.Details.Parts" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Parts</source>
         <note from="developer">Fits 200px at 16px. list view detail field</note>
       </trans-unit>
-      <trans-unit id="Menu.CraftDesigns.Details.Price" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Menu.CraftDesigns.Details.Price" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Price</source>
+        <target state="translated">Prix</target>
         <note from="developer">Fits 200px at 16px. list view detail field</note>
       </trans-unit>
       <trans-unit id="Menu.CraftDesigns.Details.Stages" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -18589,8 +18608,9 @@ When you send your fireworks high enough, hitting a house in the village can bec
         <source>Coords</source>
         <note from="developer">Fits 200px at 16px. list view detail field</note>
       </trans-unit>
-      <trans-unit id="Menu.LaunchLocations.Details.Mass" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Menu.LaunchLocations.Details.Mass" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Mass</source>
+        <target state="translated">Masse</target>
         <note from="developer">Fits 200px at 16px. list view detail field</note>
       </trans-unit>
       <trans-unit id="Menu.LaunchLocations.Details.Planet" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -18598,12 +18618,14 @@ When you send your fireworks high enough, hitting a house in the village can bec
         <target state="translated">Planète</target>
         <note from="developer">Fits 200px at 16px. list view detail field</note>
       </trans-unit>
-      <trans-unit id="Menu.LaunchLocations.Details.Size" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Menu.LaunchLocations.Details.Size" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Taille</target>
         <note from="developer">Fits 200px at 16px. list view detail field</note>
       </trans-unit>
-      <trans-unit id="Menu.LaunchLocations.Details.Velocity" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Menu.LaunchLocations.Details.Velocity" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Velocity</source>
+        <target state="translated">Vitesse</target>
         <note from="developer">Fits 200px at 16px. list view detail field</note>
       </trans-unit>
       <trans-unit id="Menu.LaunchLocations.Title" maxwidth="268" size-unit="pixel" extradata="font=Header" weblate-flags="max-size:268:1,font-family:Header,font-size:24,font-weight:bold" xml:space="preserve">
@@ -18951,7 +18973,7 @@ DISABLE</source>
       </trans-unit>
       <trans-unit id="Menu.SaveCraft" maxwidth="183" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:183:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>SAVE CRAFT</source>
-        <target state="needs-translation">ENREGISTRER CRÉATION</target>
+        <target state="needs-translation">ENREGISTRER VÉHICULE</target>
         <note from="developer">Fits 183px at 16px. menu flyout button label</note>
       </trans-unit>
       <trans-unit id="Menu.SaveCraftTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -19110,8 +19132,9 @@ DISABLE</source>
         <source>Add Height</source>
         <note from="developer">Fits 386px at 14px. planet modifier label</note>
       </trans-unit>
-      <trans-unit id="Modifier.AddHeight.HeightLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="Modifier.AddHeight.HeightLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Height</source>
+        <target state="translated">Hauteur</target>
         <note from="developer">Fits 386px at 14px. planet modifier label</note>
       </trans-unit>
       <trans-unit id="Modifier.AddHeight.HeightTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -19331,16 +19354,18 @@ DISABLE</source>
         <source>The range of input values reassigned to this biome. Biome ranges are ordered and evaluated by their min values. One range's max value should overlap the next range's min value so biomes transition smoothly. Input values outside all ranges are still reassigned: low values to the first biome range, high values to the last.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Modifier.Clamp.ClampMaxLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="Modifier.Clamp.ClampMaxLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Max</source>
+        <target state="translated">Max</target>
         <note from="developer">Fits 386px at 14px. planet modifier label</note>
       </trans-unit>
       <trans-unit id="Modifier.Clamp.ClampMaxTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The maximum value to which the output value will be clamped.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Modifier.Clamp.ClampMinLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="Modifier.Clamp.ClampMinLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Min</source>
+        <target state="translated">Min</target>
         <note from="developer">Fits 386px at 14px. planet modifier label</note>
       </trans-unit>
       <trans-unit id="Modifier.Clamp.ClampMinTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -21277,8 +21302,9 @@ DISABLE</source>
         <source>The rotation of the texture in degrees. NOTE: Only increments of 90 degrees will work.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Modifier.TextureDataItem.SizeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="Modifier.TextureDataItem.SizeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Taille</target>
         <note from="developer">Fits 386px at 14px. planet modifier label</note>
       </trans-unit>
       <trans-unit id="Modifier.TextureDataItem.SizeTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -21345,8 +21371,9 @@ DISABLE</source>
         <source>The rotation of the projected texture in degrees.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Modifier.TextureDataItem2.SizeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="Modifier.TextureDataItem2.SizeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Taille</target>
         <note from="developer">Fits 386px at 14px. planet modifier label</note>
       </trans-unit>
       <trans-unit id="Modifier.TextureDataItem2.SizeTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -22161,8 +22188,9 @@ Cubemap - [MapName]: Defined when a planet brush cubemap (created with the brush
         <target state="translated">Active/désactive la base où la lumière est fixé à la surface.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.BeaconLightData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.BeaconLightData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Taille</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.BeaconLightData.Scale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
@@ -22175,8 +22203,9 @@ Cubemap - [MapName]: Defined when a planet brush cubemap (created with the brush
         <target state="translated">La consommation électrique de la balise.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.CameraVantageData.FieldOfView.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.CameraVantageData.FieldOfView.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Field of View</source>
+        <target state="translated">Champ de vision</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.CameraVantageData.FieldOfView.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
@@ -22247,8 +22276,9 @@ Cubemap - [MapName]: Defined when a planet brush cubemap (created with the brush
         <target state="translated">Définit l’ordre dans lequel cette caméra apparaît dans la liste des vues de caméra personnalisées. Les caméras ayant une priorité plus élevée sont affichées en premier.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.CameraVantageData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.CameraVantageData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Taille</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.CameraVantageData.Scale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
@@ -22573,8 +22603,9 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Additional Settings</source>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.HeatShieldScale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.HeatShieldScale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Heat Shield</source>
+        <target state="translated">Bouclier thermique</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.HeatShieldScale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -22750,8 +22781,9 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Staging</source>
         <note from="developer">Fits 115px at 16px. part modifier spinner property label</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.StageActivationType.LandingLeg" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.StageActivationType.LandingLeg" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Landing Leg</source>
+        <target state="translated">Jambe d'atterrissage</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.StageActivationType.None" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -23127,8 +23159,9 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Interstage</source>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
-      <trans-unit id="Parts.DetacherData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.DetacherData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Taille</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.DetacherData.Scale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -23180,8 +23213,9 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Changes how strong the magnet in the docking port is to make docking easier, at a higher cost.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.DockingPortData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.DockingPortData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Taille</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.DockingPortData.Scale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -23212,8 +23246,9 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Changes the torque that the brake applies.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ElectricMotorData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
+      <trans-unit id="Parts.ElectricMotorData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="no">
         <source>Electric Motor</source>
+        <target state="translated">Moteur électrique</target>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
       <trans-unit id="Parts.ElectricMotorData.Rpm.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -23224,8 +23259,9 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Sets a clamp for the RPM, so if the engine has an excess of torque it doesn't rip itself apart.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ElectricMotorData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ElectricMotorData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Taille</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.ElectricMotorData.Scale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -23272,8 +23308,9 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Changes the target rotations per minute (RPM).</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ElectricMotorOldData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ElectricMotorOldData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Taille</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.ElectricMotorOldData.SoundVolume.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -23328,8 +23365,9 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Engine</source>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
-      <trans-unit id="Parts.EngineData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.EngineData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Taille</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.EngineData.Scale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -23344,8 +23382,9 @@ Note: The primary command pod cannot be deleted.</source>
         <source>&lt;color="red"&gt;The crew compartment has no room for astronauts.&lt;/color&gt;</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.EvaChairData.BottomHeader" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Parts.EvaChairData.BottomHeader" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Bottom</source>
+        <target state="translated">Bas</target>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
       <trans-unit id="Parts.EvaChairData.ForwardLook.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -23698,8 +23737,9 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Both</source>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.FuselageData.FlattenNormals.Bottom" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.FuselageData.FlattenNormals.Bottom" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Bottom</source>
+        <target state="translated">Bas</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
       <trans-unit id="Parts.FuselageData.FlattenNormals.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -23747,8 +23787,9 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Changes the visual style of the rim that surrounds the gauge. Purely for cosmetic purposes.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.GaugeBaseData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.GaugeBaseData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Taille</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.GaugeBaseData.Scale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -23875,8 +23916,9 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Whether to rotate the indicator or the face of the gauge.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.GaugeData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.GaugeData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Taille</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.GeneratorData.FuelConsumptionScale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -23899,8 +23941,9 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Toggles the RTG base on/off.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.GeneratorData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.GeneratorData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Taille</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.GeneratorData.Scale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -23940,8 +23983,9 @@ Note: The primary command pod cannot be deleted.</source>
         <source>The name of the fuel being burnt.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.GeneratorScript.Power" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.GeneratorScript.Power" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Power</source>
+        <target state="translated">Puissance</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.GeneratorScript.Power.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -23956,28 +24000,32 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Simple Scale</source>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
-      <trans-unit id="Parts.GenericPartData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.GenericPartData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Taille</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.Common.Scale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Changes the overall size of the part.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.GyroscopeData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
+      <trans-unit id="Parts.GyroscopeData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="no">
         <source>Gyroscope</source>
+        <target state="translated">Gyroscope</target>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
-      <trans-unit id="Parts.GyroscopeData.PowerScale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.GyroscopeData.PowerScale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Power</source>
+        <target state="translated">Puissance</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.GyroscopeData.PowerScale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Increase the power of the gyroscope at the cost of higher electricity usage.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.GyroscopeScript.Group" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
+      <trans-unit id="Parts.GyroscopeScript.Group" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="no">
         <source>Gyroscope</source>
+        <target state="translated">Gyroscope</target>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
       <trans-unit id="Parts.GyroscopeScript.PowerConsumption" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -24514,8 +24562,9 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <source>Changes the range of rotation.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.JointRotatorData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.JointRotatorData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Taille</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.JointRotatorData.Scale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -24638,8 +24687,9 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <target state="translated">Label</target>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
-      <trans-unit id="Parts.LabelData.Height.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.LabelData.Height.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Height</source>
+        <target state="translated">Hauteur</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.LabelData.HorizontalAlignment.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -24770,8 +24820,9 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <source>Changes the side offset of the wheel's position</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.LandingGearData.Size.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.LandingGearData.Size.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Taille</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.LandingGearData.Size.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -24918,12 +24969,14 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <source>Changes the rotation of the foot.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.LandingLegData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
+      <trans-unit id="Parts.LandingLegData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="no">
         <source>Landing Leg</source>
+        <target state="translated">Jambe d'atterrissage</target>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
-      <trans-unit id="Parts.LandingLegData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.LandingLegData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Taille</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.LandingLegData.SoundVolume.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -25123,8 +25176,9 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <source>The rotation of the light (in degrees).</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.LightPartData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.LightPartData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Taille</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.LightPartData.Scale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -25135,12 +25189,14 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <source>The power consumption of the light.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.MfdData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
+      <trans-unit id="Parts.MfdData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="no">
         <source>Multi-function Display</source>
+        <target state="translated">Écran multifonction</target>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
-      <trans-unit id="Parts.MfdData.Height.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.MfdData.Height.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Height</source>
+        <target state="translated">Hauteur</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.MfdData.Height.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -25441,8 +25497,9 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <source>Changes the range of motion of the piston.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.PistonData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.PistonData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Taille</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.PistonData.Scale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -25549,8 +25606,9 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <source>Reverses the direction the propellers are facing as well as inverting an attached motor's input controller, if 'Sync with motor' is enabled</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.PropellerAssemblyData.Size.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.PropellerAssemblyData.Size.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Taille</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.PropellerAssemblyData.Size.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -25617,16 +25675,18 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <source>Determines if the rcn includes a gimbal.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ReactionControlNozzleData.PowerScale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ReactionControlNozzleData.PowerScale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Power</source>
+        <target state="translated">Puissance</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.ReactionControlNozzleData.PowerScale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Changes the power of the nozzle and its fuel usage.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ReactionControlNozzleData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ReactionControlNozzleData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Taille</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.ReactionControlNozzleData.Scale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -26035,16 +26095,18 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <source>Pod Scale</source>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
-      <trans-unit id="Parts.ScalablePodData.HeightStretch.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ScalablePodData.HeightStretch.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Height</source>
+        <target state="translated">Hauteur</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.ScalablePodData.HeightStretch.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>How stretched the pod is in the vertical axis.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ScalablePodData.RadiusPercent.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ScalablePodData.RadiusPercent.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Radius</source>
+        <target state="translated">Rayon</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.ScalablePodData.RadiusPercent.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -26696,8 +26758,9 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <source>The distance from the edge of the atmosphere where the air density begins to linearly fade to zero.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetAtmosphere.HeightLabel" maxwidth="338" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:338:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="PlanetAtmosphere.HeightLabel" maxwidth="338" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:338:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Height</source>
+        <target state="translated">Hauteur</target>
         <note from="developer">Fits 338px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="PlanetAtmosphere.HeightTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -26844,8 +26907,9 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <source>This celestial body does not support custom maps.</source>
         <note from="developer">Fits 288px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="PlanetBrush.RadiusLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="PlanetBrush.RadiusLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Radius</source>
+        <target state="translated">Rayon</target>
         <note from="developer">Fits 288px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="PlanetBrush.RadiusTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -27269,8 +27333,9 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <source>Local Scale</source>
         <note from="developer">Fits 152px at 16px. planet studio inspector property label</note>
       </trans-unit>
-      <trans-unit id="PlanetObjects.SubStructure.MassLabel" maxwidth="152" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:152:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="PlanetObjects.SubStructure.MassLabel" maxwidth="152" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:152:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Mass</source>
+        <target state="translated">Masse</target>
         <note from="developer">Fits 152px at 16px. planet studio inspector property label</note>
       </trans-unit>
       <trans-unit id="PlanetObjects.SubStructure.MassTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -31902,8 +31967,9 @@ INFO</source>
         <source>Game</source>
         <note from="developer">Fits 157px at 16px. medium button label</note>
       </trans-unit>
-      <trans-unit id="Settings.General.FieldOfView" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Settings.General.FieldOfView" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Field of View</source>
+        <target state="translated">Champ de vision</target>
         <note from="developer">Fits 225px at 16px. settings property label</note>
       </trans-unit>
       <trans-unit id="Settings.General.FieldOfView.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -36594,8 +36660,9 @@ Pour démarrer une nouvelle partie avec ce système, sélectionnez « Nouvelle p
         <target state="translated">Mettre au premier plan</target>
         <note from="developer">Fits 470px at 16px. Vizzy craft property</note>
       </trans-unit>
-      <trans-unit id="Vizzy.CraftProperty.Mfd.Parent" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Vizzy.CraftProperty.Mfd.Parent" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Parent</source>
+        <target state="translated">Parent</target>
         <note from="developer">Fits 470px at 16px. Vizzy craft property</note>
       </trans-unit>
       <trans-unit id="Vizzy.CraftProperty.Mfd.Pivot" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -36634,8 +36701,9 @@ Pour démarrer une nouvelle partie avec ce système, sélectionnez « Nouvelle p
         <source>Opacity</source>
         <note from="developer">Fits 470px at 16px. Vizzy craft property</note>
       </trans-unit>
-      <trans-unit id="Vizzy.CraftProperty.Mfd.SetParent" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Vizzy.CraftProperty.Mfd.SetParent" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Parent</source>
+        <target state="translated">Parent</target>
         <note from="developer">Fits 470px at 16px. Vizzy craft property</note>
       </trans-unit>
       <trans-unit id="Vizzy.CraftProperty.Mfd.SetPivot" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -36917,8 +36985,9 @@ Pour démarrer une nouvelle partie avec ce système, sélectionnez « Nouvelle p
         <source>Local to PCI</source>
         <note from="developer">Fits 470px at 16px. Vizzy craft property</note>
       </trans-unit>
-      <trans-unit id="Vizzy.CraftProperty.Part.Mass" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Vizzy.CraftProperty.Part.Mass" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Mass</source>
+        <target state="translated">Masse</target>
         <note from="developer">Fits 470px at 16px. Vizzy craft property</note>
       </trans-unit>
       <trans-unit id="Vizzy.CraftProperty.Part.MaxID" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -36998,8 +37067,9 @@ Pour démarrer une nouvelle partie avec ce système, sélectionnez « Nouvelle p
         <source>Fuel Mass</source>
         <note from="developer">Fits 470px at 16px. Vizzy craft property</note>
       </trans-unit>
-      <trans-unit id="Vizzy.CraftProperty.Performance.Mass" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Vizzy.CraftProperty.Performance.Mass" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Mass</source>
+        <target state="translated">Masse</target>
         <note from="developer">Fits 470px at 16px. Vizzy craft property</note>
       </trans-unit>
       <trans-unit id="Vizzy.CraftProperty.Performance.MaxActiveEngineThrust" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -37049,8 +37119,9 @@ Pour démarrer une nouvelle partie avec ce système, sélectionnez « Nouvelle p
         <source>Color</source>
         <note from="developer">Fits 470px at 16px. Vizzy craft property</note>
       </trans-unit>
-      <trans-unit id="Vizzy.CraftProperty.Terrain.Height" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Vizzy.CraftProperty.Terrain.Height" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Height</source>
+        <target state="translated">Hauteur</target>
         <note from="developer">Fits 470px at 16px. Vizzy craft property</note>
       </trans-unit>
       <trans-unit id="Vizzy.CraftProperty.Time.FrameDeltaTime" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -38239,16 +38310,19 @@ Parameters can be used to pass data into your custom expression/instruction when
         <source>Hydrosphere Element</source>
         <note from="developer">Fits 470px at 16px. Vizzy block label</note>
       </trans-unit>
-      <trans-unit id="Vizzy.Expression.Planet.mass" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Vizzy.Expression.Planet.mass" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Mass</source>
+        <target state="translated">Masse</target>
         <note from="developer">Fits 470px at 16px. Vizzy block label</note>
       </trans-unit>
-      <trans-unit id="Vizzy.Expression.Planet.parent" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Vizzy.Expression.Planet.parent" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Parent</source>
+        <target state="translated">Parent</target>
         <note from="developer">Fits 470px at 16px. Vizzy block label</note>
       </trans-unit>
-      <trans-unit id="Vizzy.Expression.Planet.radius" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Vizzy.Expression.Planet.radius" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Radius</source>
+        <target state="translated">Rayon</target>
         <note from="developer">Fits 470px at 16px. Vizzy block label</note>
       </trans-unit>
       <trans-unit id="Vizzy.Expression.Planet.soiradius" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -38391,8 +38465,9 @@ Parameters can be used to pass data into your custom expression/instruction when
         <source>The time in seconds it takes for the planet to do a full rotation around its parent.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Vizzy.Expression.Planet.velocity" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Vizzy.Expression.Planet.velocity" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Velocity</source>
+        <target state="translated">Vitesse</target>
         <note from="developer">Fits 470px at 16px. Vizzy block label</note>
       </trans-unit>
       <trans-unit id="Vizzy.Expression.Planet.year" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -39049,12 +39124,14 @@ Parameters can be used to pass data into your custom expression/instruction when
         <source>Specific Impulse</source>
         <note from="developer">Fits 470px at 16px. Vizzy block label</note>
       </trans-unit>
-      <trans-unit id="Vizzy.Operator.String.Friendly.mass" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Vizzy.Operator.String.Friendly.mass" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Mass</source>
+        <target state="translated">Masse</target>
         <note from="developer">Fits 470px at 16px. Vizzy block label</note>
       </trans-unit>
-      <trans-unit id="Vizzy.Operator.String.Friendly.power" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Vizzy.Operator.String.Friendly.power" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Power</source>
+        <target state="translated">Puissance</target>
         <note from="developer">Fits 470px at 16px. Vizzy block label</note>
       </trans-unit>
       <trans-unit id="Vizzy.Operator.String.Friendly.pressure" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -39130,8 +39207,9 @@ Parameters can be used to pass data into your custom expression/instruction when
         <source>The velocity in m/s as text formatted in a user-friendly way.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Vizzy.Operator.String.Friendly.velocity" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Vizzy.Operator.String.Friendly.velocity" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Velocity</source>
+        <target state="translated">Vitesse</target>
         <note from="developer">Fits 470px at 16px. Vizzy block label</note>
       </trans-unit>
       <trans-unit id="Vizzy.Operator.Vector.angle" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -39159,12 +39237,14 @@ Parameters can be used to pass data into your custom expression/instruction when
         <target state="translated">Longueur</target>
         <note from="developer">Fits 470px at 16px. Vizzy block label</note>
       </trans-unit>
-      <trans-unit id="Vizzy.Operator.Vector.max" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Vizzy.Operator.Vector.max" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>max</source>
+        <target state="translated">max</target>
         <note from="developer">Fits 470px at 16px. Vizzy block label</note>
       </trans-unit>
-      <trans-unit id="Vizzy.Operator.Vector.min" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Vizzy.Operator.Vector.min" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>min</source>
+        <target state="translated">min</target>
         <note from="developer">Fits 470px at 16px. Vizzy block label</note>
       </trans-unit>
       <trans-unit id="Vizzy.Operator.Vector.norm" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -39291,8 +39371,9 @@ Parameters can be used to pass data into your custom expression/instruction when
         <source>Lists</source>
         <note from="developer">Fits 250px at 14px bold. Vizzy toolbox category</note>
       </trans-unit>
-      <trans-unit id="Vizzy.Toolbox.Category.MultiFunctionDisplay" maxwidth="250" size-unit="pixel" extradata="font=Header" weblate-flags="max-size:250:1,font-family:Header,font-size:14,font-weight:bold" xml:space="preserve">
+      <trans-unit id="Vizzy.Toolbox.Category.MultiFunctionDisplay" maxwidth="250" size-unit="pixel" extradata="font=Header" weblate-flags="max-size:250:1,font-family:Header,font-size:14,font-weight:bold" xml:space="preserve" approved="no">
         <source>Multi-function Display</source>
+        <target state="translated">Écran multifonction</target>
         <note from="developer">Fits 250px at 14px bold. Vizzy toolbox category</note>
       </trans-unit>
       <trans-unit id="Vizzy.Toolbox.Category.Operators" maxwidth="250" size-unit="pixel" extradata="font=Header" weblate-flags="max-size:250:1,font-family:Header,font-size:14,font-weight:bold" xml:space="preserve">
@@ -39361,8 +39442,9 @@ Parameters can be used to pass data into your custom expression/instruction when
         <source>other</source>
         <note from="developer">Vizzy event variable name</note>
       </trans-unit>
-      <trans-unit id="Vizzy.EventVariable.Velocity" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Vizzy.EventVariable.Velocity" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>velocity</source>
+        <target state="translated">Vitesse</target>
         <note from="developer">Vizzy event variable name</note>
       </trans-unit>
       <trans-unit id="Vizzy.EventVariable.Impulse" extradata="font=Primary" xml:space="preserve">
@@ -40878,6 +40960,10 @@ Upgrade to the {0} to fully unlock Vizzy.</source>
       <trans-unit id="Menu.Contracts.Flair.Station" maxwidth="150" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:150:1,font-family:Primary,font-size:16,priority:122" xml:space="preserve" approved="no">
         <source>Station</source>
         <target state="translated">Station</target>
+      </trans-unit>
+      <trans-unit id="Design.PartConnections.AttachPointName.Bottom" maxwidth="174" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:174:1,font-family:Primary,font-size:16,priority:129" xml:space="preserve" approved="no">
+        <source>Bottom</source>
+        <target state="translated">Bas</target>
       </trans-unit>
     </body>
   </file>
