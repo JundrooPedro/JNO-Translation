@@ -13567,8 +13567,9 @@ Check the log for more info</source>
 Vérifiez le journal de log pour plus d'informations</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Menu.Milestones.CompleteMessage" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Menu.Milestones.CompleteMessage" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>This milestone is complete. Congratulations!</source>
+        <target state="translated">Cette étape est franchie. Félicitations !</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Menu.Milestones.DescriptionPlaceholder" extradata="font=Primary" xml:space="preserve" approved="no">
@@ -13701,8 +13702,9 @@ Pour éviter d'autres crashes, le chargement du véhicule et du site de lancemen
         <target state="needs-translation">EMBAUCHER UN ASTRONAUTE</target>
         <note from="developer">Fits 180px at 16px. primary panel button</note>
       </trans-unit>
-      <trans-unit id="Crew.Assignment.HireConfirm" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Crew.Assignment.HireConfirm" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Do you want to hire a new astronaut for {0}?</source>
+        <target state="translated">Voulez-vous embaucher un nouvel astronaute pour {0} ?</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Crew.Assignment.InsufficientFunds" extradata="font=Primary" xml:space="preserve" approved="no">
@@ -18113,24 +18115,29 @@ Retry this flight, or just undo and exit?</source>
         <source>Select Texture</source>
         <note from="developer">Fits 236px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Level.Tooltip.Exit" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Level.Tooltip.Exit" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Exit Level</source>
+        <target state="translated">Quitter le niveau</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Level.Tooltip.Failed" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Level.Tooltip.Failed" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>You have failed this requirement</source>
+        <target state="translated">Vous n'avez pas rempli cette exigence</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Level.Tooltip.Incomplete" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Level.Tooltip.Incomplete" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>This requirement is incomplete</source>
+        <target state="translated">Cette exigence n'est pas remplie</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Level.Tooltip.PassedForNow" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Level.Tooltip.PassedForNow" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>You have passed this requirement (for now)</source>
+        <target state="translated">Cette exigence est remplie (pour l'instant)</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Level.Tooltip.Retry" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Level.Tooltip.Retry" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Retry Level</source>
+        <target state="translated">Rejouer le niveau</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Level.YouDidIt" maxwidth="286" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:286:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -18981,7 +18988,7 @@ DISABLE</source>
       </trans-unit>
       <trans-unit id="Menu.NewGame.GameType.Career.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Complete contracts, conquer milestones, and explore landmarks to earn money and tech points. Unlock new parts and capabilities in the Tech Tree.</source>
-        <target state="new"></target>
+        <target state="new"/>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Menu.NewGame.GameType.Header" maxwidth="350" size-unit="pixel" extradata="font=Header" weblate-flags="max-size:350:1,font-family:Header,font-size:18,font-weight:bold" xml:space="preserve" approved="no">
@@ -22175,28 +22182,34 @@ EQUIRECTANGULARMAP: Defined when the planet's equirectangular map is generated.
 Cubemap - [MapName]: Defined when a planet brush cubemap (created with the brush flyout) exists for the planet, with [MapName] replaced by the brush cubemap's actual name.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="NoiseFlyout.NameLabel" maxwidth="174" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:174:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="NoiseFlyout.NameLabel" maxwidth="174" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:174:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Name</source>
+        <target state="translated">Nom</target>
         <note from="developer">Fits 174px at 14px. vertex-data flyout label</note>
       </trans-unit>
-      <trans-unit id="NoiseFlyout.SelectElementBeforeAddError" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="NoiseFlyout.SelectElementBeforeAddError" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Please select an element above before clicking the add button.</source>
+        <target state="translated">Veuillez sélectionner un élément ci-dessus avant de cliquer sur le bouton d’ajout.</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="NoiseFlyout.SelectElementBeforeDeleteError" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="NoiseFlyout.SelectElementBeforeDeleteError" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Please select an element above before clicking the delete button.</source>
+        <target state="translated">Veuillez sélectionner un élément ci-dessus avant de cliquer sur le bouton de suppression.</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="NoiseFlyout.SelectElementBeforeDuplicateError" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="NoiseFlyout.SelectElementBeforeDuplicateError" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Select an element before clicking the duplicate button.</source>
+        <target state="translated">Sélectionnez un élément avant de cliquer sur le bouton de duplication.</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="NoiseFlyout.UnusedLabel" maxwidth="174" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:174:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="NoiseFlyout.UnusedLabel" maxwidth="174" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:174:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Unused</source>
+        <target state="translated">Inutilisé</target>
         <note from="developer">Fits 174px at 14px. vertex-data flyout label</note>
       </trans-unit>
-      <trans-unit id="NoiseFlyout.VisibleInBasicViewLabel" maxwidth="174" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:174:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="NoiseFlyout.VisibleInBasicViewLabel" maxwidth="174" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:174:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Visible in Basic View</source>
+        <target state="translated">Visible en vue de base</target>
         <note from="developer">Fits 174px at 14px. vertex-data flyout label</note>
       </trans-unit>
       <trans-unit id="NoiseFlyout.VisibleInBasicViewTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -26821,36 +26834,44 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <target state="translated">SUPPRIMER</target>
         <note from="developer">Fits 150px at 16px. bulk-action confirm button shown while finishing a delete</note>
       </trans-unit>
-      <trans-unit id="PlanetAtmosphere.AtmosphereEndLabel" maxwidth="338" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:338:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="PlanetAtmosphere.AtmosphereEndLabel" maxwidth="338" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:338:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Atmosphere End</source>
+        <target state="translated">Fin de l'atmosphère</target>
         <note from="developer">Fits 338px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="PlanetAtmosphere.AtmosphereEndTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="PlanetAtmosphere.AtmosphereEndTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The threshold at which the atmosphere ends relative to its surface density.</source>
+        <target state="translated">La limite à laquelle l'atmosphère prend fin par rapport à sa densité de surface.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetAtmosphere.Composition.GasLabel" maxwidth="338" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:338:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="PlanetAtmosphere.Composition.GasLabel" maxwidth="338" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:338:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Gas</source>
+        <target state="translated">Gaz</target>
         <note from="developer">Fits 338px at 16px. atmosphere composition editor label</note>
       </trans-unit>
-      <trans-unit id="PlanetAtmosphere.Composition.GasSlot" maxwidth="318" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:318:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
+      <trans-unit id="PlanetAtmosphere.Composition.GasSlot" maxwidth="318" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:318:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="no">
         <source>Gas {0}</source>
+        <target state="translated">Gaz {0}</target>
         <note from="developer">Fits 318px at 16px bold. atmosphere composition editor label</note>
       </trans-unit>
-      <trans-unit id="PlanetAtmosphere.Composition.MassFractionLabel" maxwidth="338" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:338:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="PlanetAtmosphere.Composition.MassFractionLabel" maxwidth="338" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:338:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Mass Fraction</source>
+        <target state="translated">Fraction massique</target>
         <note from="developer">Fits 338px at 16px. atmosphere composition editor label</note>
       </trans-unit>
-      <trans-unit id="PlanetAtmosphere.Composition.Title" maxwidth="318" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:318:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
+      <trans-unit id="PlanetAtmosphere.Composition.Title" maxwidth="318" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:318:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="no">
         <source>Composition</source>
+        <target state="translated">Composition</target>
         <note from="developer">Fits 318px at 16px bold. atmosphere composition editor label</note>
       </trans-unit>
-      <trans-unit id="PlanetAtmosphere.FadeDistanceLabel" maxwidth="338" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:338:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="PlanetAtmosphere.FadeDistanceLabel" maxwidth="338" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:338:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Fade Distance</source>
+        <target state="translated">Distance de fondu</target>
         <note from="developer">Fits 338px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="PlanetAtmosphere.FadeDistanceTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="PlanetAtmosphere.FadeDistanceTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The distance from the edge of the atmosphere where the air density begins to linearly fade to zero.</source>
+        <target state="translated">La distance par rapport au bord de l'atmosphère à partir de laquelle la densité de l'air commence à diminuer linéairement jusqu'à zéro.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="PlanetAtmosphere.HeightLabel" maxwidth="338" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:338:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -26858,64 +26879,72 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <target state="translated">Hauteur</target>
         <note from="developer">Fits 338px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="PlanetAtmosphere.HeightTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="PlanetAtmosphere.HeightTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The physics height is calculated from the atmospheric parameters.</source>
+        <target state="translated">La hauteur physique est calculée à partir des paramètres atmosphériques.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="PlanetAtmosphere.MeanGammaLabel" maxwidth="338" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:338:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Mean Gamma</source>
         <note from="developer">Fits 338px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="PlanetAtmosphere.MeanGammaTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="PlanetAtmosphere.MeanGammaTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The ideal gas mean gamma/specific heat value for the atmospheric composition.</source>
+        <target state="translated">La valeur moyenne du gamma/chaleur spécifique du gaz idéal pour la composition atmosphérique.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="PlanetAtmosphere.MeanMolecularWeightLabel" maxwidth="338" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:338:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Mean Molecular Weight</source>
         <note from="developer">Fits 338px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="PlanetAtmosphere.MeanMolecularWeightTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="PlanetAtmosphere.MeanMolecularWeightTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The mean atomic mass per molecule. Changing this can affect the height of the atmosphere.</source>
+        <target state="translated">La masse atomique moyenne par molécule. La modification de cette valeur peut affecter la hauteur de l'atmosphère.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="PlanetAtmosphere.OverrideReentryTintLabel" maxwidth="338" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:338:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Override Reentry Tint</source>
         <note from="developer">Fits 338px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="PlanetAtmosphere.OverrideReentryTintTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="PlanetAtmosphere.OverrideReentryTintTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Whether to tint the atmospheric reentry effect with a custom color for this planet instead of the default.</source>
+        <target state="translated">Permet de teinter l’effet de rentrée atmosphérique avec une couleur personnalisée pour cette planète, au lieu de la couleur par défaut.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="PlanetAtmosphere.ReentryTintLabel" maxwidth="338" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:338:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Reentry Tint</source>
         <note from="developer">Fits 338px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="PlanetAtmosphere.ReentryTintTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="PlanetAtmosphere.ReentryTintTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The color used to tint the atmospheric reentry effect when Override Reentry Tint is enabled.</source>
+        <target state="translated">La couleur utilisée pour teinter l’effet de rentrée atmosphérique lorsque l’option Forcer la teinte de réentrée est activée.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="PlanetAtmosphere.SurfaceAirDensityLabel" maxwidth="338" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:338:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Surface Air Density</source>
         <note from="developer">Fits 338px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="PlanetAtmosphere.SurfaceAirDensityTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="PlanetAtmosphere.SurfaceAirDensityTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Air density at the surface.</source>
+        <target state="translated">Densité de l'air à la surface.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="PlanetAtmosphere.TempDayLabel" maxwidth="338" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:338:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Temperature - Day</source>
         <note from="developer">Fits 338px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="PlanetAtmosphere.TempDayTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="PlanetAtmosphere.TempDayTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The mean surface temperature during the day.</source>
+        <target state="translated">La température de surface moyenne pendant la journée.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="PlanetAtmosphere.TempNightLabel" maxwidth="338" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:338:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Temperature - Night</source>
         <note from="developer">Fits 338px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="PlanetAtmosphere.TempNightTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="PlanetAtmosphere.TempNightTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The mean surface temperature during the night.</source>
+        <target state="translated">La température de surface moyenne pendant la nuit.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="PlanetBrush.ApplyNoiseLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -26926,8 +26955,9 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <source>If enabled, noise is generated and combined with the cubemap result. This can add higher frequency noise that the cubemap itself can't generate.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetBrush.BlurStrengthTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="PlanetBrush.BlurStrengthTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The strength of the blur effect produced by the brush.</source>
+        <target state="translated">L'intensité de l'effet de flou produit par le pinceau.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="PlanetBrush.BrushSectionLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -26946,32 +26976,36 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <source>Create a new cubemap for the currently selected planet map.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetBrush.DiscardChangesLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="PlanetBrush.DiscardChangesLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Discard Changes</source>
+        <target state="translated">Annuler les modifications</target>
         <note from="developer">Fits 288px at 16px. large button label</note>
       </trans-unit>
       <trans-unit id="PlanetBrush.DiscardChangesTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Discard all changes to the planet map since the last time it was saved.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetBrush.EditMapLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="PlanetBrush.EditMapLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Edit Map</source>
+        <target state="translated">Modifier la carte</target>
         <note from="developer">Fits 288px at 16px. large button label</note>
       </trans-unit>
       <trans-unit id="PlanetBrush.EditMapTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Edit the cubemap for the currently selected planet map.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetBrush.HardnessLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="PlanetBrush.HardnessLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Hardness</source>
+        <target state="translated">Dureté</target>
         <note from="developer">Fits 288px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="PlanetBrush.HardnessTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The hardness of the brush. Reducing this causes the brush's effect to start fading out closer to the center of the brush.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetBrush.LoadMapLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="PlanetBrush.LoadMapLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Load Map</source>
+        <target state="translated">Charger la carte</target>
         <note from="developer">Fits 288px at 16px. large button label</note>
       </trans-unit>
       <trans-unit id="PlanetBrush.LoadMapTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -26982,24 +27016,27 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <source>Select the planet map to edit. Planet maps allow you to manually paint certain details directly onto the celestial body's surface.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetBrush.NoiseOctavesToSkipLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="PlanetBrush.NoiseOctavesToSkipLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Noise Octaves To Skip</source>
+        <target state="translated">Octaves de bruit à ignorer</target>
         <note from="developer">Fits 288px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="PlanetBrush.NoiseOctavesToSkipTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The number of noise octaves to skip when combining noise with a planet map. The first few octaves are typically the strongest, and it's usually best to skip these; otherwise they can greatly impact the result, possibly clobbering the look of the custom map. Including the later octaves can be very helpful to provide finer details the planet map's resolution can't handle.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetBrush.NoiseStrengthLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="PlanetBrush.NoiseStrengthLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Noise Strength</source>
+        <target state="translated">Intensité du bruit</target>
         <note from="developer">Fits 288px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="PlanetBrush.NoiseStrengthTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The strength of the noise that will be combined with the cubemap data.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetBrush.NoMapsLabel" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="PlanetBrush.NoMapsLabel" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>This celestial body does not support custom maps.</source>
+        <target state="translated">Ce corps céleste ne prend pas en charge les cartes personnalisées.</target>
         <note from="developer">Fits 288px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="PlanetBrush.RadiusLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -27011,40 +27048,45 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <source>The radius of the brush</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetBrush.RemoveMapLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="PlanetBrush.RemoveMapLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Remove Map</source>
+        <target state="translated">Supprimer la carte</target>
         <note from="developer">Fits 288px at 16px. large button label</note>
       </trans-unit>
       <trans-unit id="PlanetBrush.RemoveMapTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Remove the cubemap from the currently selected planet map.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetBrush.SaveChangesLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="PlanetBrush.SaveChangesLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Save Changes</source>
+        <target state="translated">Sauvegarder les changements</target>
         <note from="developer">Fits 288px at 16px. large button label</note>
       </trans-unit>
       <trans-unit id="PlanetBrush.SaveChangesTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Save changes to the planet map. This writes to the file immediately and doesn't require re-saving the celestial body. Take care: it can affect multiple celestial bodies or copies of this body if they all share the same file.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetBrush.ShowMapLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="PlanetBrush.ShowMapLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Show Map</source>
+        <target state="translated">Afficher la carte</target>
         <note from="developer">Fits 288px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="PlanetBrush.ShowMapTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Toggles the display of the map on and off.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetBrush.StrengthLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="PlanetBrush.StrengthLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Strength</source>
+        <target state="translated">Intensité</target>
         <note from="developer">Fits 288px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="PlanetBrush.StrengthTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The strength of the brush's effect.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetBrush.Title" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="PlanetBrush.Title" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Brush</source>
+        <target state="translated">Pinceau</target>
         <note from="developer">Fits 288px at 16px. section header</note>
       </trans-unit>
       <trans-unit id="PlanetBrush.ValueLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -27056,32 +27098,36 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <source>The grayscale color value applied at the brush strokes. The data itself is grayscale, but the color gradient above is used to represent it.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetBrush.VisualizationLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="PlanetBrush.VisualizationLabel" maxwidth="288" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:288:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Visualization</source>
+        <target state="translated">Visualisation</target>
         <note from="developer">Fits 288px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="PlanetBrush.VisualizationTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The color gradient used to represent the values of the planet map. Ultimately, the planet map is like a single-channel texture; what it does depends entirely on the specific planet map for the current celestial body. Some maps represent continents, biomes, mountains, or anything else, and some gradients depict the result better than simple grayscale. This gradient has no real impact on the map's data; it's simply a tool for visualizing it.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.AddBiome.BiomeIndexLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.AddBiome.BiomeIndexLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Biome Index</source>
+        <target state="translated">Indice de biome</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
       <trans-unit id="PlanetModifier.AddBiome.BiomeIndexTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The index of the biome to add, with the strength of this biome defined by the modifier input value.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.BasicArithmetic.InputCLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.BasicArithmetic.InputCLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Input C</source>
+        <target state="translated">Entrée C</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
       <trans-unit id="PlanetModifier.BasicArithmetic.InputCTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The constant value 'C' input.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.BasicArithmetic.OperationLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.BasicArithmetic.OperationLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Operation</source>
+        <target state="translated">Opération</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
       <trans-unit id="PlanetModifier.BasicArithmetic.OperationTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -27092,16 +27138,18 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <source>The base color of the color bands generated by this entry.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.ColorBands.BandBlendWeightRangeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.ColorBands.BandBlendWeightRangeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Blend Weight Range</source>
+        <target state="translated">Plage de poids du mélange</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
       <trans-unit id="PlanetModifier.ColorBands.BandBlendWeightTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The minimum and maximum blend weight for color bands generated by this input. Higher blend weights produce larger areas of blending between two color bands; lower blend weights produce sharper transitions.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.ColorBands.BandColorLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.ColorBands.BandColorLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Color</source>
+        <target state="translated">Couleur</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
       <trans-unit id="PlanetModifier.ColorBands.BandColorVarianceTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -27112,24 +27160,27 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <source>The core weight of the band. This is the weight value used for the primary color only with no blending.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.ColorBands.BandCoreWeightRangeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.ColorBands.BandCoreWeightRangeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Core Weight Range</source>
+        <target state="translated">Plage du poids du noyau</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
       <trans-unit id="PlanetModifier.ColorBands.BandCoreWeightTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The minimum and maximum core weight for color bands generated by this input. Higher core weights can result in larger areas of non-blended color bands.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.ColorBands.BandCountRangeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.ColorBands.BandCountRangeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Band Count Range</source>
+        <target state="translated">Plage de nombre de bandes</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
       <trans-unit id="PlanetModifier.ColorBands.BandCountTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The minimum and maximum number of color bands to be generated by this input.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.ColorBands.BandHsvVarianceLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.ColorBands.BandHsvVarianceLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>HSV Variance</source>
+        <target state="translated">Variance HSV</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
       <trans-unit id="PlanetModifier.ColorBands.BandLowerBlendTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -27140,44 +27191,52 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <source>The upper blend weight of the band. This is the weight value used for blending half way to the band above it.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.ColorBands.ColorBandsLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.ColorBands.ColorBandsLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Color Bands</source>
+        <target state="translated">Bandes de couleur</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.ColorBands.GenerateColorBandsLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.ColorBands.GenerateColorBandsLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Generate Color Bands</source>
+        <target state="translated">Générer des bandes de couleur</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.ColorBands.RandomColorBandsLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.ColorBands.RandomColorBandsLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Random Color Bands</source>
+        <target state="translated">Bandes de couleur aléatoires</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.Craters.GroupLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.Craters.GroupLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Craters</source>
+        <target state="translated">Cratères</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.Craters.ShapeNoiseGroupLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.Craters.ShapeNoiseGroupLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Crater Shape Noise</source>
+        <target state="translated">Bruit de forme des cratères</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.CratersFast.CustomShapeEnabledLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.CratersFast.CustomShapeEnabledLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Custom Shape Enabled</source>
+        <target state="translated">Forme personnalisée activée</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
       <trans-unit id="PlanetModifier.CratersFast.CustomShapeEnabledTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>If enabled, this pass uses the custom crater shape curve defined in it for the craters it generates. Otherwise, this pass uses the default crater shape curve defined by the modifier.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.CratersFast.CustomShapeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.CratersFast.CustomShapeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Custom Shape</source>
+        <target state="translated">Forme personnalisée</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
       <trans-unit id="PlanetModifier.CratersFast.CustomShapeTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The custom crater shape curve used for craters generated in this pass only (if enabled).</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.DebugVisualize.ColorLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.DebugVisualize.ColorLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Color</source>
+        <target state="translated">Couleur</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
       <trans-unit id="PlanetModifier.DebugVisualize.ColorTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -27192,88 +27251,100 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <source>The minimum value of the input. This is used to create the range of values to be represented by the color gradient.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.DebugVisualize.PresetLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.DebugVisualize.PresetLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Preset</source>
+        <target state="translated">Préréglage</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
       <trans-unit id="PlanetModifier.DebugVisualize.PresetTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>An option to choose from a few preset color gradients, rather than building your own custom color gradient.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.DebugVisualizeBiomes.UnknownBiome" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.DebugVisualizeBiomes.UnknownBiome" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Unknown Biome</source>
+        <target state="translated">Biome inconnu</target>
         <note from="developer">Fits 386px at 14px. property label</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.Expression.ExpressionLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.Expression.ExpressionLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Expression</source>
+        <target state="translated">Expression</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
       <trans-unit id="PlanetModifier.Expression.ExpressionTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The expression to be evaluated.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.Expression.StatusLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.Expression.StatusLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Status</source>
+        <target state="translated">Statut</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.GetBiomeStrength.BiomeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.GetBiomeStrength.BiomeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Biome</source>
+        <target state="translated">Biome</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
       <trans-unit id="PlanetModifier.GetBiomeStrength.BiomeTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The biome for which to get the strength value (a value between 0 and 1)</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.GetCombinedBiomeStrength.BiomeFormat" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.GetCombinedBiomeStrength.BiomeFormat" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Biome {0}</source>
+        <target state="translated">Biome {0}</target>
         <note from="developer">Fits 386px at 14px. property label</note>
       </trans-unit>
       <trans-unit id="PlanetModifier.GetCombinedBiomeStrength.BiomeTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>One of the biomes of which the strength will be combined and added to the output data.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.HemisphereBiomeSwap.SourceBiomeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.HemisphereBiomeSwap.SourceBiomeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Source Biome</source>
+        <target state="translated">Biome source</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
       <trans-unit id="PlanetModifier.HemisphereBiomeSwap.SourceBiomeTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The biome in the southern hemisphere to be replaced with the target biome.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.HemisphereBiomeSwap.TargetBiomeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.HemisphereBiomeSwap.TargetBiomeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Target Biome</source>
+        <target state="translated">Biome cible</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
       <trans-unit id="PlanetModifier.HemisphereBiomeSwap.TargetBiomeTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The biome to replace the source biome in the southern hemisphere.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.LayeredBiomes.DefaultBiomeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.LayeredBiomes.DefaultBiomeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Default Biome</source>
+        <target state="translated">Biome par défaut</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
       <trans-unit id="PlanetModifier.LayeredBiomes.DefaultBiomeTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The default biome to be assigned if there is assigned biome strength remaining after evaluating all layers and inputs.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.LayeredBiomes.OtherBiomeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.LayeredBiomes.OtherBiomeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Other Biome</source>
+        <target state="translated">Autre biome</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
       <trans-unit id="PlanetModifier.LayeredBiomes.OtherBiomeTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The other biome being assigned by the input if the input type assigns two biomes.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.LayeredBiomes.PrimaryBiomeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.LayeredBiomes.PrimaryBiomeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Primary Biome</source>
+        <target state="translated">Biome principal</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
       <trans-unit id="PlanetModifier.LayeredBiomes.PrimaryBiomeTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The primary biome being assigned by the input.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.SimpleBiomeRedistribution.BiomeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.SimpleBiomeRedistribution.BiomeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Biome</source>
+        <target state="translated">Biome</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
       <trans-unit id="PlanetModifier.SimpleBiomeRedistribution.BiomeTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -27288,8 +27359,9 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <source>Unnamed Biome</source>
         <note from="developer">Fits 386px at 14px. property label</note>
       </trans-unit>
-      <trans-unit id="PlanetModifier.SimpleBiomes.BiomeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
+      <trans-unit id="PlanetModifier.SimpleBiomes.BiomeLabel" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve" approved="no">
         <source>Biome</source>
+        <target state="translated">Biome</target>
         <note from="developer">Fits 386px at 14px. vertex-data flyout label</note>
       </trans-unit>
       <trans-unit id="PlanetModifier.SimpleBiomes.BiomeNotFound" extradata="font=Primary" xml:space="preserve">
@@ -27300,8 +27372,9 @@ Curve - The output will be evaluated on a user defined curve with the input axis
         <source>The biome for this biome range.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="PlanetObjects.LaunchLocation.NoStructureBelowError" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="PlanetObjects.LaunchLocation.NoStructureBelowError" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>No structure was found below the launch location at its current position.</source>
+        <target state="translated">Aucune structure n'a été trouvée sous l'emplacement de lancement à sa position actuelle.</target>
         <note from="developer">property label</note>
       </trans-unit>
       <trans-unit id="PlanetObjects.LaunchLocation.SnapToStructureLabel" maxwidth="152" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:152:1,font-family:Primary,font-size:16" xml:space="preserve">
