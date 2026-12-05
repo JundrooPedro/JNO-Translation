@@ -229,7 +229,7 @@
       </trans-unit>
       <trans-unit id="Career.Contracts.Payload.LostPrompt" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>We can't find the payload part. Would you like me to check your current craft for it?</source>
-        <target state="translated">Wir können die Nutzlast nicht finden. Soll ich dein aktuelles Gefährt nach ihr durchsuchen?</target>
+        <target state="translated">Wir können das Nutzlastbauteil nicht finden. Soll ich dein aktuelles Fahrzeug danach durchsuchen?</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Career.Contracts.Payload.MissingTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
@@ -294,7 +294,7 @@
       </trans-unit>
       <trans-unit id="Career.Contracts.PayloadDetached.DefaultDescription" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Detach the payload</source>
-        <target state="translated">Entkopple die Nutzlast</target>
+        <target state="translated">Nutzlast abtrennen</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Career.Contracts.TrackedLaunch.DefaultDescription" extradata="font=Primary" xml:space="preserve" approved="no">
@@ -304,7 +304,7 @@
       </trans-unit>
       <trans-unit id="Career.Contracts.TrackedLaunch.FlightDescription" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>This contract is assigned to other craft&lt;br&gt;Click the button to update it</source>
-        <target state="translated">Dieser Auftrag ist einem anderen Gefährt zugewiesen. Drücke den Knopf, um ihn zu übertragen</target>
+        <target state="translated">Dieser Auftrag ist einem anderen Fahrzeug zugeordnet&lt;br&gt;Klicke auf die Schaltfläche, um die Zuordnung zu aktualisieren</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Career.Contracts.TrackedLaunch.TrackThisCraftPrompt" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
@@ -13051,24 +13051,29 @@ Are you sure you want to cancel this contract?</source>
         <source>CANCEL</source>
         <note from="developer">Fits 150px at 16px. primary button</note>
       </trans-unit>
-      <trans-unit id="Menu.Contracts.PrimaryButton.Completed" maxwidth="150" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:150:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Menu.Contracts.PrimaryButton.Completed" maxwidth="150" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:150:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>COMPLETED</source>
+        <target state="translated">Abgeschlossen</target>
         <note from="developer">Fits 150px at 16px. primary button (disabled state)</note>
       </trans-unit>
-      <trans-unit id="Menu.Contracts.PrimaryButton.UnReject" maxwidth="150" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:150:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Menu.Contracts.PrimaryButton.UnReject" maxwidth="150" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:150:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>UN-REJECT</source>
+        <target state="translated">Ablehnung aufheben</target>
         <note from="developer">Fits 150px at 16px. primary button</note>
       </trans-unit>
-      <trans-unit id="Menu.Contracts.RefreshDialog.Message" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Menu.Contracts.RefreshDialog.Message" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Would you like to refresh the current selection of contracts? This will not affect contracts that you have already accepted.</source>
+        <target state="translated">Möchtest du die aktuelle Auswahl an Aufträgen aktualisieren? Bereits angenommene Aufträge bleiben davon unberührt.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Menu.Contracts.RejectDialog.Message" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Menu.Contracts.RejectDialog.Message" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Reject this contract? Rejected contracts won't be shown again, but you can un-reject them anytime by opening the context menu at the top right and toggling the Show Rejected filter.</source>
+        <target state="translated">Diesen Auftrag ablehnen? Abgelehnte Aufträge werden nicht mehr angezeigt. Du kannst die Ablehnung jedoch jederzeit rückgängig machen, indem du das Kontextmenü oben rechts öffnest und den Filter „Abgelehnte anzeigen“ aktivierst.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Menu.Contracts.ResetDialog.Message" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
-        <source>Are you sure you want to reset this contract? You'll lose all progress on it.\n\nYou won't often need to reset a contract, but it can help in cases where a contract is attached to the wrong craft. </source>
+      <trans-unit id="Menu.Contracts.ResetDialog.Message" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
+        <source>Are you sure you want to reset this contract? You'll lose all progress on it.\n\nYou won't often need to reset a contract, but it can help in cases where a contract is attached to the wrong craft.</source>
+        <target state="translated">Möchtest du diesen Auftrag wirklich zurücksetzen? Dabei geht der gesamte bisherige Fortschritt verloren.\n\nNormalerweise ist es nicht notwendig, einen Auftrag zurückzusetzen. Es kann jedoch hilfreich sein, wenn ein Auftrag dem falschen Fahrzeug zugeordnet wurde.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Menu.Contracts.Title" maxwidth="320" size-unit="pixel" extradata="font=Header" weblate-flags="max-size:320:1,font-family:Header,font-size:24,font-weight:bold" xml:space="preserve" approved="no">
@@ -13076,12 +13081,14 @@ Are you sure you want to cancel this contract?</source>
         <target state="translated">AUFTRÄGE</target>
         <note from="developer">Fits 320px at 24px bold. list view title</note>
       </trans-unit>
-      <trans-unit id="Menu.Contracts.UnlockCustomerFeature" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Menu.Contracts.UnlockCustomerFeature" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>unlock this customer and their contracts.</source>
+        <target state="translated">Schalte diesen Kunden und seine Aufträge frei.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Menu.Contracts.UnrejectDialog.Message" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Menu.Contracts.UnrejectDialog.Message" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Confirm that you want to remove this contract from your rejection list. You may not see this exact contract again, but you might start seeing more contracts like it.</source>
+        <target state="translated">Bestätige, dass du diesen Auftrag aus deiner Liste abgelehnter Aufträge entfernen möchtest. Möglicherweise wird dir genau dieser Auftrag nicht erneut angezeigt, dafür können aber wieder ähnliche Aufträge erscheinen.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Menu.Education.Message" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
@@ -15218,16 +15225,19 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <source>Command pod is too far away.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Flight.Contracts.Deadline.DaysFormat" maxwidth="90" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:90:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Flight.Contracts.Deadline.DaysFormat" maxwidth="90" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:90:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>{0:n1} days</source>
+        <target state="translated">{0:n1} Tage</target>
         <note from="developer">Fits 90px at 16px. contract row value</note>
       </trans-unit>
-      <trans-unit id="Flight.Contracts.Deadline.DaysOverdueFormat" maxwidth="90" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:90:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Flight.Contracts.Deadline.DaysOverdueFormat" maxwidth="90" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:90:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>{0:n1} days overdue</source>
+        <target state="translated">{0:n1} T. überfällig</target>
         <note from="developer">Fits 90px at 16px. contract row value (overdue)</note>
       </trans-unit>
-      <trans-unit id="Flight.Contracts.Deadline.Label" maxwidth="280" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:280:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Flight.Contracts.Deadline.Label" maxwidth="280" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:280:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Deadline</source>
+        <target state="translated">Frist</target>
         <note from="developer">Fits 280px at 16px. contract row label</note>
       </trans-unit>
       <trans-unit id="Flight.Controls.EvaInputsSwapped" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
