@@ -13204,12 +13204,14 @@ Total Fuel: {0}</source>
         <source>You are not allowed to take control of {0} from this menu.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Menu.ActiveCrafts.ResumeFailed" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Menu.ActiveCrafts.ResumeFailed" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Unable to resume the craft because it cannot be loaded.</source>
+        <target state="translated">Impossible de reprendre le contrôle du véhicule car il ne peut pas être chargé.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Menu.CareerSelector.Title" maxwidth="320" size-unit="pixel" extradata="font=Header" weblate-flags="max-size:320:1,font-family:Header,font-size:24,font-weight:bold" xml:space="preserve">
+      <trans-unit id="Menu.CareerSelector.Title" maxwidth="320" size-unit="pixel" extradata="font=Header" weblate-flags="max-size:320:1,font-family:Header,font-size:24,font-weight:bold" xml:space="preserve" approved="no">
         <source>Career Modes</source>
+        <target state="translated">Modes carrières</target>
         <note from="developer">Fits 320px at 24px bold. list view title</note>
       </trans-unit>
       <trans-unit id="Menu.Challenges" maxwidth="320" size-unit="pixel" extradata="font=Header" weblate-flags="max-size:320:1,font-family:Header,font-size:24,font-weight:bold" xml:space="preserve">
@@ -13619,8 +13621,9 @@ Pour éviter d'autres crashes, le chargement du véhicule et du site de lancemen
         <target state="translated">Impossible de récupérer le texte des nouveautés… Réessayez plus tard.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Menu.WhatsNew.ErrorTwo" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Menu.WhatsNew.ErrorTwo" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Could not get the What's New text. Please, try again later.</source>
+        <target state="translated">Impossible de récupérer le texte des nouveautés. Veuillez réessayer plus tard.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Modifier.Common.MaxInputValue" maxwidth="386" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:386:1,font-family:Primary,font-size:14" xml:space="preserve">
@@ -18328,20 +18331,23 @@ Beware of part damage from excessive heat during re-entry.</source>
         <source>Lateral Movement &lt; {0}m</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Levels.Requirements.SurfaceVelocity.Format" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Levels.Requirements.SurfaceVelocity.Format" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Surface Velocity &gt; {0}</source>
+        <target state="translated">Vitesse au sol &gt; {0}</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Levels.SatelliteRendezvous.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Build a rocket, launch from Droo, and rendezvous with the satellite already in orbit. This is an extremely challenging endeavor, far harder than Luna Landing.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Levels.SatelliteRendezvous.MissingDockingPortMessage" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Levels.SatelliteRendezvous.MissingDockingPortMessage" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>You need a docking port to dock with the satellite!</source>
+        <target state="translated">Il vous faut un port d'amarrage pour vous amarrer au satellite !</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Levels.SatelliteRendezvous.Name" maxwidth="536" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:536:1,font-family:Primary,font-size:20" xml:space="preserve">
+      <trans-unit id="Levels.SatelliteRendezvous.Name" maxwidth="536" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:536:1,font-family:Primary,font-size:20" xml:space="preserve" approved="no">
         <source>Satellite Rendezvous</source>
+        <target state="translated">Rendez-vous satellite</target>
         <note from="developer">Fits 536px at 20px. property label</note>
       </trans-unit>
       <trans-unit id="Levels.ShuttleLanding.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -18350,16 +18356,18 @@ Beware of part damage from excessive heat during re-entry.</source>
  Would you please lend us a hand?</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Levels.ShuttleLanding.Name" maxwidth="536" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:536:1,font-family:Primary,font-size:20" xml:space="preserve">
+      <trans-unit id="Levels.ShuttleLanding.Name" maxwidth="536" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:536:1,font-family:Primary,font-size:20" xml:space="preserve" approved="no">
         <source>Shuttle Landing</source>
+        <target state="needs-translation">Atterrissage de la navette</target>
         <note from="developer">Fits 536px at 20px. property label</note>
       </trans-unit>
       <trans-unit id="Levels.TimedOrbit.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>See how quickly you can orbit Droo. Your Periapsis must be at least 100km for the orbit to count. You have 5 minutes from launch.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Levels.TimedOrbit.Name" maxwidth="536" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:536:1,font-family:Primary,font-size:20" xml:space="preserve">
+      <trans-unit id="Levels.TimedOrbit.Name" maxwidth="536" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:536:1,font-family:Primary,font-size:20" xml:space="preserve" approved="no">
         <source>Timed Orbit</source>
+        <target state="translated">Orbite chronométrée</target>
         <note from="developer">Fits 536px at 20px. property label</note>
       </trans-unit>
       <trans-unit id="Levels.TutorialFirstFlight.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -18371,8 +18379,9 @@ Contract Description:
 You've already tried to jump as far as possible from the runway; now you have to take off from it. Be wise and get some wings, or yolo it and find an alternative, you do you.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Levels.TutorialFirstFlight.Name" maxwidth="536" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:536:1,font-family:Primary,font-size:20" xml:space="preserve">
+      <trans-unit id="Levels.TutorialFirstFlight.Name" maxwidth="536" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:536:1,font-family:Primary,font-size:20" xml:space="preserve" approved="no">
         <source>Like a Bird</source>
+        <target state="translated">Comme un oiseau</target>
         <note from="developer">Fits 536px at 20px. property label</note>
       </trans-unit>
       <trans-unit id="Levels.TutorialFirstOrbit.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -18389,26 +18398,39 @@ Can you go to orbit? I need you near specific orbits and I know you can get ther
         <target state="translated">Orbite de Droo</target>
         <note from="developer">Fits 536px at 20px. property label</note>
       </trans-unit>
-      <trans-unit id="Levels.TutorialFirstPayload.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Levels.TutorialFirstPayload.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Play the career contract tutorial 'Going High'.
 
 This tutorial covers the basics of staging and payloads.
 
 Contract Description:
 Droo's atmosphere ends right under 80km. Can you go to space to expose a probe a scientist sent me?</source>
+        <target state="translated">Jouez au tutoriel du contrat de carrière « Monter haut ».
+
+Ce tutoriel couvre les bases du système d'étages et des charges utiles.
+
+Description du contrat :
+L'atmosphère de Droo se termine juste en dessous de 80 km. Pouvez-vous aller dans l'espace pour exposer une sonde qu'un scientifique m'a envoyée ?</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Levels.TutorialFirstPayload.Name" maxwidth="536" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:536:1,font-family:Primary,font-size:20" xml:space="preserve">
+      <trans-unit id="Levels.TutorialFirstPayload.Name" maxwidth="536" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:536:1,font-family:Primary,font-size:20" xml:space="preserve" approved="no">
         <source>Going High</source>
+        <target state="translated">Monter haut</target>
         <note from="developer">Fits 536px at 20px. property label</note>
       </trans-unit>
-      <trans-unit id="Levels.TutorialFirstRace.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Levels.TutorialFirstRace.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Play the career contract tutorial 'Learning To Fly'.
 
 This tutorial guides you through a simple route to practice take off and landing.
 
 Contract Description:
 This is a time trial for planes, so get your gloves tight! Go through all checkpoints in order before time runs out.</source>
+        <target state="translated">Jouez au tutoriel du contrat de carrière « Apprendre à voler ».
+
+Ce tutoriel vous guide à travers une route simple pour vous entraîner au décollage et à l'atterrissage.
+
+Description du contrat :
+Il s'agit d'un contre-la-montre pour avions, alors serrez bien vos gants ! Passez par tous les points de contrôle dans l'ordre avant la fin du temps imparti.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Levels.TutorialFirstRace.Name" maxwidth="536" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:536:1,font-family:Primary,font-size:20" xml:space="preserve" approved="no">
@@ -18416,13 +18438,19 @@ This is a time trial for planes, so get your gloves tight! Go through all checkp
         <target state="translated">Apprendre à voler</target>
         <note from="developer">Fits 536px at 20px. property label</note>
       </trans-unit>
-      <trans-unit id="Levels.TutorialTheJump.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Levels.TutorialTheJump.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Play the career contract tutorial 'The Jump'.
 
 This tutorial teaches the basics of building and driving a very simple wheeled ground vehicle.
 
 Contract Description:
 One advantage of a huge ramp on a cliff's edge is you can fly without much effort. Go airborne for more than 150m after jumping from the end of the runway.</source>
+        <target state="translated">Jouez au tutoriel du contrat de carrière « Le saut ».
+
+Ce tutoriel apprend les bases de la construction et de la conduite d'un véhicule terrestre à roues très simple.
+
+Description du contrat :
+Un avantage d'une rampe énorme au bord d'une falaise est que vous pouvez voler sans beaucoup d'effort. Envolez-vous sur plus de 150 m après avoir sauté depuis l'extrémité de la piste.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Levels.TutorialTheJump.Name" maxwidth="536" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:536:1,font-family:Primary,font-size:20" xml:space="preserve" approved="no">
@@ -18430,13 +18458,19 @@ One advantage of a huge ramp on a cliff's edge is you can fly without much effor
         <target state="translated">Le saut</target>
         <note from="developer">Fits 536px at 20px. property label</note>
       </trans-unit>
-      <trans-unit id="Levels.TutorialVerticalShot.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Levels.TutorialVerticalShot.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Play the career contract tutorial 'Vertical Shot'.
 
 This tutorial teaches the basics of building and launching a simple rocket, and briefly covers the flight user interface.
 
 Contract Description:
 When you send your fireworks high enough, hitting a house in the village can become a huge problem, but going too far makes finding the scraps annoying. Crash no further than 20km, but no closer than 500m from the launchpad.</source>
+        <target state="translated">Jouez au tutoriel du contrat de carrière « Tir vertical ».
+
+Ce tutoriel vous apprend les bases de la construction et du lancement d'une fusée simple, et présente brièvement l'interface utilisateur de vol.
+
+Description du contrat :
+Lorsque vous envoyez vos feux d'artifice assez haut, toucher une maison du village peut devenir un énorme problème, mais aller trop loin rend la recherche des débris pénible. Ne vous écrasez pas à plus de 20 km, mais pas plus près de 500 m du pas de tir.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Levels.TutorialVerticalShot.Name" maxwidth="536" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:536:1,font-family:Primary,font-size:20" xml:space="preserve">
@@ -18447,28 +18481,34 @@ When you send your fireworks high enough, hitting a house in the village can bec
         <source>Confirm that you want to delete the active craft '{0}'</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Menu.ActiveCrafts.Details.Altitude" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Menu.ActiveCrafts.Details.Altitude" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Altitude</source>
+        <target state="translated">Altitude</target>
         <note from="developer">Fits 200px at 16px. list view detail field</note>
       </trans-unit>
-      <trans-unit id="Menu.ActiveCrafts.Details.Altitude.Ground" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Menu.ActiveCrafts.Details.Altitude.Ground" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Ground</source>
+        <target state="translated">Sol</target>
         <note from="developer">Fits 200px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Menu.ActiveCrafts.Details.Apoapsis" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Menu.ActiveCrafts.Details.Apoapsis" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Apoapsis</source>
+        <target state="translated">Apoapside</target>
         <note from="developer">Fits 200px at 16px. list view detail field</note>
       </trans-unit>
-      <trans-unit id="Menu.ActiveCrafts.Details.Crew" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Menu.ActiveCrafts.Details.Crew" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Crew</source>
+        <target state="translated">Équipage</target>
         <note from="developer">Fits 200px at 16px. list view detail field</note>
       </trans-unit>
-      <trans-unit id="Menu.ActiveCrafts.Details.Eccentricity" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Menu.ActiveCrafts.Details.Eccentricity" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Eccentricity</source>
+        <target state="translated">Excentricité</target>
         <note from="developer">Fits 200px at 16px. list view detail field</note>
       </trans-unit>
-      <trans-unit id="Menu.ActiveCrafts.Details.Inclination" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Menu.ActiveCrafts.Details.Inclination" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Inclination</source>
+        <target state="translated">Inclinaison</target>
         <note from="developer">Fits 200px at 16px. list view detail field</note>
       </trans-unit>
       <trans-unit id="Menu.ActiveCrafts.Details.Orbit" extradata="font=Primary" xml:space="preserve" approved="no">
@@ -29870,8 +29910,9 @@ Please check the orbits colored red and fix the issue(s).</source>
         <source>View Challenges</source>
         <note from="developer">Fits 265px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Play.Challenges.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Play.Challenges.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>View the list of challenges and practice missions available to play.</source>
+        <target state="translated">Consultez la liste des défis et missions d'entraînement disponibles.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Play.Challenges.Name" maxwidth="536" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:536:1,font-family:Primary,font-size:20" xml:space="preserve">
@@ -37322,16 +37363,19 @@ Pour démarrer une nouvelle partie avec ce système, sélectionnez « Nouvelle p
         <target state="translated">L'altitude actuelle de du véhicule au-dessus du fond marin, en mètres. Elle est identique à l'AGL lorsque le véhicule n'est pas au-dessus de l'eau.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Vizzy.CraftProperty.Tooltip.Altitude.ASL" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Vizzy.CraftProperty.Tooltip.Altitude.ASL" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The craft's current altitude above sea level in meters.</source>
+        <target state="translated">L'altitude actuelle du véhicule au-dessus du niveau de la mer, en mètres.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Vizzy.CraftProperty.Tooltip.Atmosphere.AirDensity" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Vizzy.CraftProperty.Tooltip.Atmosphere.AirDensity" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The air density of the atmosphere at the craft's current position in kg/m3.</source>
+        <target state="translated">La densité de l'atmosphère à la position actuelle du véhicule, en kg/m3.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Vizzy.CraftProperty.Tooltip.Atmosphere.AirPressure" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Vizzy.CraftProperty.Tooltip.Atmosphere.AirPressure" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The air pressure of the atmosphere at the craft's current position in Pa.</source>
+        <target state="translated">La pression atmosphérique à la position actuelle du véhicule, en Pa.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Vizzy.CraftProperty.Tooltip.Atmosphere.Composition" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
