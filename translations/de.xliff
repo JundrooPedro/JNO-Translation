@@ -381,7 +381,9 @@
         <source>You have completed tier [highlight]{0}[/highlight] of [highlight]{1}[/highlight] by exceeding {2}
 
 &lt;size=85%&gt;&lt;color=#ffffff50&gt;{3}&lt;/color&gt;&lt;/size&gt;</source>
-        <target state="translated">Du hast Stufe [highlight]{0}[/highlight] von [highlight]{1}[/highlight] abgeschlossen durch Überschreitung von {2} &lt;size=85%&gt;&lt;color=#ffffff50&gt;{3}&lt;/color&gt;&lt;/size&gt;</target>
+        <target state="translated">Du hast Stufe [highlight]{0}[/highlight] von [highlight]{1}[/highlight] abgeschlossen durch Überschreitung von {2}
+
+ &lt;size=85%&gt;&lt;color=#ffffff50&gt;{3}&lt;/color&gt;&lt;/size&gt;</target>
         <note from="developer">reward message when a milestone tier is completed; {0} is the tier number, {1} is the planet+milestone label, {2} is the formatted threshold value, {3} is the milestone description</note>
       </trans-unit>
       <trans-unit id="Career.Milestones.PlanetPrefixFormat" extradata="kind=format;font=Primary" xml:space="preserve" approved="no">
@@ -913,7 +915,7 @@ Masse: {2}&lt;/b&gt;</target>
       </trans-unit>
       <trans-unit id="Career.Validation.TooManyActiveCrafts" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Can't launch: there are {0} active craft(s) and your Tech Tree allows only {1}. Open the Map from the main menu to recover or destroy active crafts.</source>
-        <target state="needs-translation">Start nicht möglich: Es gibt {0} aktive Gefährte und dein Techbaum erlaubt nur {1]. Benutze den Dialog 'Flug fortsetzen' im Hauptmenü, um aktive Gefährte zu entfernen.</target>
+        <target state="translated">Start nicht möglich: Es gibt {0} aktive Gefährte, dein Tech-Baum erlaubt nur {1}. Benutze den Dialog 'Flug fortsetzen' im Hauptmenü, um aktive Gefährte zu entfernen.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Career.Validation.WheelBrakeTorqueTooHigh" extradata="font=Primary" xml:space="preserve" approved="no">
@@ -7108,7 +7110,7 @@ Masse: {2}&lt;/b&gt;</target>
       </trans-unit>
       <trans-unit id="Career.Contracts.GrandTour.Long" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>After blowing our whole budget building the infrastructure on Luna, we're running short. I need something really impressive so we can ask for more funds.&lt;br&gt;&lt;br&gt;We have a Traveler Probe ready: bring it to at least 3 of Juno's planets, then get it out of Juno's Sphere of Influence.</source>
-        <target state="translated">Nachdem wir unser Budget aus dem Fenster geworfen haben, um die Infrastruktur auf Luna zu bauen, haben wir nicht mehr so viel. Ich brauche etwas besonders beeindruckendes, so dass wir mehr mehr Fonds anfordern können.&lt;br&gt;&lt;br&gt;Wir haben eine Reisesonde bereit: bringe sie zu mindestens 3 von Juno's Planeten, und dann bringe sie aus dem Einflussbereich von Juno.</target>
+        <target state="translated">Nachdem wir unser Budget aus dem Fenster geworfen haben, um die Infrastruktur auf Luna zu bauen, geht uns das Geld aus. Ich brauche etwas besonders beeindruckendes, sodass wir mehr Fonds anfordern können.&lt;br&gt;&lt;br&gt;Wir haben eine Reisesonde bereit: bringe sie zu mindestens 3 von Juno's Planeten, und dann bringe sie aus dem Einflussbereich von Juno.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Career.Contracts.SPE-Radix.Name" maxwidth="429" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:429:1,font-family:Primary,font-size:20" xml:space="preserve" approved="no">
@@ -11303,48 +11305,57 @@ You will be able to access it from the part list under the Subassemblies categor
         <source>By removing a necessary modifier you can brick your craft. Are you sure you want to remove it?</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="DesignerParts.Ball1.Ball.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="DesignerParts.Ball1.Ball.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Ball</source>
+        <target state="translated">Ball</target>
         <note from="developer">Fits 237px at 16px. DesignerPart presets from Ball1.xml</note>
       </trans-unit>
-      <trans-unit id="DesignerParts.Ball1.Ball.Description" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="DesignerParts.Ball1.Ball.Description" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Just a simple ball.</source>
+        <target state="translated">Ein einfacher Ball.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="DesignerParts.BeaconLight1.BeaconLight.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Beacon Light</source>
         <note from="developer">Fits 237px at 16px. DesignerPart presets from BeaconLight1.xml</note>
       </trans-unit>
-      <trans-unit id="DesignerParts.BeaconLight1.BeaconLight.Description" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="DesignerParts.BeaconLight1.BeaconLight.Description" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Small blinking lights.</source>
+        <target state="translated">Kleine, blinkende Lichter.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="DesignerParts.Block1.Block.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="DesignerParts.Block1.Block.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Block</source>
+        <target state="translated">Block</target>
         <note from="developer">Fits 237px at 16px. DesignerPart presets from Block1.xml</note>
       </trans-unit>
-      <trans-unit id="DesignerParts.Block1.Block.Description" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="DesignerParts.Block1.Block.Description" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Just a simple block.</source>
+        <target state="translated">Ein einfacher Würfel.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="DesignerParts.Camera1.Camera.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="DesignerParts.Camera1.Camera.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Camera</source>
+        <target state="translated">Kamera</target>
         <note from="developer">Fits 237px at 16px. DesignerPart presets from Camera1.xml</note>
       </trans-unit>
-      <trans-unit id="DesignerParts.Camera1.Camera.Description" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="DesignerParts.Camera1.Camera.Description" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Attach to your craft to add new views that you can cycle through during flight.</source>
+        <target state="translated">Befestige Kameras an deinem Gefährt, um neue Perspektiven hinzuzufügen, die du im Flug nutzen kannst.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="DesignerParts.CargoBay1.CargoBay.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="DesignerParts.CargoBay1.CargoBay.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Cargo Bay</source>
+        <target state="translated">Frachtraum</target>
         <note from="developer">Fits 237px at 16px. DesignerPart presets from CargoBay1.xml</note>
       </trans-unit>
       <trans-unit id="DesignerParts.CargoBay1.CargoBay.Description" extradata="font=Primary;limitless" xml:space="preserve">
         <source>Cargo bay that can hold stuff and comes with two hinged doors by default.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="DesignerParts.CargoBay1.SmallBay.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="DesignerParts.CargoBay1.SmallBay.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Small Bay</source>
+        <target state="translated">Kleiner Frachtraum</target>
         <note from="developer">Fits 237px at 16px. part name</note>
       </trans-unit>
       <trans-unit id="DesignerParts.CargoBay1.SmallBay.Description" extradata="font=Primary;limitless" xml:space="preserve">
@@ -11355,24 +11366,28 @@ You will be able to access it from the part list under the Subassemblies categor
         <source>Cockpit Base</source>
         <note from="developer">Fits 237px at 16px. DesignerPart presets from Cockpit1.xml</note>
       </trans-unit>
-      <trans-unit id="DesignerParts.CockpitBundle.Cockpit.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="DesignerParts.CockpitBundle.Cockpit.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Cockpit</source>
+        <target state="translated">Cockpit</target>
         <note from="developer">Fits 237px at 16px. DesignerPart presets from CockpitBundle.xml</note>
       </trans-unit>
-      <trans-unit id="DesignerParts.CockpitBundle.Cockpit.Description" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="DesignerParts.CockpitBundle.Cockpit.Description" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>It's a cockpit. For planes, or whatever.</source>
+        <target state="translated">Ein Cockpit. Für Flugzeuge oder so.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="DesignerParts.CockpitCanopy1.CockpitCanopy.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Cockpit Canopy</source>
         <note from="developer">Fits 237px at 16px. DesignerPart presets from CockpitCanopy1.xml</note>
       </trans-unit>
-      <trans-unit id="DesignerParts.CommandChip1.CommandChip.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="DesignerParts.CommandChip1.CommandChip.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Command Chip</source>
+        <target state="translated">Kommandochip</target>
         <note from="developer">Fits 237px at 16px. DesignerPart presets from CommandChip1.xml</note>
       </trans-unit>
-      <trans-unit id="DesignerParts.CommandChip1.CommandChip.Description" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="DesignerParts.CommandChip1.CommandChip.Description" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Compact and lightweight alternative to using a Space Capsule for controlling a craft.</source>
+        <target state="translated">Kompakte und leichte Alternative für Raumkapseln, um Gefährte zu kontrollieren.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="DesignerParts.CommandDisc1.CommandDisc.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -11383,48 +11398,56 @@ You will be able to access it from the part list under the Subassemblies categor
         <source>A pack combining a command chip with room for batteries and gyroscopes, giving you all you need to control your craft in a single, more configurable part.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="DesignerParts.CommandPod1.CommandPod.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="DesignerParts.CommandPod1.CommandPod.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Command Pod</source>
+        <target state="translated">Kommandokapsel</target>
         <note from="developer">Fits 237px at 16px. DesignerPart presets from CommandPod1.xml</note>
       </trans-unit>
       <trans-unit id="DesignerParts.CommandPod1.CommandPod.Description" extradata="font=Primary;limitless" xml:space="preserve">
         <source>Controls the craft. Every rocket must have at least one command pod. This command pod has a built-in gyroscope for attitude control. Batteries are included.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="DesignerParts.CommandPod2.KomodoCommandPod.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="DesignerParts.CommandPod2.KomodoCommandPod.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Komodo Command Pod</source>
+        <target state="translated">Komodo-Kommandokapsel</target>
         <note from="developer">Fits 237px at 16px. DesignerPart presets from CommandPod2.xml</note>
       </trans-unit>
       <trans-unit id="DesignerParts.CommandPod2.KomodoCommandPod.Description" extradata="font=Primary;limitless" xml:space="preserve">
         <source>Space capsule which includes a small amount of fuel and built-in engines.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="DesignerParts.CommandPod3.PatriotCapsule.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="DesignerParts.CommandPod3.PatriotCapsule.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Patriot Capsule</source>
+        <target state="translated">Patriot-Kapsel</target>
         <note from="developer">Fits 237px at 16px. DesignerPart presets from CommandPod3.xml</note>
       </trans-unit>
-      <trans-unit id="DesignerParts.CommandPod3.PatriotCapsule.Description" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="DesignerParts.CommandPod3.PatriotCapsule.Description" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Space capsule that has a bit more legroom than the alternatives. Great capsule if you love your country and if you have the money.</source>
+        <target state="translated">Raumkapsel mit etwas mehr Beinfreiheit als die Alternativen. Gut, wenn du dein Land liebst und Geld hast.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="DesignerParts.CommandPod4.SpaceCapsule.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="DesignerParts.CommandPod4.SpaceCapsule.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Space Capsule</source>
+        <target state="translated">Raumkapsel</target>
         <note from="developer">Fits 237px at 16px. DesignerPart presets from CommandPod4.xml</note>
       </trans-unit>
-      <trans-unit id="DesignerParts.CommandPod4.SpaceCapsule.Description" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="DesignerParts.CommandPod4.SpaceCapsule.Description" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Controls the craft. Every rocket must have at least one capsule or command chip. Includes built-in gyroscope for attitude control. Batteries are included.</source>
+        <target state="translated">Steuert das Gefährt. Jede Rakete benötigt mindestens eine Kapsel oder einen Kommandochip. Beinhaltet ein eingebautes Gyroskop und Batterien.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="DesignerParts.CommandPod5.VrozSpaceCapsule.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="DesignerParts.CommandPod5.VrozSpaceCapsule.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Vroz Space Capsule</source>
+        <target state="translated">Vroz-Raumkapsel</target>
         <note from="developer">Fits 237px at 16px. DesignerPart presets from CommandPod5.xml</note>
       </trans-unit>
       <trans-unit id="DesignerParts.CommandPod5.VrozSpaceCapsule.Description" extradata="font=Primary;limitless" xml:space="preserve">
         <source>Controls the craft. Every rocket must have at least one capsule or command chip. This capsule has a built-in gyroscope for attitude control. Batteries are included.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="DesignerParts.CommandPod6.VrozOrbitalModule.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="DesignerParts.CommandPod6.VrozOrbitalModule.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Vroz Orbital Module</source>
+        <target state="translated">Vroz-Orbitmodul</target>
         <note from="developer">Fits 237px at 16px. DesignerPart presets from CommandPod6.xml</note>
       </trans-unit>
       <trans-unit id="DesignerParts.CommandPod6.VrozOrbitalModule.Description" extradata="font=Primary;limitless" xml:space="preserve">
@@ -12162,7 +12185,7 @@ Uses electricity.</source>
       </trans-unit>
       <trans-unit id="ErrorMonitoring.UnreportedErrorsPrompt" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>It looks like a problem occurred earlier. Would you help improve the game? Click Okay to send us a bug report.</source>
-        <target state="translated">Es scheint, als sei eben ein Problem aufgetaucht. Möchtest du uns helfen, das Spiel zu verbessern? Klicke OKAY, um uns einen Fehlerbericht zu senden.</target>
+        <target state="translated">Es scheint, als sei eben ein Problem aufgetaucht. Möchtest du uns helfen, das Spiel zu verbessern? Klicke OK, um uns einen Fehlerbericht zu senden.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Flight.Benchmark.CommentPrompt" extradata="font=Primary;limitless" xml:space="preserve">
@@ -29260,20 +29283,23 @@ INFOS</target>
         <source>Upgrade to both the {0} and {1} to {2}</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Sandbox.Download.SaveError.GeneralFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Sandbox.Download.SaveError.GeneralFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Error saving downloaded sandbox: {0}</source>
+        <target state="translated">Fehler beim Speichern der heruntergeladenen Sandbox: {0}</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Sandbox.Download.SaveError.MoveFailedFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
         <source>Error moving sandbox to final location: {0}</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Sandbox.Download.SaveError.ZipExtraction" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Sandbox.Download.SaveError.ZipExtraction" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Sandbox zip archive failed extraction</source>
+        <target state="translated">Fehler beim Extrahieren des ZIP-Archivs der Sandbox</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Sandbox.Download.SaveError.ZipInit" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Sandbox.Download.SaveError.ZipInit" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Could not initialize sandbox zip archive</source>
+        <target state="translated">ZIP-Archiv der Sandbox konnte nicht initialisiert werden</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Sandbox.Download.UpgradeCareerFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
@@ -29292,20 +29318,24 @@ INFOS</target>
         <source>Determining files to download…</source>
         <note from="developer">progress label shown while determining which files need to be downloaded for a sandbox</note>
       </trans-unit>
-      <trans-unit id="Sandbox.Download.Progress.DownloadingFilesFormat" extradata="kind=format;font=Primary" xml:space="preserve">
+      <trans-unit id="Sandbox.Download.Progress.DownloadingFilesFormat" extradata="kind=format;font=Primary" xml:space="preserve" approved="no">
         <source>Downloading Files… {0}</source>
+        <target state="translated">Dateien herunterladen… {0}</target>
         <note from="developer">progress label while downloading the supporting files for a sandbox; {0} is the percent string (e.g. "37.5%")</note>
       </trans-unit>
-      <trans-unit id="Sandbox.Download.Progress.DownloadingSandboxFormat" extradata="kind=format;font=Primary" xml:space="preserve">
+      <trans-unit id="Sandbox.Download.Progress.DownloadingSandboxFormat" extradata="kind=format;font=Primary" xml:space="preserve" approved="no">
         <source>Downloading Sandbox… {0}</source>
+        <target state="translated">Sandbox herunterladen… {0}</target>
         <note from="developer">progress label while downloading the sandbox archive itself; {0} is the percent string</note>
       </trans-unit>
-      <trans-unit id="Sandbox.Download.Progress.ProcessingDownload" extradata="kind=toast;font=Primary" xml:space="preserve">
+      <trans-unit id="Sandbox.Download.Progress.ProcessingDownload" extradata="kind=toast;font=Primary" xml:space="preserve" approved="no">
         <source>Processing Download…</source>
+        <target state="translated">Download verarbeiten…</target>
         <note from="developer">progress label shown after download completes while saving locally</note>
       </trans-unit>
-      <trans-unit id="Sandbox.Download.SavedWithErrorFormat" extradata="kind=toast;font=Primary" xml:space="preserve">
+      <trans-unit id="Sandbox.Download.SavedWithErrorFormat" extradata="kind=toast;font=Primary" xml:space="preserve" approved="no">
         <source>Sandbox '{0}' downloaded, but encountered an error saving: {1}</source>
+        <target state="translated">Sandbox ‚{0}‘ heruntergeladen, aber beim Speichern ist ein Fehler aufgetreten: {1}</target>
         <note from="developer">failure message after the sandbox downloaded but its local save failed; {0} is the game-state id, {1} is the underlying error</note>
       </trans-unit>
       <trans-unit id="Sandbox.Download.MissingGameStateId" extradata="kind=toast;font=Primary" xml:space="preserve">
@@ -29316,24 +29346,28 @@ INFOS</target>
         <source>An error occurred loading the flight state data after downloading the sandbox</source>
         <note from="developer">failure message when the flight state cannot be loaded after a sandbox download</note>
       </trans-unit>
-      <trans-unit id="Sandbox.Download.UserAbortedRequirementsFormat" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Sandbox.Download.UserAbortedRequirementsFormat" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>The user aborted the loading of sandbox '{0}' which failed to meet mod requirements. {1}</source>
+        <target state="translated">Der Nutzer hat den Ladevorgang der Sandbox ‚{0}‘ abgebrochen, da die Mod-Vorraussetzungen nicht erfüllt werden konnten. {1}</target>
         <note from="developer">warning logged when the user aborts loading a sandbox whose mods cannot be satisfied; {0} is the sandbox name, {1} is the human-readable requirements report</note>
       </trans-unit>
-      <trans-unit id="Sandbox.Download.RequirementsNotMetFormat" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Sandbox.Download.RequirementsNotMetFormat" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Attempting to load sandbox '{0}', but not all mod requirements have been met. The sandbox or associated craft may fail to load properly.</source>
+        <target state="translated">Versuche, Sandbox ‚{0}‘ zu laden, jedoch konnten nicht alle Mod-Vorraussetzungen erfüllt werden. Beim Laden der Sandbox oder enthaltener Gefährte können Fehler auftreten.</target>
         <note from="developer">warning logged when loading a sandbox whose mod requirements were not satisfied; {0} is the sandbox name</note>
       </trans-unit>
       <trans-unit id="Sandbox.Download.RequirementsCodeExecution" extradata="font=Primary" xml:space="preserve">
         <source>The sandbox or associated craft requires one or more mods with code execution support, which is not supported by this game version.</source>
         <note from="developer">line appended to the requirements-not-met report when the save needs code-exec mods that this build does not support</note>
       </trans-unit>
-      <trans-unit id="Sandbox.Download.RequirementsOutdated" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Sandbox.Download.RequirementsOutdated" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>The sandbox or associated craft requires one or more mods that are installed but not up to date.</source>
+        <target state="translated">Die Sandbox oder enthaltene Gefährte benötigen eine oder mehrere Modifikationen, die installiert, aber veraltet sind.</target>
         <note from="developer">line appended to the requirements-not-met report when mods are installed but outdated</note>
       </trans-unit>
-      <trans-unit id="Sandbox.Download.RequirementsMissing" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Sandbox.Download.RequirementsMissing" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>The sandbox or associated craft requires one or more mods that are not currently installed or enabled.</source>
+        <target state="translated">Die Sandbox oder enthaltene Gefährte benötigen eine oder mehrere Modifikationen, die nicht installiert oder deaktiviert sind.</target>
         <note from="developer">line appended to the requirements-not-met report when mods are missing or disabled</note>
       </trans-unit>
       <trans-unit id="Scenario.Dialog.Header" extradata="font=Header;limitless" xml:space="preserve">
@@ -29376,16 +29410,19 @@ INFOS</target>
 {0}</target>
         <note from="developer">image attribution prefix on the loading screen; rich-text-wrapped, the size tag is part of the format</note>
       </trans-unit>
-      <trans-unit id="Screenshot.Aperture" maxwidth="105" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:105:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Screenshot.Aperture" maxwidth="105" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:105:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Aperture</source>
+        <target state="translated">Blende</target>
         <note from="developer">Fits 105px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Screenshot.Back" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Screenshot.Back" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Back</source>
+        <target state="translated">Zurück</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Screenshot.DepthOfField" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Screenshot.DepthOfField" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Depth of Field</source>
+        <target state="translated">Tiefe</target>
         <note from="developer">Fits 210px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Screenshot.FieldOfView" maxwidth="105" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:105:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -29396,16 +29433,19 @@ INFOS</target>
         <source>Focal Size</source>
         <note from="developer">Fits 105px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Screenshot.Landscape" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Screenshot.Landscape" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Landscape</source>
+        <target state="new"></target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Screenshot.Portrait" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Screenshot.Portrait" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Portrait</source>
+        <target state="translated">Portrait</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Screenshot.Square" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Screenshot.Square" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Square</source>
+        <target state="translated">Quadrat</target>
         <note from="developer">property label</note>
       </trans-unit>
       <trans-unit id="Screenshot.ToggleUi" extradata="font=Primary" xml:space="preserve">
@@ -32868,36 +32908,44 @@ INFOS</target>
         <source>If enabled, the water has visible waves with physics.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Sharing.Photo.Tooltip.Back" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Sharing.Photo.Tooltip.Back" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Back to album</source>
+        <target state="translated">Zurück zum Album</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Sharing.Photo.Tooltip.Details" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Sharing.Photo.Tooltip.Details" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Show details</source>
+        <target state="translated">Details anzeigen</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Sharing.Photo.Tooltip.Share" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Sharing.Photo.Tooltip.Share" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Share Photo</source>
+        <target state="translated">Bild teilen</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Sharing.Screenshot.Optional" maxwidth="128" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:128:2,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Sharing.Screenshot.Optional" maxwidth="128" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:128:2,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Optional Screenshot</source>
+        <target state="translated">Optionaler Screenshot</target>
         <note from="developer">Fits 128px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Sharing.Screenshot.Required" maxwidth="128" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:128:2,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Sharing.Screenshot.Required" maxwidth="128" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:128:2,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Required Thumbnail</source>
+        <target state="translated">Benötigtes Thumbnail</target>
         <note from="developer">Fits 128px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Sharing.UploadSandbox.DescriptionLabel" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Sharing.UploadSandbox.DescriptionLabel" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Sandbox Description</source>
+        <target state="translated">Beschreibung der Sandbox</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Sharing.UploadSandbox.NameLabel" maxwidth="380" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:380:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Sharing.UploadSandbox.NameLabel" maxwidth="380" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:380:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Sandbox Name</source>
+        <target state="translated">Name der Sandbox</target>
         <note from="developer">Fits 380px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Sharing.UploadSandbox.Title" maxwidth="390" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:390:1,font-family:Primary,font-size:20" xml:space="preserve">
+      <trans-unit id="Sharing.UploadSandbox.Title" maxwidth="390" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:390:1,font-family:Primary,font-size:20" xml:space="preserve" approved="no">
         <source>Upload Sandbox</source>
+        <target state="translated">Sandbox hochladen</target>
         <note from="developer">Fits 390px at 20px. section header</note>
       </trans-unit>
       <trans-unit id="SolarSystemProperties.MapScaleLabel" maxwidth="152" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:152:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -34366,20 +34414,24 @@ Current {1}: {3}</source>
         <source>Now let's activate those fancy solar panels</source>
         <note from="developer">LevelFlightTutorial Step 11</note>
       </trans-unit>
-      <trans-unit id="Ui.AccountDialog.PasswordTooShort" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Ui.AccountDialog.PasswordTooShort" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Password must be at least 6 characters long.</source>
+        <target state="translated">Passwort muss mindestens 6 Zeichen lang sein.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Ui.AccountDialog.RequestFailed" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Ui.AccountDialog.RequestFailed" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The request failed. Please ensure you have Internet access and try again.</source>
+        <target state="translated">Die Anfrage ist fehlgeschlagen. Bitte stelle sicher, dass du mit dem Internet verbunden bist und versuche es dann erneut.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Ui.AccountDialog.RequiresModsDisabled" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Ui.AccountDialog.RequiresModsDisabled" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>All mods must be disabled and the game restarted to log into an account. After logging in, you can re-enable mods and should remain logged in.</source>
+        <target state="translated">Alle Modifikationen müssen deaktiviert und das Spiel neu gestartet werden, um dich in einen Account einzuloggen. Nach dem Login kannst du die Mods wieder aktivieren und solltest eingeloggt bleiben.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Ui.AccountDialog.Sending" maxwidth="120" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:120:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Ui.AccountDialog.Sending" maxwidth="120" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:120:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>SENDING…</source>
+        <target state="translated">SENDE…</target>
         <note from="developer">Fits 120px at 16px. button label</note>
       </trans-unit>
       <trans-unit id="Ui.AxisCalibrator.CalibrateRange" extradata="kind=tooltip;font=Header;limitless" xml:space="preserve">
@@ -34717,196 +34769,238 @@ Current {1}: {3}</source>
         <source>L</source>
         <note from="developer">volume unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Upload.AccountLoginPrompt" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Upload.AccountLoginPrompt" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Login / Register</source>
+        <target state="translated">Einloggen / Registrieren</target>
         <note from="developer">account label fallback</note>
       </trans-unit>
-      <trans-unit id="Upload.BugReport.DescriptionLabel" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Upload.BugReport.DescriptionLabel" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Description / steps to reproduce…</source>
+        <target state="translated">Beschreibung / Schritte zum Nachstellen…</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Upload.BugReport.NameLabel" maxwidth="380" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:380:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Upload.BugReport.NameLabel" maxwidth="380" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:380:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Bug Title</source>
+        <target state="translated">Titel des Fehlers</target>
         <note from="developer">Fits 380px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Upload.BugReport.Title" maxwidth="390" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:390:1,font-family:Primary,font-size:20" xml:space="preserve">
+      <trans-unit id="Upload.BugReport.Title" maxwidth="390" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:390:1,font-family:Primary,font-size:20" xml:space="preserve" approved="no">
         <source>Submit Bug Report</source>
+        <target state="translated">Fehlerbericht einreichen</target>
         <note from="developer">Fits 390px at 20px. section header</note>
       </trans-unit>
-      <trans-unit id="Upload.ContentResult.CommunicationFailure" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Upload.ContentResult.CommunicationFailure" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Failed to upload. Please verify your Internet connection and try again.</source>
+        <target state="translated">Hochladen fehlgeschlagen. Bitte stelle sicher, dass du mit dem Internet verbunden bist, und versuche es dann erneut.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Upload.Craft.Account.Label" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Upload.Craft.Account.Label" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Account</source>
+        <target state="translated">Account</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Upload.Craft.DefaultDescriptionLabel" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Upload.Craft.DefaultDescriptionLabel" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Craft Description</source>
+        <target state="translated">Beschreibung des Gefährts</target>
         <note from="developer">upload-craft dialog description label</note>
       </trans-unit>
-      <trans-unit id="Upload.Craft.DefaultNameLabel" maxwidth="380" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:380:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Upload.Craft.DefaultNameLabel" maxwidth="380" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:380:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Craft Name</source>
+        <target state="translated">Name des Gefährts</target>
         <note from="developer">Fits 380px at 16px. upload-craft dialog name label</note>
       </trans-unit>
-      <trans-unit id="Upload.Craft.DefaultTitle" maxwidth="390" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:390:1,font-family:Primary,font-size:20" xml:space="preserve">
+      <trans-unit id="Upload.Craft.DefaultTitle" maxwidth="390" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:390:1,font-family:Primary,font-size:20" xml:space="preserve" approved="no">
         <source>Upload Craft</source>
+        <target state="translated">Gefährt hochladen</target>
         <note from="developer">Fits 390px at 20px. upload-craft dialog title</note>
       </trans-unit>
       <trans-unit id="Upload.Craft.DescriptionPlaceholder" extradata="font=Primary;limitless" xml:space="preserve">
         <source>Craft Description</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Upload.Craft.Screenshots.Title" maxwidth="180" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:180:1,font-family:Primary,font-size:20" xml:space="preserve">
+      <trans-unit id="Upload.Craft.Screenshots.Title" maxwidth="180" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:180:1,font-family:Primary,font-size:20" xml:space="preserve" approved="no">
         <source>SCREENSHOTS</source>
+        <target state="translated">SCREENSHOTS</target>
         <note from="developer">Fits 180px at 20px. section header</note>
       </trans-unit>
       <trans-unit id="Upload.Craft.Title" extradata="font=Primary" xml:space="preserve">
         <source>UPLOAD CRAFT</source>
         <note from="developer">Fits 390px at 20px. section header</note>
       </trans-unit>
-      <trans-unit id="Upload.Craft.UploadButton" maxwidth="120" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:120:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Upload.Craft.UploadButton" maxwidth="120" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:120:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>UPLOAD</source>
+        <target state="translated">HOCHLADEN</target>
         <note from="developer">Fits 120px at 16px. large button label</note>
       </trans-unit>
-      <trans-unit id="Upload.Craft.Visibility.Label" maxwidth="100" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:100:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Upload.Craft.Visibility.Label" maxwidth="100" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:100:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Visibility</source>
+        <target state="translated">Sichtbarkeit</target>
         <note from="developer">Fits 100px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Upload.Craft.Visibility.Public" maxwidth="125" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:125:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Upload.Craft.Visibility.Public" maxwidth="125" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:125:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Public</source>
+        <target state="translated">Öffentlich</target>
         <note from="developer">Fits 125px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Upload.Craft.Visibility.Public.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Upload.Craft.Visibility.Public.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Your upload will be visible to everyone.</source>
+        <target state="translated">Dein Upload wird für jeden sichtbar sein.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Upload.Craft.Visibility.Unlisted" maxwidth="125" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:125:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Upload.Craft.Visibility.Unlisted" maxwidth="125" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:125:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Unlisted</source>
+        <target state="translated">Privat</target>
         <note from="developer">Fits 125px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Upload.Craft.Visibility.Unlisted.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Upload.Craft.Visibility.Unlisted.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Your upload is only visible to people that you give the link to.</source>
+        <target state="translated">Dein Upload ist nur über den Link sichtbar.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Upload.Error.DescriptionTooShortFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Upload.Error.DescriptionTooShortFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Your description must be at least {0} characters long.</source>
+        <target state="translated">Deine Beschreibung muss mindestens {0} Zeichen lang sein.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Upload.Error.MissingScreenshot" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Upload.Error.MissingScreenshot" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>You must provide the required screenshot.</source>
+        <target state="translated">Du musst den benötigten Screenshot hinzufügen.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Upload.Error.NameRequired" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Upload.Error.NameRequired" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Please enter a name for the upload.</source>
+        <target state="translated">Bitte gib einen Namen für den Upload ein.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Upload.Error.NoAccount" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Upload.Error.NoAccount" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>You need to login and/or create an account.</source>
+        <target state="translated">Du musst dich einloggen und/oder einen Account erstellen.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Upload.Error.UnexpectedFailureFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Upload.Error.UnexpectedFailureFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>An unexpected failure occurred: {0}</source>
+        <target state="translated">Ein unerwarteter Fehler ist aufgetreten: {0}</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Upload.PlanetarySystem.CelestialFileMissing" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Upload.PlanetarySystem.CelestialFileMissing" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>An error occurred trying to upload the planetary system. The celestial file could not be found.</source>
+        <target state="translated">Beim Hochladen des Planetensystems ist ein Fehler aufgetreten. Die Datei des Himmelskörpers konnte nicht gefunden werden.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Upload.PlanetarySystem.DescriptionLabel" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Upload.PlanetarySystem.DescriptionLabel" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Planetary System Description</source>
+        <target state="translated">Beschreibung des Planetensystems</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Upload.PlanetarySystem.Error.AlreadyUploaded" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Upload.PlanetarySystem.Error.AlreadyUploaded" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>The planetary system has already been uploaded.</source>
+        <target state="translated">Das Planetensystem wurde bereits hochgeladen.</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Upload.PlanetarySystem.Error.CelestialBodiesNotUploaded" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Upload.PlanetarySystem.Error.CelestialBodiesNotUploaded" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Can't upload the planetary system because {0} of the celestial bodies haven't been uploaded yet. Would you like to load the next celestial body now so it can be uploaded?</source>
+        <target state="translated">Das Planetensystem konnte nicht hochgeladen werden, da {0} der Himmelskörper noch nicht hochgeladen wurden. Möchtest du jetzt den nächsten Himmelskörper laden, um ihn hochzuladen?</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Upload.PlanetarySystem.Error.NoPlanetarySystem" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Upload.PlanetarySystem.Error.NoPlanetarySystem" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>No planetary system is loaded.</source>
+        <target state="translated">Kein Planetensystem geladen.</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Upload.PlanetarySystem.Error.SaveFailed" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Upload.PlanetarySystem.Error.SaveFailed" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>An error occurred saving the planetary system: {0}</source>
+        <target state="translated">Beim Speichern des Planetensystems ist ein Fehler aufgetreten: {0}</target>
         <note from="developer">property label</note>
       </trans-unit>
       <trans-unit id="Upload.PlanetarySystem.Error.SupportFileNotFound" extradata="font=Primary" xml:space="preserve">
         <source>Unable to find the support file for the planetary system: {0}</source>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Upload.PlanetarySystem.Error.UploadSucceededButResaveFailed" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Upload.PlanetarySystem.Error.UploadSucceededButResaveFailed" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>The upload succeeded but re-saving the planetary system failed. Successor information may be incorrect if you continue to make changes and upload again.</source>
+        <target state="translated">Der Upload war erfolgreich, aber das Planetensystem konnte nicht neu gespeichert werden. Wenn du weitere Änderungen vornimmst und erneut hochlädst, können Fehler im Nachfolgersystem auftreten.</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Upload.PlanetarySystem.Status.MustSave" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Upload.PlanetarySystem.Status.MustSave" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>The planetary system must be saved before uploading. Please enter a file name to save it.</source>
+        <target state="translated">Das Planetensystem muss vor dem Upload gespeichert werden. Bitte gib einen Dateinamen zum Speichern ein.</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Upload.PlanetarySystem.Status.Preparing" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Upload.PlanetarySystem.Status.Preparing" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Preparing planetary system…</source>
+        <target state="translated">Bereite Planetensystem vor…</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Upload.PlanetarySystem.Status.Saving" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Upload.PlanetarySystem.Status.Saving" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Saving planetary system…</source>
+        <target state="translated">Planetensystem speichern…</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Upload.PlanetarySystem.Title" maxwidth="390" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:390:1,font-family:Primary,font-size:20" xml:space="preserve">
+      <trans-unit id="Upload.PlanetarySystem.Title" maxwidth="390" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:390:1,font-family:Primary,font-size:20" xml:space="preserve" approved="no">
         <source>Upload Planetary System</source>
+        <target state="translated">Planetensystem hochladen</target>
         <note from="developer">Fits 390px at 20px. section header</note>
       </trans-unit>
-      <trans-unit id="Upload.Processing" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Upload.Processing" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Processing…</source>
+        <target state="translated">Verarbeiten…</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Upload.ProgressFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Upload.ProgressFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Uploading: {0}%</source>
+        <target state="translated">Hochladen: {0}%</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Upload.Status.CredentialsProblem" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Upload.Status.CredentialsProblem" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>There was a problem with your login credentials. Please log back in and try again.</source>
+        <target state="translated">Es gab ein Problem mit deinen Accountdaten. Bitte logge dich erneut ein und versuche es dann erneut.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Upload.Status.DeterminingFiles" extradata="font=Primary" xml:space="preserve">
         <source>Determining files to upload…</source>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Upload.Status.FileSizeExceeded" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Upload.Status.FileSizeExceeded" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>One or more files are larger than the {0} size limit.</source>
+        <target state="translated">Eine oder mehrere Dateien übersteigen die {0}-Größenbegrenzung.</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Upload.Status.PreparingFiles" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Upload.Status.PreparingFiles" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Preparing files to upload…</source>
+        <target state="translated">Bereite Dateien zum Hochladen vor…</target>
         <note from="developer">property label</note>
       </trans-unit>
       <trans-unit id="Upload.Status.QueryingParameters" extradata="font=Primary" xml:space="preserve">
         <source>Querying upload parameters…</source>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Upload.Status.TotalSizeExceeded" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Upload.Status.TotalSizeExceeded" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>The combined upload size is {0}, which is greater than the {1} size limit.</source>
+        <target state="translated">Die Gesamt-Uploadgröße beträgt {0}, was das {1}-Größenlimit übersteigt.</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Upload.Status.TotalSizeWarning" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Upload.Status.TotalSizeWarning" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Total estimated upload size is {0}</source>
+        <target state="translated">Geschätzte Gesamt-Uploadgröße beträgt {0}</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Upload.Status.UploadingFiles" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Upload.Status.UploadingFiles" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Uploading files… {0:F1}%</source>
+        <target state="translated">Dateien hochladen… {0:F1}%</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Upload.Status.ValidatingCredentials" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Upload.Status.ValidatingCredentials" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Validating credentials…</source>
+        <target state="translated">Daten validieren…</target>
         <note from="developer">property label</note>
       </trans-unit>
       <trans-unit id="Upload.Unlisted.UpgradeMessageFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
         <source>Upgrade to the {0} to unlock the ability to upload content as unlisted.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Upload.Verify.ContactingServer" maxwidth="480" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:480:1,font-family:Primary,font-size:18" xml:space="preserve">
+      <trans-unit id="Upload.Verify.ContactingServer" maxwidth="480" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:480:1,font-family:Primary,font-size:18" xml:space="preserve" approved="no">
         <source>Contacting Server…</source>
+        <target state="translated">Kontaktiere Server…</target>
         <note from="developer">Fits 480px at 18px. upload status indicator</note>
       </trans-unit>
       <trans-unit id="Upload.Verify.MultipleResults" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
@@ -34985,38 +35079,48 @@ Current {1}: {3}</source>
         <source>The combined upload size is {0}, which is greater than the {1} size limit.</source>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Url.Download.PlanetarySystemSuccessMessage" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Url.Download.PlanetarySystemSuccessMessage" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Download Succeeded!
 
 To start a new game using this system, select 'New Game' in the main menu. In the new game dialog, select the Planetary System button, then choose this system from the list.</source>
+        <target state="translated">Download erfolgreich!
+
+Um ein neues Spiel mit diesem System zu erstellen, wähle im Hauptmenü „Neues Spiel“. Klicke dann den Planetensystem-Button und wähle in der Liste dieses System.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Url.Download.PromptFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Url.Download.PromptFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Click Okay to begin downloading the {0}.</source>
+        <target state="translated">Klicke „OK“, um mit dem Download von {0} zu beginnen.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Url.Download.ResourceType.CelestialBody" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Url.Download.ResourceType.CelestialBody" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>celestial body</source>
+        <target state="translated">Himmelskörper</target>
         <note from="developer">download resource type</note>
       </trans-unit>
-      <trans-unit id="Url.Download.ResourceType.Craft" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Url.Download.ResourceType.Craft" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>craft</source>
+        <target state="translated">Gefährt</target>
         <note from="developer">download resource type</note>
       </trans-unit>
-      <trans-unit id="Url.Download.ResourceType.PlanetarySystem" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Url.Download.ResourceType.PlanetarySystem" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>planetary system</source>
+        <target state="translated">Planetensystem</target>
         <note from="developer">download resource type</note>
       </trans-unit>
-      <trans-unit id="Url.Download.ResourceType.Resource" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Url.Download.ResourceType.Resource" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>resource</source>
+        <target state="translated">Ressource</target>
         <note from="developer">download resource type</note>
       </trans-unit>
-      <trans-unit id="Url.Download.ResourceType.Sandbox" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Url.Download.ResourceType.Sandbox" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>sandbox</source>
+        <target state="translated">Sandbox</target>
         <note from="developer">download resource type</note>
       </trans-unit>
-      <trans-unit id="Url.NoUrlInClipboard" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Url.NoUrlInClipboard" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Could not find valid craft or sandbox URL in your clipboard text. Please, ensure you have the entire URL in your clipboard.</source>
+        <target state="needs-translation">Keine Gefährt- oder Sandbox-URL in deiner Zwischenablage gefunden. Bitte stelle sicher, dass die vollständige URL in deiner Zwischenablage gespeichert ist.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Utilities.RelativeDate.AMinuteAgo" extradata="font=Primary;limitless" xml:space="preserve">
