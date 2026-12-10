@@ -11839,8 +11839,9 @@ Uses electricity.</source>
         <source>A container with unknown contents.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="DesignerParts.Parachute1.Parachute.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="DesignerParts.Parachute1.Parachute.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Parachute</source>
+        <target state="translated">Fallschirm</target>
         <note from="developer">Fits 237px at 16px. DesignerPart presets from Parachute1.xml</note>
       </trans-unit>
       <trans-unit id="DesignerParts.Parachute1.Parachute.Description" extradata="font=Primary;limitless" xml:space="preserve">
@@ -11855,8 +11856,9 @@ Uses electricity.</source>
         <source>Activate these in an atmosphere to reduce your chances of rapid unplanned disassembly.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="DesignerParts.Piston1.Piston.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="DesignerParts.Piston1.Piston.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Piston</source>
+        <target state="translated">Kolben</target>
         <note from="developer">Fits 237px at 16px. DesignerPart presets from Piston1.xml</note>
       </trans-unit>
       <trans-unit id="DesignerParts.Piston1.Piston.Description" extradata="font=Primary;limitless" xml:space="preserve">
@@ -12115,8 +12117,9 @@ Uses electricity.</source>
         <source>Switches when toggled.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="DesignerParts.Wing1.Wing.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="DesignerParts.Wing1.Wing.Name" maxwidth="237" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:237:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Wing</source>
+        <target state="translated">Flügel</target>
         <note from="developer">Fits 237px at 16px. DesignerPart presets from Wing1.xml</note>
       </trans-unit>
       <trans-unit id="DesignerParts.Wing1.Wing.Description" extradata="font=Primary;limitless" xml:space="preserve">
@@ -13263,8 +13266,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <source>You haven't unlocked the night vision yet. You can unlock it in the Tech Tree.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.Common.BrakeTorque.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.Common.BrakeTorque.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Brake Torque</source>
+        <target state="translated">Bremskraft</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.Common.HideBase.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -15424,7 +15428,7 @@ To prevent further crashes, loading of the selected craft and launch location wi
       </trans-unit>
       <trans-unit id="Flight.Eva.NoAttachPointsFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Cannot load {0} into {1} b/c {1} has no suitable attach points.</source>
-        <target state="translated">Kann {0} nicht in {1} laden, da es keine passenden Befestigungspunkte gibt.</target>
+        <target state="translated">Kann {0} nicht in {1} laden, da {1} keine passenden Befestigungspunkte hat.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Flight.Eva.Retract" maxwidth="80" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:80:1,font-family:Primary,font-size:10" xml:space="preserve" approved="no">
@@ -21702,8 +21706,9 @@ Cubemap - [MapName]: Defined when a planet brush cubemap (created with the brush
         <source>Toggles the visibility of the base on/off.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.CameraVantageData.IsNight.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.CameraVantageData.IsNight.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Night Vision</source>
+        <target state="translated">Nachtsicht</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.CameraVantageData.IsNight.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -21826,12 +21831,14 @@ Cubemap - [MapName]: Defined when a planet brush cubemap (created with the brush
         <source>Adjust these settings to fine-tune how the auto-pilot controls the craft.</source>
         <note from="developer">spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.CommandPodData.AutoPilot.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
+      <trans-unit id="Parts.CommandPodData.AutoPilot.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="no">
         <source>Auto Pilot</source>
+        <target state="translated">Autopilot</target>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
-      <trans-unit id="Parts.CommandPodData.AutoPilot.Integral.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.CommandPodData.AutoPilot.Integral.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Integral</source>
+        <target state="translated">Integral</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.CommandPodData.AutoPilot.Pid.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -21853,8 +21860,9 @@ To start tuning in flight: set integral and derivative to zero. Raise proportion
         <source>The primary value dictating how strongly the auto-pilot reacts to errors. Craft with large control lag need proportional reduced considerably below the craft's maximum rate to bring oscillation to an acceptable level.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.CommandPodData.AutoPilot.PidRange.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.CommandPodData.AutoPilot.PidRange.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Range</source>
+        <target state="translated">Reichweite</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.CommandPodData.AutoPilot.PidRange.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -21873,40 +21881,46 @@ To start tuning in flight: set integral and derivative to zero. Raise proportion
         <source>Roll</source>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.CommandPodData.ConfigureBattery.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.CommandPodData.ConfigureBattery.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Volume for Battery</source>
+        <target state="translated">Batterievolumen</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.CommandPodData.ConfigureBattery.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Define the percentage of the available volume to use for batteries.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.CommandPodData.ConfigureGyros.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.CommandPodData.ConfigureGyros.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Volume for Gyros</source>
+        <target state="translated">Gyrovolumen</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.CommandPodData.ConfigureGyros.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Define the percentage of the available volume to use for gyroscopes.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.CommandPodData.CraftConfigType.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.CommandPodData.CraftConfigType.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Config</source>
+        <target state="translated">Konfiguration</target>
         <note from="developer">Fits 115px at 16px. part modifier spinner property label</note>
       </trans-unit>
-      <trans-unit id="Parts.CommandPodData.CraftConfigType.Plane" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.CommandPodData.CraftConfigType.Plane" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Plane</source>
+        <target state="translated">Flugzeug</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.CommandPodData.CraftConfigType.Rocket" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.CommandPodData.CraftConfigType.Rocket" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Rocket</source>
+        <target state="translated">Rakete</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
       <trans-unit id="Parts.CommandPodData.CraftConfigType.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Changes a craft's configuration, which drives various functions such as pilot orientation, rotation when certain parts are pulled out, and some default part settings.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.CommandPodData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
+      <trans-unit id="Parts.CommandPodData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="no">
         <source>Command</source>
+        <target state="translated">Kommando</target>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
       <trans-unit id="Parts.CommandPodData.PrimaryButton.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -21926,20 +21940,24 @@ Note: The primary command pod cannot be deleted.</source>
         <source>If enabled, the craft in the designer rotates when the configuration type changes (Plane/Rocket). Disable this if a craft is already oriented correctly but needs its configuration type changed. This option doesn't affect flight operation.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.CommandPodData.ReplicateActivationGroups.All" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.CommandPodData.ReplicateActivationGroups.All" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>All</source>
+        <target state="translated">Alle</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.CommandPodData.ReplicateActivationGroups.Changes" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.CommandPodData.ReplicateActivationGroups.Changes" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Changes</source>
+        <target state="translated">Änderungen</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.CommandPodData.ReplicateActivationGroups.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.CommandPodData.ReplicateActivationGroups.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Copy AGs</source>
+        <target state="translated">AGs kopieren</target>
         <note from="developer">Fits 115px at 16px. part modifier spinner property label</note>
       </trans-unit>
-      <trans-unit id="Parts.CommandPodData.ReplicateActivationGroups.None" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.CommandPodData.ReplicateActivationGroups.None" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>None</source>
+        <target state="translated">Keine</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
       <trans-unit id="Parts.CommandPodData.ReplicateActivationGroups.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -21966,16 +21984,18 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Determines whether this command pod will replicate stage activations from the active pod when this command pod isn't active.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.AddFlightProgramButton.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.AddFlightProgramButton.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Add Flight Program</source>
+        <target state="translated">Flugprogramm hinzufügen</target>
         <note from="developer">Fits 200px at 16px. large button label</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.AddFlightProgramButton.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Adds a flight program to this part.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.AutoActivateIfNoStageOrActivationGroup.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.AutoActivateIfNoStageOrActivationGroup.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Autoactivation</source>
+        <target state="translated">Automatische Aktivierung</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.AutoActivateIfNoStageOrActivationGroup.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -21990,32 +22010,37 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Changes how buoyant the part is in water.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.CastShadows.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.CastShadows.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Cast shadows</source>
+        <target state="translated">Wirft Schatten</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.CastShadows.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Define if the part group should cast shadows on other parts and the terrain while in flight.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.ChangeCommandPod.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.ChangeCommandPod.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Change Command Pod</source>
+        <target state="translated">Kommandokapsel ändern</target>
         <note from="developer">Fits 200px at 16px. large button label</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.ChangeCommandPod.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Change the command pod that controls this part.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.DescriptionLabel.CareerDisabled" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.DescriptionLabel.CareerDisabled" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>These are advanced settings that aren't fully supported, so we've disabled them in Career Mode. Use them in a Sandbox game instead.</source>
+        <target state="translated">Dies sind fortgeschrittene Einstellungen, die nicht vollständig unterstützt werden, deshalb sind die im Karrieremodus deaktiviert. Nutze sie stattdessen in einem Sandbox-Spiel.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.DescriptionLabel.NotEnabled" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.DescriptionLabel.NotEnabled" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>These are extra advanced settings and are not fully supported, but they are fun to tinker with so we included them. Use at your own risk!</source>
+        <target state="translated">Dies sind extra-fortgeschrittene Einstellungen, die nicht vollständig unterstützt werden. Es macht aber Spaß, mit ihnen herumzuspielen, deshalb haben wir sie im Spiel gelassen. Nutzung auf eigene Gefahr!</target>
         <note from="developer">spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.DescriptionLabel.TinkerEnabled" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.DescriptionLabel.TinkerEnabled" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>These settings are not fully supported. Use at your own risk!</source>
+        <target state="translated">Diese Einstellungen werden nicht vollständig unterstützt. Nutzung auf eigene Gefahr!</target>
         <note from="developer">spinner / dropdown value</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.DragScale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -22042,28 +22067,32 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Allow connected engines to search this part and its connected parts for fuel tanks.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="no">
         <source>Additional Settings</source>
+        <target state="translated">Zusätzliche Einstellungen</target>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.HeatShieldScale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.HeatShieldScale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Heat Shield</source>
+        <target state="translated">Hitzeschild</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.HeatShieldScale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>A heat shield layer that prevents heat damage until it gets depleted.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.IncludeInDrag.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.IncludeInDrag.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Include in Drag</source>
+        <target state="translated">In Luftwiderstand miteinbeziehen</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.IncludeInDrag.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Determines whether to include this part in the drag model.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.InertiaTensorUserScale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.InertiaTensorUserScale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Stability Modifier</source>
+        <target state="translated">Stabilitätsmodifikator</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.InertiaTensorUserScale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -22078,84 +22107,98 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Handy way to trick the laws of physics and increase or decrease the mass of this part.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.MaxTemperature.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.MaxTemperature.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Max Temperature</source>
+        <target state="translated">Maximale Temperatur</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.MaxTemperature.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The maximum temperature, in Kelvin, that this part can withstand before taking heat damage or depleting its heat shield.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.Occlusion.Always" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.Occlusion.Always" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Always</source>
+        <target state="translated">Immer</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.Occlusion.Auto" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.Occlusion.Auto" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Auto</source>
+        <target state="translated">Automatisch</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.Occlusion.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Occlusion</source>
         <note from="developer">Fits 115px at 16px. part modifier spinner property label</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.Occlusion.Never" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.Occlusion.Never" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Never</source>
+        <target state="translated">Nie</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.Occlusion.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Changes how the part's occlusion state is calculated. Some parts won't function if occluded, such as wings and inlets. Auto calculates whether the part is occluded by surrounding parts. Always treats the part as occluded. Never treats it as not occluded.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.PartCollisionHandling.Always" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.PartCollisionHandling.Always" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Always</source>
+        <target state="translated">Immer</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.PartCollisionHandling.AutoDisablePerCollider" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Per collider</source>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.PartCollisionHandling.AutoDisablePerPart" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.PartCollisionHandling.AutoDisablePerPart" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Per part</source>
+        <target state="translated">Pro Teil</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.PartCollisionHandling.Default" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.PartCollisionHandling.Default" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Default</source>
+        <target state="translated">Standard</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.PartCollisionHandling.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.PartCollisionHandling.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Part Collisions</source>
+        <target state="translated">Teilkollisionen</target>
         <note from="developer">Fits 115px at 16px. part modifier spinner property label</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.PartCollisionHandling.Never" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.PartCollisionHandling.Never" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Never</source>
+        <target state="translated">Nie</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.PartCollisionHandling.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Determines how collisions are handled when two parts bump into each other.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.PartCollisionResponse.Default" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.PartCollisionResponse.Default" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Default</source>
+        <target state="translated">Standard</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.PartCollisionResponse.DisconnectOnly" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.PartCollisionResponse.DisconnectOnly" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Disconnect</source>
+        <target state="translated">Trennen</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.PartCollisionResponse.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.PartCollisionResponse.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Collision Response</source>
+        <target state="translated">Reaktion auf Kollisionen</target>
         <note from="developer">Fits 115px at 16px. part modifier spinner property label</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.PartCollisionResponse.None" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.PartCollisionResponse.None" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>None</source>
+        <target state="translated">Keine</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.PartCollisionResponse.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Determines how this part reacts when it takes a solid hit.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.PartIdLabel.Format" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.PartIdLabel.Format" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Part: {0}, Group: {1}</source>
+        <target state="translated">Teil: {0}, Gruppe: {1}</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.PartScaleMagnitude.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -22166,8 +22209,9 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Changes the part's size. This can cause odd behavior, so for parts with a dedicated size setting or tool, we recommend using that instead.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.PreventDebris.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.PreventDebris.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Prevent Debris</source>
+        <target state="translated">Schrott vermeiden</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.PreventDebris.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -22186,24 +22230,28 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Pre Depth Mask</source>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.RenderQueue.Default" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.RenderQueue.Default" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Default</source>
+        <target state="translated">Standard</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.RenderQueue.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.RenderQueue.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Rendering</source>
+        <target state="translated">Rendern</target>
         <note from="developer">Fits 115px at 16px. part modifier spinner property label</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.RenderQueue.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The render queue for the part. Rendering before the depth mask lets some parts be visible inside cockpits where they otherwise wouldn't be. Transparent objects may not display correctly.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.RenderQueue.Transparent" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.RenderQueue.Transparent" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Transparent</source>
+        <target state="translated">Transparent</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.ShowHiddenPartProperties.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.ShowHiddenPartProperties.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Advanced Properties</source>
+        <target state="translated">Fortgeschrittene Eigenschaften</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.StageActivationType.Detacher" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -22218,32 +22266,37 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Fairing</source>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.StageActivationType.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.StageActivationType.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Staging</source>
+        <target state="translated">Stufen</target>
         <note from="developer">Fits 115px at 16px. part modifier spinner property label</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.StageActivationType.LandingLeg" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Landing Leg</source>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.StageActivationType.None" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.StageActivationType.None" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>None</source>
+        <target state="translated">Keine</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.StageActivationType.Parachute" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.StageActivationType.Parachute" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Parachute</source>
+        <target state="translated">Fallschirm</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.StageActivationType.Payload" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.StageActivationType.Payload" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Payload</source>
+        <target state="translated">Nutzlast</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.StageActivationType.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Changes the current stage activation type of the part.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.SupportsTransparency.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.SupportsTransparency.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Supports Transparency</source>
+        <target state="translated">Unterstützt Transparenz</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.SupportsTransparency.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -22254,32 +22307,36 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Tinker Panel</source>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.TinkerPanelEnabled.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.TinkerPanelEnabled.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Enabled</source>
+        <target state="translated">Aktiviert</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.TinkerPanelUpgradeLabel.Format" extradata="font=Primary;limitless" xml:space="preserve">
         <source>Upgrade to the {0} to unlock the Tinker Panel.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.ViewCommandPod.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.ViewCommandPod.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>View Command Pod</source>
+        <target state="translated">Kommandokapsel ansehen</target>
         <note from="developer">Fits 200px at 16px. large button label</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.ViewCommandPod.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>View the command pod that controls this part.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.XmlEditButton.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.XmlEditButton.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Hidden Properties</source>
+        <target state="translated">Versteckte Eigenschaften</target>
         <note from="developer">Fits 200px at 16px. large button label</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.XmlEditButton.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Opens a window that shows all the parameters in the different modifiers found in the part, with all its available parameters.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ControlSurfaceData.Axes.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ControlSurfaceData.Axes.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Axes</source>
+        <target state="translated">Achsen</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.ControlSurfaceData.DeflectionSpeed.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -22299,12 +22356,14 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Control Surface</source>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
-      <trans-unit id="Parts.ControlSurfaceData.Input.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ControlSurfaceData.Input.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Input</source>
+        <target state="translated">Eingabe</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.Common.Invert.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.Common.Invert.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Invert</source>
+        <target state="translated">Umkehren</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.ControlSurfaceData.Invert.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -22327,20 +22386,23 @@ Note: The primary command pod cannot be deleted.</source>
         <source>The max amount of angle the control surface can deflect.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ControlSurfaceData.SingleAxisWhenAuto.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ControlSurfaceData.SingleAxisWhenAuto.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Single Axis</source>
+        <target state="translated">Einzelne Achse</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.CoverEngineData.CoverEngine.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.CoverEngineData.CoverEngine.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Cover Engine</source>
+        <target state="translated">Triebwerk abdecken</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.CoverEngineData.CoverEngine.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Determines if this part should automatically try to resize itself to cover an engine when connected to the same spot on a fuel tank.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.CrewCompartmentData.CapacityLabel.Format" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.CrewCompartmentData.CapacityLabel.Format" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Capacity: {0}, Available: {1}</source>
+        <target state="translated">Kapazität: {0}, Verfügbar: {1}</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.CrewCompartmentData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
@@ -22411,8 +22473,9 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Fuel Cross Feed</source>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
-      <trans-unit id="Parts.CrossFeedData.Mode.Disabled" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.CrossFeedData.Mode.Disabled" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Disabled</source>
+        <target state="translated">Deaktiviert</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
       <trans-unit id="Parts.CrossFeedData.Mode.Equalize" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -22423,12 +22486,14 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Crossfeed</source>
         <note from="developer">Fits 115px at 16px. part modifier spinner property label</note>
       </trans-unit>
-      <trans-unit id="Parts.CrossFeedData.Mode.Normal" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.CrossFeedData.Mode.Normal" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Normal</source>
+        <target state="translated">Normal</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.CrossFeedData.Mode.Reversed" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.CrossFeedData.Mode.Reversed" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Reversed</source>
+        <target state="needs-translation">Umgekehrt</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
       <trans-unit id="Parts.CrossFeedData.Mode.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -22447,8 +22512,9 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Curve Input</source>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
-      <trans-unit id="Parts.Common.IgnorePartActivationState.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.Common.IgnorePartActivationState.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Ignore Part Activation</source>
+        <target state="translated">Aktivierung ignorieren</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.CurveInputData.IgnorePartActivationState.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -22467,16 +22533,18 @@ Note: The primary command pod cannot be deleted.</source>
         <source>The initial time offset value used when the curve is created.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.Common.Style.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.Common.Style.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Style</source>
+        <target state="translated">Stil</target>
         <note from="developer">Fits 115px at 16px. part modifier spinner property label</note>
       </trans-unit>
       <trans-unit id="Parts.CurveInputData.Style.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The style of the curve.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.CurveInputData.UpdateInWarp.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.CurveInputData.UpdateInWarp.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Update In Warp</source>
+        <target state="translated">Bei Zeitsprung aktualisieren</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.CurveInputData.UpdateInWarp.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -22503,48 +22571,54 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Decal</source>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
-      <trans-unit id="Parts.DecalData.MaterialB.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.DecalData.MaterialB.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Material 3</source>
+        <target state="translated">Material 3</target>
         <note from="developer">Fits 115px at 16px. part modifier spinner property label</note>
       </trans-unit>
       <trans-unit id="Parts.DecalData.MaterialB.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The third part material trim level assigned to the texture. This is assigned to the blue channel of the decal texture.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.DecalData.MaterialG.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.DecalData.MaterialG.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Material 2</source>
+        <target state="translated">Material 2</target>
         <note from="developer">Fits 115px at 16px. part modifier spinner property label</note>
       </trans-unit>
       <trans-unit id="Parts.DecalData.MaterialG.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The second part material trim level assigned to the texture. This is assigned to the green channel of the decal texture.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.DecalData.MaterialR.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.DecalData.MaterialR.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Material 1</source>
+        <target state="translated">Material 1</target>
         <note from="developer">Fits 115px at 16px. part modifier spinner property label</note>
       </trans-unit>
       <trans-unit id="Parts.DecalData.MaterialR.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The first part material trim level assigned to the texture. This is assigned to the red channel of the decal texture.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.DecalData.MaterialSourceColor.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.DecalData.MaterialSourceColor.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Material</source>
+        <target state="translated">Material</target>
         <note from="developer">Fits 115px at 16px. part modifier spinner property label</note>
       </trans-unit>
       <trans-unit id="Parts.DecalData.MaterialSourceColor.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The part material trim level used to paint the part when the source color option is enabled. Painting the part won't affect the color, but it does apply the other material settings.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.DecalData.OffsetX.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.DecalData.OffsetX.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Offset X</source>
+        <target state="translated">Verschiebung X</target>
         <note from="developer">Fits 115px at 16px. part modifier spinner property label</note>
       </trans-unit>
       <trans-unit id="Parts.DecalData.OffsetX.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The offset of the decal texture on the x-axis.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.DecalData.OffsetY.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.DecalData.OffsetY.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Offset Y</source>
+        <target state="translated">Verschiebung Y</target>
         <note from="developer">Fits 115px at 16px. part modifier spinner property label</note>
       </trans-unit>
       <trans-unit id="Parts.DecalData.OffsetY.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -22583,8 +22657,9 @@ Note: The primary command pod cannot be deleted.</source>
         <source>If enabled, the source color of the texture will be used as is rather than as a part material mask.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.DetacherData.Force.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.DetacherData.Force.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Detachment Force</source>
+        <target state="needs-translation">Abtrennkraft</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.DetacherData.Force.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -22595,8 +22670,9 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Interstage</source>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
-      <trans-unit id="Parts.DetacherData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.DetacherData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Größe</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.DetacherData.Scale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -22627,8 +22703,9 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Welded</source>
         <note from="developer">Fits 130px at 14px. status label</note>
       </trans-unit>
-      <trans-unit id="Parts.DockingPortData.Camera.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.DockingPortData.Camera.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Camera</source>
+        <target state="translated">Kamera</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.DockingPortData.Camera.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -22639,16 +22716,18 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Docking Port</source>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
-      <trans-unit id="Parts.DockingPortData.MagnetForce.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.DockingPortData.MagnetForce.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Magnet Strength</source>
+        <target state="translated">Magnetstärke</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.DockingPortData.MagnetForce.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Changes how strong the magnet in the docking port is to make docking easier, at a higher cost.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.DockingPortData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.DockingPortData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Größe</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.DockingPortData.Scale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -22679,8 +22758,9 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Changes the torque that the brake applies.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ElectricMotorData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
+      <trans-unit id="Parts.ElectricMotorData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="no">
         <source>Electric Motor</source>
+        <target state="translated">Elektromotor</target>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
       <trans-unit id="Parts.ElectricMotorData.Rpm.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -22691,20 +22771,23 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Sets a clamp for the RPM, so if the engine has an excess of torque it doesn't rip itself apart.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ElectricMotorData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ElectricMotorData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Größe</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.ElectricMotorData.Scale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Changes the overall size of the motor.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ElectricMotorData.SoundVolume.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ElectricMotorData.SoundVolume.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Sound Volume</source>
+        <target state="translated">Lautstärke</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.ElectricMotorData.StaticResistance.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ElectricMotorData.StaticResistance.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Static Resistance</source>
+        <target state="translated">Statischer Widerstand</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.ElectricMotorData.StaticResistance.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -22719,32 +22802,37 @@ Note: The primary command pod cannot be deleted.</source>
         <source>If enabled, the motor's throttle input acts as an RPM selector, and throttle is adjusted to maintain the desired RPM (as long as the motor is powerful enough).</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ElectricMotorData.Torque.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ElectricMotorData.Torque.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Torque</source>
+        <target state="translated">Drehmoment</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.ElectricMotorData.Torque.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Changes the torque that the motor applies.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ElectricMotorOldData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
+      <trans-unit id="Parts.ElectricMotorOldData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="no">
         <source>Electric Motor Old</source>
+        <target state="translated">Alter Elektromotor</target>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
-      <trans-unit id="Parts.ElectricMotorOldData.Rpm.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ElectricMotorOldData.Rpm.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>RPM</source>
+        <target state="translated">RPM</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.ElectricMotorOldData.Rpm.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Changes the target rotations per minute (RPM).</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.ElectricMotorOldData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ElectricMotorOldData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Größe</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.ElectricMotorOldData.SoundVolume.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.ElectricMotorOldData.SoundVolume.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Sound Volume</source>
+        <target state="translated">Lautstärke</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.ElectricMotorScript.CurrentRpm" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -22767,16 +22855,18 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Target RPM</source>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.EngineData.FuelConsumptionScale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.EngineData.FuelConsumptionScale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Max Thrust</source>
+        <target state="translated">Maximaler Schub</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.EngineData.FuelConsumptionScale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Allows increasing the maximum thrust of the engine at the cost of higher fuel consumption.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.EngineData.FuelType.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.EngineData.FuelType.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Fuel Type</source>
+        <target state="translated">Treibstofftyp</target>
         <note from="developer">Fits 115px at 16px. part modifier spinner property label</note>
       </trans-unit>
       <trans-unit id="Parts.EngineData.FuelType.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -22795,8 +22885,9 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Engine</source>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
-      <trans-unit id="Parts.EngineData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.EngineData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Größe</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.EngineData.Scale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -22811,8 +22902,9 @@ Note: The primary command pod cannot be deleted.</source>
         <source>&lt;color="red"&gt;The crew compartment has no room for astronauts.&lt;/color&gt;</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.EvaChairData.BottomHeader" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Parts.EvaChairData.BottomHeader" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Bottom</source>
+        <target state="translated">Unten</target>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
       <trans-unit id="Parts.EvaChairData.ForwardLook.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -22823,108 +22915,126 @@ Note: The primary command pod cannot be deleted.</source>
         <source>A slider forcing the drood in the chair to look forward.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.EvaChairData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
+      <trans-unit id="Parts.EvaChairData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="no">
         <source>Chair</source>
+        <target state="translated">Stuhl</target>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
-      <trans-unit id="Parts.EvaChairData.LeftElbow.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.EvaChairData.LeftElbow.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Left Elbow</source>
+        <target state="translated">Linker Ellbogen</target>
         <note from="developer">Fits 200px at 16px. large button label</note>
       </trans-unit>
-      <trans-unit id="Parts.EvaChairData.LeftFoot.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.EvaChairData.LeftFoot.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Left Foot</source>
+        <target state="translated">Linker Fuß</target>
         <note from="developer">Fits 200px at 16px. large button label</note>
       </trans-unit>
-      <trans-unit id="Parts.EvaChairData.LeftFootBend.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.EvaChairData.LeftFootBend.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Left Knee</source>
+        <target state="translated">Linkes Knie</target>
         <note from="developer">Fits 200px at 16px. large button label</note>
       </trans-unit>
       <trans-unit id="Parts.EvaChairData.LeftFootBend.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The ID of the part to be targeted for the left knee's position</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.EvaChairData.LeftFootTarget.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.EvaChairData.LeftFootTarget.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Left Foot</source>
+        <target state="translated">Linker Fuß</target>
         <note from="developer">Fits 200px at 16px. large button label</note>
       </trans-unit>
       <trans-unit id="Parts.EvaChairData.LeftFootTarget.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The ID of the part to be targeted for the left foot's position and rotation</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.EvaChairData.LeftHand.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.EvaChairData.LeftHand.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Left Hand</source>
+        <target state="translated">Linke Hand</target>
         <note from="developer">Fits 200px at 16px. large button label</note>
       </trans-unit>
-      <trans-unit id="Parts.EvaChairData.LeftHandBend.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.EvaChairData.LeftHandBend.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Left Elbow</source>
+        <target state="translated">Linker Ellbogen</target>
         <note from="developer">Fits 200px at 16px. large button label</note>
       </trans-unit>
       <trans-unit id="Parts.EvaChairData.LeftHandBend.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The ID of the part to be targeted for the left elbow's position</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.EvaChairData.LeftHandTarget.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.EvaChairData.LeftHandTarget.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Left Hand</source>
+        <target state="translated">Linke Hand</target>
         <note from="developer">Fits 200px at 16px. large button label</note>
       </trans-unit>
       <trans-unit id="Parts.EvaChairData.LeftHandTarget.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The ID of the part to be targeted for the left hand's position and rotation</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.EvaChairData.LeftKnee.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.EvaChairData.LeftKnee.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Left Knee</source>
+        <target state="translated">Linkes Knie</target>
         <note from="developer">Fits 200px at 16px. large button label</note>
       </trans-unit>
-      <trans-unit id="Parts.EvaChairData.LimbOnPart.Format" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.EvaChairData.LimbOnPart.Format" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>{0} on Part {1}</source>
+        <target state="translated">{0} auf Teil {1}</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.EvaChairData.RightElbow.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.EvaChairData.RightElbow.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Right Elbow</source>
+        <target state="translated">Rechter Ellbogen</target>
         <note from="developer">Fits 200px at 16px. large button label</note>
       </trans-unit>
-      <trans-unit id="Parts.EvaChairData.RightFoot.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.EvaChairData.RightFoot.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Right Foot</source>
+        <target state="translated">Rechter Fuß</target>
         <note from="developer">Fits 200px at 16px. large button label</note>
       </trans-unit>
-      <trans-unit id="Parts.EvaChairData.RightFootBend.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.EvaChairData.RightFootBend.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Right Knee</source>
+        <target state="translated">Rechtes Knie</target>
         <note from="developer">Fits 200px at 16px. large button label</note>
       </trans-unit>
       <trans-unit id="Parts.EvaChairData.RightFootBend.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The ID of the part to be targeted for the right knee's position</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.EvaChairData.RightFootTarget.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.EvaChairData.RightFootTarget.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Right Foot</source>
+        <target state="translated">Rechter Fuß</target>
         <note from="developer">Fits 200px at 16px. large button label</note>
       </trans-unit>
       <trans-unit id="Parts.EvaChairData.RightFootTarget.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The ID of the part to be targeted for the right foot's position and rotation</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.EvaChairData.RightHand.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.EvaChairData.RightHand.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Right Hand</source>
+        <target state="translated">Rechte Hand</target>
         <note from="developer">Fits 200px at 16px. large button label</note>
       </trans-unit>
-      <trans-unit id="Parts.EvaChairData.RightHandBend.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.EvaChairData.RightHandBend.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Right Elbow</source>
+        <target state="translated">Rechter Ellbogen</target>
         <note from="developer">Fits 200px at 16px. large button label</note>
       </trans-unit>
       <trans-unit id="Parts.EvaChairData.RightHandBend.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The ID of the part to be targeted for the right elbow's position</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.EvaChairData.RightHandTarget.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.EvaChairData.RightHandTarget.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Right Hand</source>
+        <target state="translated">Rechte Hand</target>
         <note from="developer">Fits 200px at 16px. large button label</note>
       </trans-unit>
       <trans-unit id="Parts.EvaChairData.RightHandTarget.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The ID of the part to be targeted for the right hand's position and rotation</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.EvaChairData.RightKnee.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.EvaChairData.RightKnee.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Right Knee</source>
+        <target state="translated">Rechtes Knie</target>
         <note from="developer">Fits 200px at 16px. large button label</note>
       </trans-unit>
       <trans-unit id="Parts.EvaChairData.SnapRange.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -22935,24 +23045,28 @@ Note: The primary command pod cannot be deleted.</source>
         <source>The distance at which a limb will snap back to the rest position and forget what it was trying to grab.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.EvaChairData.TopHeader" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Parts.EvaChairData.TopHeader" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Top</source>
+        <target state="translated">Oben</target>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
-      <trans-unit id="Parts.EvaData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
+      <trans-unit id="Parts.EvaData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="no">
         <source>Crew Member</source>
+        <target state="translated">Besatzungsmitglied</target>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
       <trans-unit id="Parts.EvaData.JetpackPowerScalar.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Jetpack Power</source>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.EvaData.JumpPowerScalar.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.EvaData.JumpPowerScalar.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Jump Power</source>
+        <target state="translated">Sprungkraft</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.EvaData.SeparatorLabel" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Parts.EvaData.SeparatorLabel" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>The settings below can also be changed during flight</source>
+        <target state="needs-translation">Die Einstellungen unten können auch im Flug verändert werden</target>
         <note from="developer">property label</note>
       </trans-unit>
       <trans-unit id="Parts.EvaScript.CancelTransfer" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -23027,16 +23141,18 @@ Note: The primary command pod cannot be deleted.</source>
         <source>The speed at which the fairings are jettisoned away from the craft.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.FlightProgramData.EditFlightProgramButton.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.FlightProgramData.EditFlightProgramButton.Label" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Edit Flight Program</source>
+        <target state="translated">Flugprogramm bearbeiten</target>
         <note from="developer">Fits 200px at 16px. large button label</note>
       </trans-unit>
       <trans-unit id="Parts.FlightProgramData.EditFlightProgramButton.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Edit this part's flight program.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.FlightProgramData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
+      <trans-unit id="Parts.FlightProgramData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="no">
         <source>Flight Program</source>
+        <target state="translated">Flugprogramm</target>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
       <trans-unit id="Parts.FlightProgramData.MaxInstructionsPerFrame.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -23047,8 +23163,9 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Increasing it lets the program run more instructions per frame. Increasing the slider will greatly increase the power consumption.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.FlightProgramData.OutputToDevConsole.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.FlightProgramData.OutputToDevConsole.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Output to Dev Console</source>
+        <target state="translated">Ausgabe in die Entwicklerkonsole</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.FlightProgramData.OutputToDevConsole.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -23112,32 +23229,37 @@ Note: The primary command pod cannot be deleted.</source>
         <source>View Log</source>
         <note from="developer">Fits 200px at 16px. large button label</note>
       </trans-unit>
-      <trans-unit id="Parts.FuelTankData.AutoFuelType.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.FuelTankData.AutoFuelType.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Auto Select Fuel Type</source>
+        <target state="translated">Treibstofftyp automatisch wählen</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.FuelTankData.AutoFuelType.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Auto select the fuel type based on the type of rocket engine that is connected to this tank.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.FuelTankData.FuelType.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.FuelTankData.FuelType.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Fuel Type</source>
+        <target state="translated">Treibstofftyp</target>
         <note from="developer">Fits 115px at 16px. part modifier spinner property label</note>
       </trans-unit>
       <trans-unit id="Parts.Common.FuelType.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The type of fuel stored in this fuel tank.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.FuelTankData.FuelTypeReadOnly.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.FuelTankData.FuelTypeReadOnly.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Fuel Type</source>
+        <target state="translated">Treibstofftyp</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.FuelTankData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
+      <trans-unit id="Parts.FuelTankData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="no">
         <source>Fuel Tank</source>
+        <target state="translated">Treibstofftank</target>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
-      <trans-unit id="Parts.FuelTankData.Priority.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.FuelTankData.Priority.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Priority</source>
+        <target state="translated">Priorität</target>
         <note from="developer">Fits 115px at 16px. part modifier spinner property label</note>
       </trans-unit>
       <trans-unit id="Parts.FuelTankData.Priority.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -23152,40 +23274,46 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Determines if the part should automatically attempt to resize itself when connecting to a similar part to match its dimensions.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.FuselageData.DeadWeightPercentage.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.FuselageData.DeadWeightPercentage.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Dead Weight</source>
+        <target state="translated">Ballast</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.FuselageData.DeadWeightPercentage.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>The amount of dead weight to add to this part, using up its tank capacity. Handy for adjusting your craft's Center of Mass or increasing the part's impact resistance.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.FuselageData.FlattenNormals.Both" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.FuselageData.FlattenNormals.Both" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Both</source>
+        <target state="translated">Beide</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.FuselageData.FlattenNormals.Bottom" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.FuselageData.FlattenNormals.Bottom" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Bottom</source>
+        <target state="translated">Unten</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
       <trans-unit id="Parts.FuselageData.FlattenNormals.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Seamless</source>
         <note from="developer">Fits 115px at 16px. part modifier spinner property label</note>
       </trans-unit>
-      <trans-unit id="Parts.FuselageData.FlattenNormals.None" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.FuselageData.FlattenNormals.None" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>None</source>
+        <target state="translated">Keine</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
       <trans-unit id="Parts.FuselageData.FlattenNormals.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Attempt to create a seamless joint between parts. This is an experimental feature and in some cases will look worse than expected.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.FuselageData.FlattenNormals.Top" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.FuselageData.FlattenNormals.Top" maxwidth="149" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:149:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Top</source>
+        <target state="translated">Oben</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.FuselageData.FuelPercentage.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.FuselageData.FuelPercentage.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Fuel</source>
+        <target state="translated">Treibstoff</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.Common.FuelPercentage.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -23344,44 +23472,50 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Size</source>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.GeneratorData.FuelConsumptionScale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.GeneratorData.FuelConsumptionScale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Power Generation</source>
+        <target state="translated">Stromerzeugung</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.GeneratorData.FuelConsumptionScale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Allows increasing the maximum power of the generator.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.GeneratorData.FuelType.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.GeneratorData.FuelType.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Fuel Type</source>
+        <target state="translated">Treibstofftyp</target>
         <note from="developer">Fits 115px at 16px. part modifier spinner property label</note>
       </trans-unit>
-      <trans-unit id="Parts.GeneratorData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
+      <trans-unit id="Parts.GeneratorData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="no">
         <source>Generator</source>
+        <target state="translated">Generator</target>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
       <trans-unit id="Parts.GeneratorData.HideBase.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Toggles the RTG base on/off.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.GeneratorData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.GeneratorData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Größe</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.GeneratorData.Scale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Defines the scale of the generator.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.GeneratorData.SoundVolume.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.GeneratorData.SoundVolume.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Sound</source>
+        <target state="translated">Lautstärke</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.GeneratorData.SoundVolume.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Changes how loud the part is.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.GeneratorData.Stretch.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.GeneratorData.Stretch.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Length</source>
+        <target state="translated">Länge</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.GeneratorData.Stretch.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -23417,20 +23551,23 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Power Scale</source>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.GenericPartData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
+      <trans-unit id="Parts.GenericPartData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="no">
         <source>Simple Scale</source>
+        <target state="translated">Einfache Skalierung</target>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
-      <trans-unit id="Parts.GenericPartData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Parts.GenericPartData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Size</source>
+        <target state="translated">Größe</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Parts.Common.Scale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Changes the overall size of the part.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.GyroscopeData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
+      <trans-unit id="Parts.GyroscopeData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="no">
         <source>Gyroscope</source>
+        <target state="translated">Gyroskop</target>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
       <trans-unit id="Parts.GyroscopeData.PowerScale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -29435,7 +29572,7 @@ INFOS</target>
       </trans-unit>
       <trans-unit id="Screenshot.Landscape" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Landscape</source>
-        <target state="new"></target>
+        <target state="new"/>
         <note from="developer">property label</note>
       </trans-unit>
       <trans-unit id="Screenshot.Portrait" extradata="font=Primary" xml:space="preserve" approved="no">
