@@ -12476,52 +12476,64 @@ Utilise de l'électricité.</target>
         <source>Enter a comment for the benchmark.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Flight.CraftRecovery.FailNoLocationsFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Flight.CraftRecovery.FailNoLocationsFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>There are no recovery locations available on {0}.</source>
+        <target state="translated">Aucun site de récupération n'est disponible sur {0}.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Flight.CraftRecovery.FailNotEnoughParts" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Flight.CraftRecovery.FailNotEnoughParts" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>This craft does not have any parts to recover.</source>
+        <target state="translated">Ce véhicule ne contient aucune pièce à récupérer.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Flight.CraftRecovery.FailNotGrounded" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Flight.CraftRecovery.FailNotGrounded" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The craft cannot be recovered because it is not on the ground.</source>
+        <target state="translated">Le véhicule ne peut pas être récupéré car il n'est pas au sol.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Flight.CraftRecovery.FailTooFast" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Flight.CraftRecovery.FailTooFast" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The craft cannot be recovered because it is moving too fast.</source>
+        <target state="translated">Le véhicule ne peut pas être récupéré car il se déplace trop vite.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Flight.CraftRecovery.RecoveryDestroyPromptFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Flight.CraftRecovery.RecoveryDestroyPromptFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>{0}\n\nWould you like to destroy this craft instead?</source>
+        <target state="translated">{0}\n\nSouhaitez-vous plutôt détruire ce véhicule ?</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Flight.CraftRecovery.HeaderFormat" extradata="kind=toast;font=Primary" xml:space="preserve">
+      <trans-unit id="Flight.CraftRecovery.HeaderFormat" extradata="kind=toast;font=Primary" xml:space="preserve" approved="no">
         <source>&lt;size=125%&gt;RECOVER CRAFT&lt;/size&gt;</source>
+        <target state="translated">&lt;size=125%&gt;RÉCUPÉRER LE VÉHICULE&lt;/size&gt;</target>
         <note from="developer">header at the top of the recover-craft confirmation dialog</note>
       </trans-unit>
-      <trans-unit id="Flight.CraftRecovery.ClosestLocationFormat" extradata="kind=toast;font=Primary" xml:space="preserve">
+      <trans-unit id="Flight.CraftRecovery.ClosestLocationFormat" extradata="kind=toast;font=Primary" xml:space="preserve" approved="no">
         <source>The closest recovery location is {0} which is {1}</source>
+        <target state="translated">Le site de récupération le plus proche est {0}, situé à {1}</target>
         <note from="developer">first sentence of the recover-craft confirmation dialog with the closest location and distance; {0} is location name, {1} is the distance phrase (either VeryClose or DistanceAwayFormat)</note>
       </trans-unit>
-      <trans-unit id="Flight.CraftRecovery.VeryClose" extradata="kind=toast;font=Primary" xml:space="preserve">
+      <trans-unit id="Flight.CraftRecovery.VeryClose" extradata="kind=toast;font=Primary" xml:space="preserve" approved="no">
         <source>very close.</source>
+        <target state="translated">très proche.</target>
         <note from="developer">closeness phrase used in ClosestLocationFormat when the craft is within 10m of the recovery location</note>
       </trans-unit>
-      <trans-unit id="Flight.CraftRecovery.DistanceAwayFormat" extradata="kind=toast;font=Primary" xml:space="preserve">
+      <trans-unit id="Flight.CraftRecovery.DistanceAwayFormat" extradata="kind=toast;font=Primary" xml:space="preserve" approved="no">
         <source>{0} away.</source>
+        <target state="translated">À {0} de distance.</target>
         <note from="developer">distance phrase used in ClosestLocationFormat when the craft is further away; {0} is the formatted distance string (e.g. "12 m" or "1.2 km")</note>
       </trans-unit>
-      <trans-unit id="Flight.CraftRecovery.BodyRecoupSingularFormat" extradata="kind=toast;font=Primary" xml:space="preserve">
+      <trans-unit id="Flight.CraftRecovery.BodyRecoupSingularFormat" extradata="kind=toast;font=Primary" xml:space="preserve" approved="no">
         <source>You can recover {0} part from this craft and recoup {1}.</source>
+        <target state="translated">Vous pouvez récupérer {0} pièce sur ce véhicule et en tirer{1}.</target>
         <note from="developer">recovery body when the player will recoup money; {0} is the part count, {1} is the formatted money string with color tags</note>
       </trans-unit>
-      <trans-unit id="Flight.CraftRecovery.BodyRecoupPluralFormat" extradata="kind=toast;font=Primary" xml:space="preserve">
+      <trans-unit id="Flight.CraftRecovery.BodyRecoupPluralFormat" extradata="kind=toast;font=Primary" xml:space="preserve" approved="no">
         <source>You can recover {0} parts from this craft and recoup {1}.</source>
+        <target state="translated">Vous pouvez récupérer {0} pièces sur ce véhicule et en tirer{1}.</target>
         <note from="developer">recovery body when the player will recoup money; {0} is the part count, {1} is the formatted money string with color tags</note>
       </trans-unit>
-      <trans-unit id="Flight.CraftRecovery.BodyPaySingularFormat" extradata="kind=toast;font=Primary" xml:space="preserve">
+      <trans-unit id="Flight.CraftRecovery.BodyPaySingularFormat" extradata="kind=toast;font=Primary" xml:space="preserve" approved="no">
         <source>You can recover {0} part from this craft but you will need to pay {1}.</source>
+        <target state="translated">Vous pouvez récupérer {0} pièce sur ce véhicule mais vous devrez payer {1}.</target>
         <note from="developer">recovery body when the player will owe money; {0} is the part count, {1} is the formatted money string with color tags</note>
       </trans-unit>
       <trans-unit id="Flight.CraftRecovery.BodyPayPluralFormat" extradata="kind=toast;font=Primary" xml:space="preserve">
