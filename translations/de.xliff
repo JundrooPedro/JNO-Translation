@@ -14208,12 +14208,14 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <source>Thrust</source>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Design.Performance.Vacuum" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.Performance.Vacuum" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Vacuum</source>
+        <target state="translated">Vakuum</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Design.Performance.Width" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.Performance.Width" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Width</source>
+        <target state="translated">Breite</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Design.PlayButton.DisabledInTutorialMessage" extradata="font=Primary" xml:space="preserve" approved="no">
@@ -14286,16 +14288,18 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <source>Delta-v for this stage.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.Staging.TotalDeltaV.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.Staging.TotalDeltaV.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Total Delta-V for the craft.</source>
+        <target state="translated">Gesamt-Delta-V des Gefährts.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.Staging.TWR.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Thrust-to-weight ratio for this stage.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.StagingEditor.Title" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
+      <trans-unit id="Design.StagingEditor.Title" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="no">
         <source>STAGING</source>
+        <target state="translated">STUFEN</target>
         <note from="developer">Fits 300px at 16px bold. section header (preflight tab title)</note>
       </trans-unit>
       <trans-unit id="Design.StagingEditor.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -14314,48 +14318,57 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <source>Break the symmetry of the selected part.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.Symmetry.HighSymmetryOkay" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.Symmetry.HighSymmetryOkay" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Sure</source>
+        <target state="translated">Sicher</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Design.Symmetry.HighSymmetryWarning" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Design.Symmetry.HighSymmetryWarning" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>You are trying to use symmetry x{0}.&lt;br&gt;Are you sure that's a good idea?</source>
+        <target state="translated">Du bist dabei, Symmetrie x{0} einzustellen. Sicher, dass das eine gute Idee ist?</target>
         <note from="developer">property label</note>
       </trans-unit>
       <trans-unit id="Design.Symmetry.InfoText" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Select the root part to define the plane of symmetry.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.Symmetry.MessageDisconnected" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.Symmetry.MessageDisconnected" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The part must be connected to the surface of a part from the Primary craft.</source>
+        <target state="translated">Das Teil muss an der Oberfläche eines Teils vom Hauptgefährt befestigt sein.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.Symmetry.MessageInheriting" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.Symmetry.MessageInheriting" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>This part is inheriting symmetry from a part it is connected to. Changes can only be made at the root of its symmetry chain.</source>
+        <target state="translated">Dieses Teil nutzt die Symmetrie eines verbundenen Teils. Änderungen können nur an der Wurzel dieser Kette vorgenommen werden.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.Symmetry.MessageNoPartSelected" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.Symmetry.MessageNoPartSelected" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>No part selected.</source>
+        <target state="translated">Kein Teil ausgewählt.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.Symmetry.Mirror.Text" maxwidth="157" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:157:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.Symmetry.Mirror.Text" maxwidth="157" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:157:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>MIRROR</source>
+        <target state="translated">SPIEGELN</target>
         <note from="developer">Fits 157px at 16px. medium button label</note>
       </trans-unit>
-      <trans-unit id="Design.Symmetry.MirrorCraft.Text" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.Symmetry.MirrorCraft.Text" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>MIRROR CRAFT</source>
+        <target state="translated">GEFÄHRT SPIEGELN</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Design.Symmetry.MirrorMode.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Switch to mirror symmetry mode.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.Symmetry.MirrorPosition.Text" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.Symmetry.MirrorPosition.Text" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Mirror Position</source>
+        <target state="needs-translation">Position spiegeln</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Design.Symmetry.MirrorRotation.Text" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.Symmetry.MirrorRotation.Text" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Mirror Rotation</source>
+        <target state="needs-translation">Rotation spiegeln</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Design.Symmetry.MirrorTool.Text" maxwidth="120" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:120:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -14366,72 +14379,82 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <source>Use the mirror tool to mirror selected parts.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.Symmetry.Mode.Text" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.Symmetry.Mode.Text" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Mode</source>
+        <target state="translated">Modus</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Design.Symmetry.OptionDisabled.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.Symmetry.OptionDisabled.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Symmetry is currently disabled for this part</source>
+        <target state="translated">Symmetrie ist für dieses Teil deaktiviert</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.Symmetry.OptionDisabled.Name" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.Symmetry.OptionDisabled.Name" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Disabled</source>
+        <target state="translated">Deaktiviert</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Design.Symmetry.OptionMirror.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Part is cloned across the mirror plane</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.Symmetry.OptionMirror.Name" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.Symmetry.OptionMirror.Name" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Mirror</source>
+        <target state="translated">Spiegeln</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Design.Symmetry.OptionRadial2.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Part is radially cloned twice around its root.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.Symmetry.OptionRadial2.Name" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.Symmetry.OptionRadial2.Name" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Radial x 2</source>
+        <target state="needs-translation">Kreis x 2</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Design.Symmetry.OptionRadial3.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Part is radially cloned 3x around its root.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.Symmetry.OptionRadial3.Name" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.Symmetry.OptionRadial3.Name" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Radial x 3</source>
+        <target state="needs-translation">Kreis x 3</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Design.Symmetry.OptionRadial4.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Part is radially cloned 4x around its root.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.Symmetry.OptionRadial4.Name" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.Symmetry.OptionRadial4.Name" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Radial x 4</source>
+        <target state="needs-translation">Kreis x 4</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Design.Symmetry.OptionRadial5.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Part is radially cloned 5x around its root.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.Symmetry.OptionRadial5.Name" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.Symmetry.OptionRadial5.Name" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Radial x 5</source>
+        <target state="translated">Kreis x 5</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Design.Symmetry.OptionRadial6.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Part is radially cloned 6x around its root.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.Symmetry.OptionRadial6.Name" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.Symmetry.OptionRadial6.Name" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Radial x 6</source>
+        <target state="needs-translation">Kreis x 6</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Design.Symmetry.OptionRadialX.DescriptionFormat" extradata="font=Primary" xml:space="preserve">
         <source>Part is radially cloned x{0} around its root.</source>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Design.Symmetry.OptionRadialX.Format" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.Symmetry.OptionRadialX.Format" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Radial x {0}</source>
+        <target state="needs-translation">Kreis x {0}</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.Symmetry.QuickMirror.Text" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
@@ -14442,8 +14465,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <source>Quick Mirror is useful for airplanes that may not have a central fuel tank to use as a symmetry root.</source>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Design.Symmetry.QuickMirrorDescription.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.Symmetry.QuickMirrorDescription.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Parts are simply copied to the other side and don't keep updating like they do with active symmetry. The primary command pod determines the position of the mirror plane.</source>
+        <target state="needs-translation">Teile werden einfach an die andere Seite kopiert und danach nicht mehr wie bei aktiver Symmetrie aktualisiert. Die Haupt-Kommandokapsel entscheidet über die Position der Spiegelungsebene.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.Symmetry.QuickMirrorLeft.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -14458,28 +14482,34 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <source>Switch to radial symmetry mode.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.Symmetry.SelectRoot.Text" maxwidth="120" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:120:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.Symmetry.SelectRoot.Text" maxwidth="120" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:120:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>SELECT ROOT</source>
+        <target state="translated">WURZEL WÄHLEN</target>
         <note from="developer">Fits 120px at 16px. large button label</note>
       </trans-unit>
-      <trans-unit id="Design.Symmetry.SelectRoot.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.Symmetry.SelectRoot.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Select the root part for symmetry.</source>
+        <target state="translated">Die Wurzel der Symmetrie auswählen.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.Symmetry.Title" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
+      <trans-unit id="Design.Symmetry.Title" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="no">
         <source>SYMMETRY</source>
+        <target state="translated">SYMMETRIE</target>
         <note from="developer">Fits 300px at 16px bold. section header (tightened)</note>
       </trans-unit>
-      <trans-unit id="Design.Symmetry.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.Symmetry.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Symmetry Tool</source>
+        <target state="translated">Symmetriewerkzeug</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.Symmetry.VeryHighSymmetryOkay" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.Symmetry.VeryHighSymmetryOkay" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Absolutely</source>
+        <target state="translated">Absolut</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Design.Symmetry.VeryHighSymmetryWarning" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Design.Symmetry.VeryHighSymmetryWarning" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>100% sure? {0} sounds like a lot.</source>
+        <target state="translated">Wirklich sicher? {0} hört sich nach viel an.</target>
         <note from="developer">property label</note>
       </trans-unit>
       <trans-unit id="Design.ToggleFingerAid.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -14491,12 +14521,14 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="translated">Abschnitt hinzufügen</target>
         <note from="developer">Fits 226px at 16px. tool panel label</note>
       </trans-unit>
-      <trans-unit id="Design.ToolPanel.FuselageShape.ChangePartSelection.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ToolPanel.FuselageShape.ChangePartSelection.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Change part selection</source>
+        <target state="translated">Teilewahl ändern</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.ToolPanel.FuselageShape.ChangeSelection.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ToolPanel.FuselageShape.ChangeSelection.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Change selection</source>
+        <target state="translated">Auswahl ändern</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.ToolPanel.FuselageShape.Clamp1.Text" maxwidth="226" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:226:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -14540,8 +14572,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="translated">Eckenradius</target>
         <note from="developer">Fits 226px at 16px. tool panel label</note>
       </trans-unit>
-      <trans-unit id="Design.ToolPanel.FuselageShape.CornerRadius.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ToolPanel.FuselageShape.CornerRadius.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Higher means rounded edges. Lower means harder edges</source>
+        <target state="translated">Höher bedeutet rundere Ecken, niedriger spitzere Ecken</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.ToolPanel.FuselageShape.CurveOverride.Text" maxwidth="226" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:226:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -14557,8 +14590,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <source>The depth of the part cross section</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.ToolPanel.FuselageShape.GridSize.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ToolPanel.FuselageShape.GridSize.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Changes how far to move with each step</source>
+        <target state="translated">Bestimmt, wie weit pro Schritt verschoben wird</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.ToolPanel.FuselageShape.Length.Text" maxwidth="79" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:79:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -14566,8 +14600,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="translated">Länge</target>
         <note from="developer">Fits 79px at 16px. tool panel spinner label</note>
       </trans-unit>
-      <trans-unit id="Design.ToolPanel.FuselageShape.Length.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ToolPanel.FuselageShape.Length.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The length of the part</source>
+        <target state="translated">Die Länge des Teils</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.ToolPanel.FuselageShape.NoShapePartSelected.Text" extradata="font=Primary" xml:space="preserve" approved="no">
@@ -14579,16 +14614,18 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <source>Run</source>
         <note from="developer">Fits 79px at 16px. tool panel spinner label</note>
       </trans-unit>
-      <trans-unit id="Design.ToolPanel.FuselageShape.Offset.X.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ToolPanel.FuselageShape.Offset.X.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The change along the x-axis for the part</source>
+        <target state="translated">Die Änderung für das Teil entlang der x-Achse</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.ToolPanel.FuselageShape.Offset.Z.Text" maxwidth="79" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:79:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Rise</source>
         <note from="developer">Fits 79px at 16px. tool panel spinner label</note>
       </trans-unit>
-      <trans-unit id="Design.ToolPanel.FuselageShape.Offset.Z.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ToolPanel.FuselageShape.Offset.Z.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The change along the z-axis for the part</source>
+        <target state="translated">Die Änderung für das Teil entlang der z-Achse</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.ToolPanel.FuselageShape.Pinch.Text" maxwidth="226" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:226:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -14634,8 +14671,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="needs-translation">An der Oberfläche befestigen</target>
         <note from="developer">Fits 226px at 16px. tool panel label</note>
       </trans-unit>
-      <trans-unit id="Design.ToolPanel.MovePart.AttachToSurfaces.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ToolPanel.MovePart.AttachToSurfaces.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Allow some of the parts to be attached directly to surfaces.</source>
+        <target state="translated">Erlaube es einigen Teilen, direkt an Oberflächen befestigt zu werden.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.ToolPanel.MovePart.AutoResizeParts.Text" maxwidth="226" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:226:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -14643,8 +14681,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="needs-translation">Automatisch Teile skalieren</target>
         <note from="developer">Fits 226px at 16px. tool panel label</note>
       </trans-unit>
-      <trans-unit id="Design.ToolPanel.MovePart.AutoResizeParts.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ToolPanel.MovePart.AutoResizeParts.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Automatically resize parts to match in size when they are connected.</source>
+        <target state="translated">Skaliere Teile automatisch, um aneinanderzupassen, wenn sie verbunden werden.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.ToolPanel.MovePart.AutoRotateParts.Text" maxwidth="226" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:226:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -14652,8 +14691,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="needs-translation">Automatisch Teile ausrichten</target>
         <note from="developer">Fits 226px at 16px. tool panel label</note>
       </trans-unit>
-      <trans-unit id="Design.ToolPanel.MovePart.AutoRotateParts.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ToolPanel.MovePart.AutoRotateParts.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Allow parts to rotate into place when suggesting part connections.</source>
+        <target state="translated">Erlaube es Teilen, beim Vorschlagen von Verbindungen automatisch ausgerichtet zu werden.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.ToolPanel.MovePart.GridSize.Text" maxwidth="79" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:79:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -14674,8 +14714,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="translated">Befestigungspunkte</target>
         <note from="developer">Fits 226px at 16px. tool panel label</note>
       </trans-unit>
-      <trans-unit id="Design.ToolPanel.MovePart.ShowAttachPoints.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ToolPanel.MovePart.ShowAttachPoints.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Show attach points while moving parts.</source>
+        <target state="translated">Zeige Befestigungspunkte, während Teile bewegt werden.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.ToolPanel.MovePart.ShowResizeGizmos.Text" maxwidth="226" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:226:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -14691,8 +14732,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="translated">Treibstofffluss anzeigen</target>
         <note from="developer">Fits 226px at 16px. tool panel label</note>
       </trans-unit>
-      <trans-unit id="Design.ToolPanel.MovePart.ShowFuelFlow.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ToolPanel.MovePart.ShowFuelFlow.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Show how fuel flows to the selected part from the tanks that feed it.</source>
+        <target state="translated">Zeige, wie Treibstoff von den Tanks zum ausgewählten Teil fließt.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.ToolPanel.MovePart.Title" maxwidth="226" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:226:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -14708,12 +14750,14 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <source>The orientation to use when moving</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.ToolPanel.NudgePart.GridSize.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ToolPanel.NudgePart.GridSize.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Changes how far to move the part with each step</source>
+        <target state="translated">Bestimmt, wie weit bei jedem Schritt verschoben wird</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.ToolPanel.NudgePart.Mode.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ToolPanel.NudgePart.Mode.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Indicates the parts that will be moved</source>
+        <target state="translated">Markiert die Teile, die verschoben werden</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.ToolPanel.NudgePart.Position.Separator.Text" maxwidth="226" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:226:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -14745,8 +14789,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="translated">Zeichenwerkzeug</target>
         <note from="developer">Fits 226px at 16px. tool panel label</note>
       </trans-unit>
-      <trans-unit id="Design.ToolPanel.RotatePart.AngleSnap.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ToolPanel.RotatePart.AngleSnap.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Changes how many degrees to rotate with each step</source>
+        <target state="translated">Bestimmt, um wie viel Grad mit jedem Schritt gedreht wird</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.ToolPanel.RotatePart.Direction.Text" maxwidth="79" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:79:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -14758,8 +14803,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <source>The orientation to use when rotating</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.ToolPanel.RotatePart.Mode.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ToolPanel.RotatePart.Mode.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Indicates the parts that will be rotated</source>
+        <target state="translated">Markiert, welche Teile rotiert werden</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.ToolPanel.RotatePart.Rotation.Separator.Text" maxwidth="226" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:226:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -14772,8 +14818,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="translated">X-Winkel</target>
         <note from="developer">Fits 79px at 16px. tool panel slider label</note>
       </trans-unit>
-      <trans-unit id="Design.ToolPanel.RotatePart.Rotation.X.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ToolPanel.RotatePart.Rotation.X.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Part's current rotation around the X-axis</source>
+        <target state="translated">Die aktuelle Rotation des Teils entlang der x-Achse</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.ToolPanel.RotatePart.Rotation.Y.Text" maxwidth="79" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:79:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -14781,8 +14828,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="translated">Y-Winkel</target>
         <note from="developer">Fits 79px at 16px. tool panel slider label</note>
       </trans-unit>
-      <trans-unit id="Design.ToolPanel.RotatePart.Rotation.Y.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ToolPanel.RotatePart.Rotation.Y.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Part's current rotation around the Y-axis</source>
+        <target state="translated">Die aktuelle Rotation des Teils entlang der y-Achse</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.ToolPanel.RotatePart.Rotation.Z.Text" maxwidth="79" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:79:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -14790,8 +14838,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="translated">Z-Winkel</target>
         <note from="developer">Fits 79px at 16px. tool panel slider label</note>
       </trans-unit>
-      <trans-unit id="Design.ToolPanel.RotatePart.Rotation.Z.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ToolPanel.RotatePart.Rotation.Z.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Part's current rotation around the Z-axis</source>
+        <target state="translated">Die aktuelle Rotation des Teils entlang der z-Achse</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.ToolPanel.RotatePart.Sensitivity.Text" maxwidth="226" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:226:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -14812,8 +14861,9 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <target state="translated">WERKZEUGE</target>
         <note from="developer">Fits 226px at 16px. tool panel label</note>
       </trans-unit>
-      <trans-unit id="Design.ToolPanel.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ToolPanel.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Active Tool</source>
+        <target state="translated">Aktives Werkzeug</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.ToolPanel.Transform.Direction.Local" maxwidth="87" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:87:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -14894,28 +14944,34 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <source> Showing first {0}.</source>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Design.ViewOptions.BackgroundColor.Text" maxwidth="120" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:120:1,font-family:Primary,font-size:16" xml:space="preserve">
-        <source>Background Color</source>
+      <trans-unit id="Design.ViewOptions.BackgroundColor.Text" maxwidth="120" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:120:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
+        <source>Ambience Color</source>
+        <target state="translated">Hintergrundfarbe</target>
         <note from="developer">Fits 120px at 16px. large button label</note>
       </trans-unit>
-      <trans-unit id="Design.ViewOptions.BackgroundColor.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ViewOptions.BackgroundColor.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Change the background color of the designer.</source>
+        <target state="translated">Ändert die Hintergrundfarbe des Designers.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.ViewOptions.CameraFront.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ViewOptions.CameraFront.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Switch to front camera view.</source>
+        <target state="translated">Zur Frontansicht wechseln.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.ViewOptions.CameraOptions.Text" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
+      <trans-unit id="Design.ViewOptions.CameraOptions.Text" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="no">
         <source>CAMERA OPTIONS</source>
+        <target state="translated">KAMERAOPTIONEN</target>
         <note from="developer">Fits 300px at 16px bold. property label (tightened)</note>
       </trans-unit>
-      <trans-unit id="Design.ViewOptions.CameraSide.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ViewOptions.CameraSide.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Switch to side camera view.</source>
+        <target state="translated">Zur Seitenansicht wechseln.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.ViewOptions.CameraTop.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ViewOptions.CameraTop.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Switch to top camera view.</source>
+        <target state="translated">Zur Ansicht von oben wechseln.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.ViewOptions.CenterIndicators.Text" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
@@ -14926,72 +14982,86 @@ To prevent further crashes, loading of the selected craft and launch location wi
         <source>Show center of lift indicator.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.ViewOptions.CenterOfMass.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ViewOptions.CenterOfMass.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Show center of mass indicator.</source>
+        <target state="translated">Schwerpunkt markieren.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.ViewOptions.CenterOfThrust.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Show center of thrust indicator.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.ViewOptions.Other.Text" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
+      <trans-unit id="Design.ViewOptions.Other.Text" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="no">
         <source>OTHER</source>
+        <target state="translated">ANDERE</target>
         <note from="developer">Fits 300px at 16px bold. property label (tightened)</note>
       </trans-unit>
-      <trans-unit id="Design.ViewOptions.Pilot.Text" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.ViewOptions.Pilot.Text" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Pilot</source>
+        <target state="translated">Pilot</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Design.ViewOptions.Pilot.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Toggle the pilot view overlay.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.ViewOptions.SelectCommandPod.Text" maxwidth="120" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:120:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.ViewOptions.SelectCommandPod.Text" maxwidth="120" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:120:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Select Command Pod</source>
+        <target state="translated">Kommandokapsel wählen</target>
         <note from="developer">Fits 120px at 16px. large button label</note>
       </trans-unit>
-      <trans-unit id="Design.ViewOptions.SelectCommandPod.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ViewOptions.SelectCommandPod.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Select the command pod to use for the pilot view.</source>
+        <target state="translated">Wähle die Kommandokapsel, die für die Pilotenansicht verwendet wird.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.ViewOptions.ShowLiftVectors.Text" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.ViewOptions.ShowLiftVectors.Text" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Lift Vectors</source>
+        <target state="translated">Auftriebsvektoren</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Design.ViewOptions.ShowLiftVectors.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ViewOptions.ShowLiftVectors.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Show aerodynamic lift vectors on parts.</source>
+        <target state="translated">Zeigt aerodynamische Auftriebsvektoren an Teilen.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.ViewOptions.Stage.All" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.ViewOptions.Stage.All" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>All</source>
+        <target state="translated">Alle</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Design.ViewOptions.Stage.Text" maxwidth="79" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:79:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.ViewOptions.Stage.Text" maxwidth="79" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:79:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Stage</source>
+        <target state="translated">Stufe</target>
         <note from="developer">Fits 79px at 16px. tool panel slider label</note>
       </trans-unit>
       <trans-unit id="Design.ViewOptions.Stage.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Select which stage to use for the center indicators.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.ViewOptions.Title" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
+      <trans-unit id="Design.ViewOptions.Title" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="no">
         <source>VIEW OPTIONS</source>
+        <target state="translated">ANSICHTSOPTIONEN</target>
         <note from="developer">Fits 300px at 16px bold. section header</note>
       </trans-unit>
-      <trans-unit id="Design.ViewOptions.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.ViewOptions.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>View Options</source>
+        <target state="translated">Ansichtsoptionen</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.XmlEdit.Apply.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.XmlEdit.Apply.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Apply the XML changes to the craft.</source>
+        <target state="translated">Die XML-Änderungen auf das Gefährt anwenden.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.XmlEdit.Reset.Text" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Design.XmlEdit.Reset.Text" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Reset</source>
+        <target state="translated">Zurücksetzen</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Design.XmlEdit.Reset.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.XmlEdit.Reset.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Reset the XML to the last saved state.</source>
+        <target state="translated">Die XML zum letzten gespeicherten Stand zurücksetzen.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="DevConsole.CloseButton" maxwidth="100" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:100:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -21659,8 +21729,9 @@ Cubemap - [MapName]: Defined when a planet brush cubemap (created with the brush
         <source>Frequency</source>
         <note from="developer">Fits 115px at 16px. part modifier spinner property label</note>
       </trans-unit>
-      <trans-unit id="Parts.BeaconLightData.BlinkFrequency.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.BeaconLightData.BlinkFrequency.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The frequency of the blinking.</source>
+        <target state="translated">Die Frequenz des Blinkens.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.BeaconLightData.BlinkOffset.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -21703,8 +21774,9 @@ Cubemap - [MapName]: Defined when a planet brush cubemap (created with the brush
         <source>Steady</source>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.BeaconLightData.BlinkStyle.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.BeaconLightData.BlinkStyle.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The blinking style of the light.</source>
+        <target state="translated">Der Stil, in dem das Licht blinkt.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.BeaconLightData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
@@ -21719,36 +21791,41 @@ Cubemap - [MapName]: Defined when a planet brush cubemap (created with the brush
         <source>Size</source>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.BeaconLightData.Scale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.BeaconLightData.Scale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Changes the overall size of the beacon.</source>
+        <target state="translated">Ändert die Gesamtgröße des Lichts.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.BeaconLightScript.PowerConsumption.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.BeaconLightScript.PowerConsumption.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The power consumption of the beacon.</source>
+        <target state="translated">Der Stromverbrauch des Lichts.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.CameraVantageData.FieldOfView.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Field of View</source>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.CameraVantageData.FieldOfView.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.CameraVantageData.FieldOfView.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The field of view of this camera.</source>
+        <target state="translated">Das Sichtfeld dieser Kamera.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.CameraVantageData.FieldOfViewMax.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Zoomed Out FOV</source>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.CameraVantageData.FieldOfViewMax.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.CameraVantageData.FieldOfViewMax.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The field of view to use when the camera is fully zoomed out.</source>
+        <target state="translated">Das Sichtfeld, wenn die Kamera komplett herausgezoomt ist.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.CameraVantageData.FieldOfViewMin.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Zoomed In FOV</source>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.CameraVantageData.FieldOfViewMin.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.CameraVantageData.FieldOfViewMin.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The field of view to use when the camera is fully zoomed in.</source>
+        <target state="translated">Das Sichtfeld, wenn die Kamera komplett hereingezoomt ist.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.CameraVantageData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
@@ -21764,16 +21841,18 @@ Cubemap - [MapName]: Defined when a planet brush cubemap (created with the brush
         <target state="translated">Nachtsicht</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.CameraVantageData.IsNight.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.CameraVantageData.IsNight.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Toggles the night vision mode on/off.</source>
+        <target state="translated">Aktiviert/deaktiviert den Nachtsichtmodus.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.CameraVantageData.LookAtCommandPod.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Look at Command Pod</source>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.CameraVantageData.LookAtCommandPod.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.CameraVantageData.LookAtCommandPod.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Force the camera to always look directly at the command pod.</source>
+        <target state="translated">Zwingt die Kamera, immer in Richtung der Kommandokapsel zu schauen.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.CameraVantageData.PadPosition.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -21788,16 +21867,18 @@ Cubemap - [MapName]: Defined when a planet brush cubemap (created with the brush
         <source>Priority</source>
         <note from="developer">Fits 115px at 16px. part modifier spinner property label</note>
       </trans-unit>
-      <trans-unit id="Parts.CameraVantageData.Priority.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.CameraVantageData.Priority.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Determines the order this camera appears in the custom camera view list. Higher priority cameras are listed first.</source>
+        <target state="translated">Bestimmt die Reihenfolge, in der die Kameras während des Flugs angezeigt werden. Kameras mit höherer Priorität werden weiter oben angezeigt.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.CameraVantageData.Scale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Size</source>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.CameraVantageData.Scale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.CameraVantageData.Scale.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Changes the overall size of the camera.</source>
+        <target state="translated">Bestimmt die Gesamtgröße der Kamera.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.CameraVantageData.VariableZoom.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -21828,44 +21909,50 @@ Cubemap - [MapName]: Defined when a planet brush cubemap (created with the brush
         <source>Sliding</source>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.CargoBayData.HingeStyle.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.CargoBayData.HingeStyle.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>How the cargo bay doors open, affecting both the hinge positions and the angle.</source>
+        <target state="translated">Wie die Türen sich öffnen. Beeinflusst sowohl die Scharnierpositionen als auch den Winkel.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.CargoBayData.OpenAngle.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Open Angle</source>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.CargoBayData.OpenAngle.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.CargoBayData.OpenAngle.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The angle the cargo bay doors will open up to when activated.</source>
+        <target state="translated">Der Winkel, um den sich die Türen öffnen, wenn sie aktiviert werden.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.CargoBayData.OpenSpeed.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Open Speed</source>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.CargoBayData.OpenSpeed.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.CargoBayData.OpenSpeed.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The speed at which the cargo bay doors will open when activated.</source>
+        <target state="translated">Die Geschwindigkeit, mit der sich die Türen öffnen, wenn sie aktiviert werden.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.CargoBayData.SecondaryDoorAngle.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Secondary Angle</source>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.CargoBayData.SecondaryDoorAngle.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.CargoBayData.SecondaryDoorAngle.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>A multiplier to change how much the secondary door opens.</source>
+        <target state="translated">Ein Multiplikator, der bestimmt, wie weit sich die zweite Tür öffnet.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.CargoBayData.SoundVolume.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Sound Volume</source>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.Common.SoundVolume.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.Common.SoundVolume.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Changes the volume of the sound made by this part.</source>
+        <target state="translated">Bestimmt die Lautstärke dieses Teils.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Parts.CargoBayData.StartOpen.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.CargoBayData.StartOpen.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Determines if the cargo bay doors should start out open or closed.</source>
+        <target state="translated">Bestimmt, ob die Türen geöffnet oder geschlossen starten.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.CockpitData.Header" extradata="font=Primary" xml:space="preserve">
@@ -21939,8 +22026,9 @@ To start tuning in flight: set integral and derivative to zero. Raise proportion
         <target state="translated">Batterievolumen</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.CommandPodData.ConfigureBattery.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.CommandPodData.ConfigureBattery.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Define the percentage of the available volume to use for batteries.</source>
+        <target state="translated">Bestimmt, welcher Anteil des verfügbaren Volumens für Batterien genutzt wird.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.CommandPodData.ConfigureGyros.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -21948,8 +22036,9 @@ To start tuning in flight: set integral and derivative to zero. Raise proportion
         <target state="translated">Gyrovolumen</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.CommandPodData.ConfigureGyros.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.CommandPodData.ConfigureGyros.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Define the percentage of the available volume to use for gyroscopes.</source>
+        <target state="translated">Bestimmt, welcher Anteil des verfügbaren Volumens für das Gyroskop genutzt wird.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.CommandPodData.CraftConfigType.Label" maxwidth="115" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:115:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -22013,8 +22102,9 @@ Note: The primary command pod cannot be deleted.</source>
         <target state="translated">Keine</target>
         <note from="developer">Fits 149px at 16px. spinner / dropdown value</note>
       </trans-unit>
-      <trans-unit id="Parts.CommandPodData.ReplicateActivationGroups.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.CommandPodData.ReplicateActivationGroups.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Determines how this command pod will replicate activation groups from the active command pod when this pod isn't active.</source>
+        <target state="translated">Bestimmt, wie diese Kommandokapsel AGs der aktiven Kommandokapsel nachstellt, wenn diese Kapsel nicht aktiv ist.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.CommandPodData.ReplicateControls.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve">
@@ -22042,8 +22132,9 @@ Note: The primary command pod cannot be deleted.</source>
         <target state="translated">Flugprogramm hinzufügen</target>
         <note from="developer">Fits 200px at 16px. large button label</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.AddFlightProgramButton.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.AddFlightProgramButton.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Adds a flight program to this part.</source>
+        <target state="translated">Fügt ein Flugprogramm zu diesem Teil hinzu.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.AutoActivateIfNoStageOrActivationGroup.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -22051,8 +22142,9 @@ Note: The primary command pod cannot be deleted.</source>
         <target state="translated">Automatische Aktivierung</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.AutoActivateIfNoStageOrActivationGroup.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.AutoActivateIfNoStageOrActivationGroup.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Automatically activates the part if it isn't assigned to any Activation Group or Stage.</source>
+        <target state="translated">Aktiviert das Teil automatisch, wenn es keiner Aktivierungsgruppe oder Stufe zugewiesen ist.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.BuoyancyUserScale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -22077,8 +22169,9 @@ Note: The primary command pod cannot be deleted.</source>
         <target state="translated">Kommandokapsel ändern</target>
         <note from="developer">Fits 200px at 16px. large button label</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.ChangeCommandPod.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.ChangeCommandPod.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Change the command pod that controls this part.</source>
+        <target state="translated">Ändert die Kommandokapsel, die dieses Teil kontrolliert.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.DescriptionLabel.CareerDisabled" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
@@ -22108,16 +22201,18 @@ Note: The primary command pod cannot be deleted.</source>
         <source>Explosiveness</source>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.Explosiveness.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.Explosiveness.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Changes how much explosiveness this part has.</source>
+        <target state="translated">Bestimmt, wie explosiv dieses Teil ist.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.FuelLine.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve">
         <source>Fuel Line</source>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.FuelLine.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.FuelLine.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Allow connected engines to search this part and its connected parts for fuel tanks.</source>
+        <target state="translated">Erlaubt verbundenen Triebwerken, dieses und verbundene Teile nach Treibstofftanks zu durchsuchen.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.Header" maxwidth="300" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:300:1,font-family:Primary,font-size:16,font-weight:bold" xml:space="preserve" approved="no">
@@ -22139,8 +22234,9 @@ Note: The primary command pod cannot be deleted.</source>
         <target state="translated">In Luftwiderstand miteinbeziehen</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Parts.ConfigData.IncludeInDrag.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Parts.ConfigData.IncludeInDrag.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Determines whether to include this part in the drag model.</source>
+        <target state="translated">Bestimmt, ob dieses Teil in die Luftwiderstandsberechnungen einfließt.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Parts.ConfigData.InertiaTensorUserScale.Label" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
