@@ -19009,12 +19009,14 @@ Lorsque vous envoyez vos feux d'artifice assez haut, toucher une maison du villa
         <source>{0:n1} days</source>
         <note from="developer">Fits 200px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Menu.LoadGame.Details.Time.HoursFormat" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Menu.LoadGame.Details.Time.HoursFormat" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>{0:n1} hours</source>
+        <target state="translated">{0:n1} heures</target>
         <note from="developer">Fits 200px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Menu.LoadOrCreateNewGameMessage" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Menu.LoadOrCreateNewGameMessage" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Please use the file menu to load another game or create a new game.</source>
+        <target state="translated">Veuillez utiliser le menu « Fichier » pour charger une autre partie ou en créer une nouvelle.</target>
         <note from="developer">property label</note>
       </trans-unit>
       <trans-unit id="Menu.MenuTitle" maxwidth="175" size-unit="pixel" extradata="font=Header" weblate-flags="max-size:175:1,font-family:Header,font-size:24,font-weight:bold" xml:space="preserve" approved="yes">
@@ -19064,109 +19066,136 @@ Lorsque vous envoyez vos feux d'artifice assez haut, toucher une maison du villa
         <source>Querying server for missing files…</source>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Menu.ModManager" maxwidth="570" size-unit="pixel" extradata="font=Header" weblate-flags="max-size:570:1,font-family:Header,font-size:36,font-weight:bold" xml:space="preserve">
+      <trans-unit id="Menu.ModManager" maxwidth="570" size-unit="pixel" extradata="font=Header" weblate-flags="max-size:570:1,font-family:Header,font-size:36,font-weight:bold" xml:space="preserve" approved="no">
         <source>MOD MANAGER</source>
+        <target state="needs-translation">GESTIONNAIRE DE MODS</target>
         <note from="developer">Fits 570px at 36px bold. main menu button</note>
       </trans-unit>
-      <trans-unit id="Menu.Mods.DeleteConfirm" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Menu.Mods.DeleteConfirm" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Confirm that you want to delete the mod '{0}'</source>
+        <target state="translated">Confirmez que vous souhaitez supprimer le mod « {0} »</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Menu.Mods.Details.CreatedDate" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Menu.Mods.Details.CreatedDate" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Created Date</source>
+        <target state="translated">Date de création</target>
         <note from="developer">Fits 200px at 16px. details field</note>
       </trans-unit>
-      <trans-unit id="Menu.Mods.Details.PendingDisable" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Menu.Mods.Details.PendingDisable" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>This mod will be disabled when the game is restarted.</source>
+        <target state="translated">Ce mod sera désactivé au redémarrage du jeu.</target>
         <note from="developer">Fits 200px at 16px. list view detail field</note>
       </trans-unit>
-      <trans-unit id="Menu.Mods.Disable" maxwidth="150" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:150:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Menu.Mods.Disable" maxwidth="150" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:150:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>DISABLE</source>
+        <target state="translated">DÉSACTIVER</target>
         <note from="developer">Fits 150px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Menu.Mods.DisableAll" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Menu.Mods.DisableAll" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Disable All Mods</source>
+        <target state="translated">Désactiver tous les mods</target>
         <note from="developer">Fits 200px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Menu.Mods.DisableAll.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Menu.Mods.DisableAll.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Disables all mods that are currently enabled.</source>
+        <target state="translated">Désactive tous les mods actuellement activés.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Menu.Mods.DisableModSupport" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Menu.Mods.DisableModSupport" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Disable Mod Support</source>
+        <target state="needs-translation">Désactiver la prise en charge des mods</target>
         <note from="developer">Fits 200px at 16px. mods action button</note>
       </trans-unit>
-      <trans-unit id="Menu.Mods.DisableModSupport.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Menu.Mods.DisableModSupport.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Toggles mod support off without affecting the current list of enabled mods. Requires restart.</source>
+        <target state="translated">Désactive la prise en charge des mods sans affecter la liste actuelle des mods activés. Nécessite un redémarrage.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Menu.Mods.Enable" maxwidth="150" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:150:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Menu.Mods.Enable" maxwidth="150" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:150:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>ENABLE</source>
+        <target state="translated">ACTIVÉ</target>
         <note from="developer">Fits 150px at 16px. mods row button</note>
       </trans-unit>
-      <trans-unit id="Menu.Mods.EnableAll" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Menu.Mods.EnableAll" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Enable All Mods</source>
+        <target state="translated">Activer tous les mods</target>
         <note from="developer">Fits 200px at 16px. mods action button</note>
       </trans-unit>
-      <trans-unit id="Menu.Mods.EnableAll.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Menu.Mods.EnableAll.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Enables all mods that are not currently enabled or pending disable.</source>
+        <target state="translated">Active tous les mods qui ne sont pas actuellement activés ou dont la désactivation est en attente.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Menu.Mods.EnabledTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Menu.Mods.EnabledTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>This mod is enabled and loaded.</source>
+        <target state="translated">Ce mod est activé et chargé.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Menu.Mods.EnableModSupport" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Menu.Mods.EnableModSupport" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Enable Mod Support</source>
+        <target state="needs-translation">Activer la prise en charge des mods</target>
         <note from="developer">Fits 200px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Menu.Mods.EnableModSupport.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Menu.Mods.EnableModSupport.Tooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Re-enables mod support.</source>
+        <target state="translated">Réactive la prise en charge des mods.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Menu.Mods.ErrorsTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Menu.Mods.ErrorsTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>This mod is enabled, but some errors occurred when it was loaded.</source>
+        <target state="translated">Ce mod est activé, mais des erreurs se sont produites lors de son chargement.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Menu.Mods.IAccept" maxwidth="157" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:157:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Menu.Mods.IAccept" maxwidth="157" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:157:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>I ACCEPT</source>
+        <target state="translated">J'ACCEPTE</target>
         <note from="developer">Fits 157px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Menu.Mods.ModSupportCurrentlyDisabled" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Menu.Mods.ModSupportCurrentlyDisabled" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Mod support is currently disabled. Re-enable it via the button in the top right of this dialog. A restart will be required for the change to take effect.</source>
+        <target state="translated">La prise en charge des mods est actuellement désactivée. Vous pouvez la réactiver à l'aide du bouton situé en haut à droite de cette boîte de dialogue. Un redémarrage sera nécessaire pour que la modification prenne effet.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Menu.Mods.ModSupportDisabled" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Menu.Mods.ModSupportDisabled" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Mod support has been disabled. Restart the game for changes to take effect.</source>
+        <target state="translated">La prise en charge des mods a été désactivée. Redémarrez le jeu pour que les modifications prennent effet.</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Menu.Mods.ModSupportDisabledPendingRestart" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Menu.Mods.ModSupportDisabledPendingRestart" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Mod support has been disabled but the game needs to be restarted for this to fully take effect.</source>
+        <target state="translated">La prise en charge des mods a été désactivée, mais il faut redémarrer le jeu pour que cette modification prenne pleinement effet.</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Menu.Mods.ModSupportDisabledWillRestore" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Menu.Mods.ModSupportDisabledWillRestore" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Mod support is currently disabled but it will be restored once the game is restarted.</source>
+        <target state="translated">La prise en charge des mods est actuellement désactivée, mais elle sera rétablie une fois le jeu redémarré.</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Menu.Mods.ModSupportEnabled" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Menu.Mods.ModSupportEnabled" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Mod support has been enabled. Restart the game for changes to take effect.</source>
+        <target state="translated">La prise en charge des mods a été activée. Redémarrez le jeu pour que les modifications prennent effet. La prise en charge des mods a été activée. Redémarrez le jeu pour que les modifications prennent effet.</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Menu.Mods.ModWarning" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Menu.Mods.ModWarning" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>WARNING: Mods can execute code. The mod's author could use it for evil and damage your system. Only run a mod if you trust the author. By clicking 'I Accept' below, you agree that you bear this risk and Jundroo, LLC is not responsible for any damages.</source>
+        <target state="translated">AVERTISSEMENT : les mods peuvent exécuter du code. L'auteur d'un mod pourrait en abuser et endommager votre système. N'installez un mod que si vous faites confiance à son auteur. En cliquant sur « J'accepte » ci-dessous, vous reconnaissez assumer ce risque et acceptez que Jundroo, LLC ne soit pas tenu responsable des dommages éventuels.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Menu.Mods.PendingDisable" maxwidth="150" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:150:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Menu.Mods.PendingDisable" maxwidth="150" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:150:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>PENDING
 DISABLE</source>
+        <target state="translated">EN ATTENTE
+DÉSACTIVER</target>
         <note from="developer">Fits 150px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="Menu.Mods.PendingDisableTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Menu.Mods.PendingDisableTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>This mod will be disabled when the game is restarted.</source>
+        <target state="translated">Ce mod sera désactivé au redémarrage du jeu.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Menu.Mods.SelectModMessage" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Menu.Mods.SelectModMessage" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Select a mod on the left to view details about it and to enable or disable it.</source>
+        <target state="translated">Sélectionnez un mod dans la liste de gauche pour afficher ses détails et l'activer ou le désactiver.</target>
         <note from="developer">property label</note>
       </trans-unit>
       <trans-unit id="Menu.Mods.Title" maxwidth="320" size-unit="pixel" extradata="font=Header" weblate-flags="max-size:320:1,font-family:Header,font-size:24,font-weight:bold" xml:space="preserve" approved="no">
@@ -34447,16 +34476,18 @@ INFO</source>
         <source>Legacy screen-space mask pipeline.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Settings.VisualEffects.ReEntryQuality.Low" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Settings.VisualEffects.ReEntryQuality.Low" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Low</source>
+        <target state="translated">Bas</target>
         <note from="developer">Fits 200px at 16px. settings spinner / dropdown value</note>
       </trans-unit>
       <trans-unit id="Settings.VisualEffects.ReEntryQuality.Low.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Airstream pipeline at low resolution.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Settings.VisualEffects.ReEntryQuality.Medium" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Settings.VisualEffects.ReEntryQuality.Medium" maxwidth="200" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:200:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Medium</source>
+        <target state="translated">Moyen</target>
         <note from="developer">Fits 200px at 16px. settings spinner / dropdown value</note>
       </trans-unit>
       <trans-unit id="Settings.VisualEffects.ReEntryQuality.Medium.Description" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -34868,8 +34899,9 @@ INFO</source>
         <target state="translated">Intensité du bruit</target>
         <note from="developer">Fits 338px at 16px. vertex-data flyout label</note>
       </trans-unit>
-      <trans-unit id="SubBiomeData.NoiseStrengthTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="SubBiomeData.NoiseStrengthTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>How strongly the planet's Resource Distribution modulates this sub-biome's resources. 0 gives uniform coverage across the biome (ice caps, salt flats); 1 gives full patchiness from the planet's distribution field. Ignored when the planet has no Resource Distribution modifier in its pipeline.</source>
+        <target state="translated">Mesure à quel point la Répartition des ressources de la planète module les ressources de ce sous-biome. 0 correspond à une répartition uniforme sur l'ensemble du biome (calottes glaciaires, salines) ; 1 correspond à une répartition totalement aléatoire, conforme au champ de répartition de la planète. Ce paramètre est ignoré lorsque la planète ne comporte aucun modificateur de Répartition des ressources dans son pipeline.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="SubBiomeData.PrimaryDataLabel" extradata="font=Primary" xml:space="preserve" approved="no">
@@ -34877,8 +34909,9 @@ INFO</source>
         <target state="translated">Données primaires</target>
         <note from="developer">Fits 338px at 16px. vertex-data flyout label</note>
       </trans-unit>
-      <trans-unit id="SubBiomeData.PrimaryDataTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="SubBiomeData.PrimaryDataTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The sub-biome data used when the terrain is relatively flat (defined by the slope range setting).</source>
+        <target state="translated">Données du sous-biome utilisées lorsque le terrain est relativement plat (défini par le paramètre plage de pente).</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="SubBiomeData.Resource.ConcentrationLabel" maxwidth="338" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:338:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -34896,8 +34929,9 @@ INFO</source>
         <target state="translated">Ressources</target>
         <note from="developer">Fits 338px at 16px. vertex-data flyout label</note>
       </trans-unit>
-      <trans-unit id="SubBiomeData.ResourcesTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="SubBiomeData.ResourcesTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The mineable resources present in this sub-biome. Each entry pairs a fuel id with a 0..1 concentration that the drill harvest rate is multiplied by. Multiple entries form a mixture — concentrations are independent multipliers, not a partition that must sum to 1.</source>
+        <target state="translated">Les ressources exploitables présentes dans ce sous-biome. Chaque entrée associe un identifiant de combustible à une concentration comprise entre 0 et 1, par laquelle est multiplié le taux de récolte de la foreuse. Plusieurs entrées forment un mélange : les concentrations sont des multiplicateurs indépendants, et non une répartition dont la somme doit être égale à 1.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="SubBiomeData.SlopeDataLabel" extradata="font=Primary" xml:space="preserve" approved="no">
@@ -34905,8 +34939,9 @@ INFO</source>
         <target state="translated">Données d'inclinaison</target>
         <note from="developer">Fits 338px at 16px. vertex-data flyout label</note>
       </trans-unit>
-      <trans-unit id="SubBiomeData.SlopeDataTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="SubBiomeData.SlopeDataTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The sub-biome data used when the terrain is relatively sloped (defined by the slope range setting).</source>
+        <target state="translated">Données relatives au sous-biome utilisées lorsque le terrain présente une pente relativement importante (définie par le paramètre « plage de pente »).</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="SubBiomeData.SlopeRangeLabel" maxwidth="338" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:338:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -34914,8 +34949,9 @@ INFO</source>
         <target state="translated">Plage de pente</target>
         <note from="developer">Fits 338px at 16px. vertex-data flyout label</note>
       </trans-unit>
-      <trans-unit id="SubBiomeData.SlopeRangeTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="SubBiomeData.SlopeRangeTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The range over which terrain blends from the primary sub-biome data to the slope sub-biome data. The minimum value is where the slope data begins transitioning in and the primary data begins transitioning out. The maximum value is where the slope data reaches 100% strength and the primary data is no longer used. These values equal one minus the dot product of the normalized planet position (on a unit sphere) and the terrain's normal vector.</source>
+        <target state="translated">Plage sur laquelle le terrain passe progressivement des données du sous-biome principal à celles du sous-biome de pente. La valeur minimale correspond au point où les données de pente commencent à prendre le relais et où les données du sous-biome principal commencent à s'estomper. La valeur maximale correspond au point où les données de pente atteignent une intensité de 100 % et où les données du sous-biome principal ne sont plus utilisées. Ces valeurs sont égales à un moins le produit scalaire entre la position normalisée de la planète (sur une sphère unitaire) et le vecteur normal du terrain.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="SubBiomeTerrainData.ColorLabel" maxwidth="338" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:338:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -34923,16 +34959,19 @@ INFO</source>
         <target state="translated">Couleur</target>
         <note from="developer">Fits 338px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="SubBiomeTerrainData.ColorTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="SubBiomeTerrainData.ColorTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The color of the terrain for this sub-biome.</source>
+        <target state="translated">La couleur du terrain pour ce sous-biome.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="SubBiomeTerrainData.EmissivenessTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="SubBiomeTerrainData.EmissivenessTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The emissiveness of the terrain for this sub-biome.</source>
+        <target state="translated">L'émissivité du terrain pour ce sous-biome.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="SubBiomeTerrainData.MetallicnessTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="SubBiomeTerrainData.MetallicnessTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The metallicness of the terrain for this sub-biome.</source>
+        <target state="translated">Le caractère métallique du terrain de ce sous-biome.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="SubBiomeTerrainData.ModDataGroup" maxwidth="338" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:338:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -34950,8 +34989,9 @@ INFO</source>
         <target state="translated">Remplacer la couleur des particules</target>
         <note from="developer">Fits 338px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="SubBiomeTerrainData.OverrideParticleColorTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="SubBiomeTerrainData.OverrideParticleColorTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Whether to tint terrain interaction particles (impact and scrape dust) with a custom color instead of the terrain color for this sub-biome.</source>
+        <target state="translated">Détermine s'il faut attribuer une couleur personnalisée aux particules d'interaction avec le terrain (poussière d'impact et de frottement) au lieu de la couleur du terrain pour ce sous-biome.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="SubBiomeTerrainData.ParticleColorLabel" maxwidth="338" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:338:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -34959,12 +34999,14 @@ INFO</source>
         <target state="translated">Couleur des particules</target>
         <note from="developer">Fits 338px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="SubBiomeTerrainData.ParticleColorTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="SubBiomeTerrainData.ParticleColorTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The color used to tint terrain interaction particles (impact and scrape dust) when Override Particle Color is enabled.</source>
+        <target state="translated">Couleur utilisée pour teinter les particules d'interaction avec le terrain (poussière d'impact et de frottement) lorsque l'option « Remplacer la couleur des particules » est activée.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="SubBiomeTerrainData.SmoothnessTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="SubBiomeTerrainData.SmoothnessTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The smoothness of the terrain for this sub-biome.</source>
+        <target state="translated">Le caractère plat du terrain de ce sous-biome.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="SubBiomeTerrainData.TextureIndexLabel" maxwidth="338" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:338:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -34972,12 +35014,14 @@ INFO</source>
         <target state="translated">Indice de texture</target>
         <note from="developer">Fits 338px at 16px. property label</note>
       </trans-unit>
-      <trans-unit id="SubBiomeTerrainData.TextureIndexTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="SubBiomeTerrainData.TextureIndexTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The index of the terrain detail texture (defined in the terrain splatmap modifier) used for this sub-biome.</source>
+        <target state="translated">L'indice de la texture de détail du terrain (définie dans le modificateur « terrain splatmap ») utilisée pour ce sous-biome.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="SubBiomeTerrainData.TireTrackStrengthTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="SubBiomeTerrainData.TireTrackStrengthTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The strength of the tire tracks on the terrain for this sub-biome.</source>
+        <target state="translated">L'intensité des traces de pneus sur le terrain pour ce sous-biome.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Tools.CraftPositioner.PauseFirst" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
@@ -39895,12 +39939,14 @@ Parameters can be used to pass data into your custom expression/instruction when
         <target state="translated">Programme</target>
         <note from="developer">Fits 470px at 16px. Vizzy instruction name</note>
       </trans-unit>
-      <trans-unit id="Vizzy.Instruction.Repeat" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Vizzy.Instruction.Repeat" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Repeat</source>
+        <target state="translated">Répétez</target>
         <note from="developer">Fits 470px at 16px. Vizzy instruction name</note>
       </trans-unit>
-      <trans-unit id="Vizzy.Instruction.SetActivationGroup" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Vizzy.Instruction.SetActivationGroup" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Set Activation Group</source>
+        <target state="translated">Définir un groupe d'activation</target>
         <note from="developer">Fits 470px at 16px. Vizzy instruction name</note>
       </trans-unit>
       <trans-unit id="Vizzy.Instruction.SetCameraProperty" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
