@@ -1388,8 +1388,9 @@ Massa: {2}&lt;/b&gt;</target>
         <target state="translated">Planet Boreas</target>
         <note from="developer">Fits 112px at 16px.</note>
       </trans-unit>
-      <trans-unit id="Planets.Taurus.Name" maxwidth="112" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:112:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Planets.Taurus.Name" maxwidth="112" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:112:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Taurus</source>
+        <target state="translated">Planet Taurus</target>
         <note from="developer">Fits 112px at 16px.</note>
       </trans-unit>
       <trans-unit id="Planets.Hypatchion.Name" maxwidth="112" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:112:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -11243,12 +11244,14 @@ Uses electricity.</source>
         <target state="translated">Y</target>
         <note from="developer">Fits 118px at 16px. year abbrev shown in &gt;365 days format</note>
       </trans-unit>
-      <trans-unit id="Game.SaveLoadFailed" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Game.SaveLoadFailed" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The game failed to load the save. Check the log for more info.</source>
+        <target state="translated">Gagal untuk memuat simpanan game. Periksa log untuk info lanjutan.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Game.SaveNotFound" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Game.SaveNotFound" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The game attempted to load a save that does not exist. Check the log for more info.</source>
+        <target state="translated">Game mencoba memuat data simpanan yang tidak ada. Periksa log untuk info lanjutan.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Inspector.Undo.AddedFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
@@ -16172,8 +16175,9 @@ Coba lagi penerbangan ini, atau undurkan dan keluar saja?</target>
         <target state="translated">Bahan bakar padat yang digunakan untuk mesin roket. Bahan bakar ini mampu menghasilkan daya dorong yang besar dalam ruang yang sempit, namun berat dan mahal.</target>
         <note from="developer">fuel description</note>
       </trans-unit>
-      <trans-unit id="Fuel.Xenon.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Fuel.Xenon.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Xenon</source>
+        <target state="translated">Gas Xenon</target>
         <note from="developer">Fits 98px at 16px. fuel name</note>
       </trans-unit>
       <trans-unit id="Fuel.Xenon.Description" extradata="font=Primary" xml:space="preserve" approved="no">
@@ -16181,36 +16185,44 @@ Coba lagi penerbangan ini, atau undurkan dan keluar saja?</target>
         <target state="translated">Xenon digunakan untuk mesin ion. Ini adalah gas inert, jadi tidak akan menyebabkan ledakan besar. Tapi tergantung pada tujuan kamu, itu bisa menjadi hal yang baik atau buruk.</target>
         <note from="developer">fuel description</note>
       </trans-unit>
-      <trans-unit id="GradientEditor.AlphaKeyType" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="GradientEditor.AlphaKeyType" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>alpha</source>
+        <target state="translated">Alpha</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="GradientEditor.Color" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="GradientEditor.Color" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Color</source>
+        <target state="translated">Warna</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="GradientEditor.ColorKeyType" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="GradientEditor.ColorKeyType" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>color</source>
+        <target state="translated">Warna</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="GradientEditor.MaxKeysErrorFormat" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="GradientEditor.MaxKeysErrorFormat" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Gradients in Unity do not support more than 8 {0} keys.</source>
+        <target state="translated">Gradien di Unity tidak mendukung lebih dari 8 {0} kunci.</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="GradientEditor.Position" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="GradientEditor.Position" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Position</source>
+        <target state="translated">Posisi</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="GradientEditor.Smooth" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="GradientEditor.Smooth" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Smooth</source>
+        <target state="translated">Lembut</target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="GradientEditor.Title" maxwidth="516" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:516:1,font-family:Primary,font-size:15" xml:space="preserve">
+      <trans-unit id="GradientEditor.Title" maxwidth="516" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:516:1,font-family:Primary,font-size:15" xml:space="preserve" approved="no">
         <source>Gradient Editor</source>
+        <target state="translated">Editor Gradien</target>
         <note from="developer">Fits 516px at 15px. section header</note>
       </trans-unit>
-      <trans-unit id="Inspector.ArrayGroupFormat" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Inspector.ArrayGroupFormat" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>{0} List ({1} items)</source>
+        <target state="translated">{0} Daftar ({1} barang)</target>
         <note from="developer">Fits 236px at 16px. section header</note>
       </trans-unit>
       <trans-unit id="Inspector.DeleteItemTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -16225,12 +16237,14 @@ Coba lagi penerbangan ini, atau undurkan dan keluar saja?</target>
         <source>Move item up.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Inspector.RemoveButton" maxwidth="120" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:120:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Inspector.RemoveButton" maxwidth="120" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:120:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Remove</source>
+        <target state="translated">Hapus</target>
         <note from="developer">Fits 120px at 16px. large button label</note>
       </trans-unit>
-      <trans-unit id="Inspector.SelectTexture" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Inspector.SelectTexture" maxwidth="236" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:236:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Select Texture</source>
+        <target state="translated">Pilih Tekstur</target>
         <note from="developer">Fits 236px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Level.Tooltip.Exit" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -16940,29 +16954,35 @@ When you send your fireworks high enough, hitting a house in the village can bec
         <target state="translated">MENU</target>
         <note from="developer">Fits 175px at 14px bold. flyout header</note>
       </trans-unit>
-      <trans-unit id="Menu.MissingSystemFiles.CannotDownloadMessage" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Menu.MissingSystemFiles.CannotDownloadMessage" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Unable to download the missing planetary system files from the website. </source>
+        <target state="translated">Tidak dapat mengunduh file tata surya yang hilang dari situs web. </target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Menu.MissingSystemFiles.CannotFindAllMessage" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Menu.MissingSystemFiles.CannotFindAllMessage" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Unable to find all the missing planetary system files on the website. </source>
+        <target state="translated">Tidak dapat menemukan semua berkas tata surya yang hilang di situs web. </target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Menu.MissingSystemFiles.CannotFindMessage" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Menu.MissingSystemFiles.CannotFindMessage" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Unable to find the missing planetary system files on the website. </source>
+        <target state="translated">File sistem planet yang hilang tidak dapat ditemukan di situs web. </target>
         <note from="developer">property label</note>
       </trans-unit>
-      <trans-unit id="Menu.MissingSystemFiles.DownloadButtonText" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Menu.MissingSystemFiles.DownloadButtonText" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>DOWNLOAD</source>
+        <target state="translated">UNDUH</target>
         <note from="developer">large button label</note>
       </trans-unit>
       <trans-unit id="Menu.MissingSystemFiles.DownloadConfirmationMessage" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
         <source>Click the download button below to download the missing files from the SimpleRockets website. Or use the file menu to load another game or create a new one.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Menu.MissingSystemFiles.DownloadEstimateFormat" extradata="font=Primary" xml:space="preserve">
-        <source>Download {0} files 
- Estimated download size: {1}.</source>
+      <trans-unit id="Menu.MissingSystemFiles.DownloadEstimateFormat" extradata="font=Primary" xml:space="preserve" approved="no">
+        <source>Download {0} files
+Estimated download size: {1}.</source>
+        <target state="translated">Unduh {0} berkas
+Perkiraan ukuran berkas: {1}.</target>
         <note from="developer">property label</note>
       </trans-unit>
       <trans-unit id="Menu.MissingSystemFiles.ErrorDeterminingMessage" extradata="font=Primary" xml:space="preserve">
