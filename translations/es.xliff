@@ -10572,7 +10572,7 @@ Rotate Speed</source>
       </trans-unit>
       <trans-unit id="Design.DesignerScript.SavedAsFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Saved as '{0}'</source>
-        <target state="translated">Guardado como '{0}'</target>
+        <target state="translated">Guardar como '{0}'</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.DesignerScript.UndoComplete" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
@@ -10642,7 +10642,7 @@ Rotate Speed</source>
       </trans-unit>
       <trans-unit id="Design.GizmosScript.NoWingsForLift" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The center of lift gizmo can't be enabled because there are no wings in the craft.</source>
-        <target state="translated">No se puede activar el visor de sustentación porque no hay alas en la nave.</target>
+        <target state="translated">La herramienta del centro de sustentación no se puede activar porque la nave no tiene alas.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.Group.CannotGroupSingle" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
@@ -10779,7 +10779,7 @@ You will be able to access it from the part list under the Subassemblies categor
       </trans-unit>
       <trans-unit id="Design.PartList.SubAssemblyLoadError" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>One or more sub-assemblies could not be loaded.</source>
-        <target state="translated">Uno o más subensamblajes no pudieron cargarse.</target>
+        <target state="translated">No se pudo cargar uno o más subensamblajes.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.PartManipulationMode.None" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
@@ -13826,7 +13826,7 @@ To prevent further crashes, loading of the selected craft and launch location wi
       </trans-unit>
       <trans-unit id="Design.Menu.NewCraft.AirplaneButton" maxwidth="89" size-unit="pixel" extradata="px=derived;font=Primary" weblate-flags="max-size:89:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>AIRPLANE</source>
-        <target state="translated">AVIÓN</target>
+        <target state="translated">AEROPLANO</target>
         <note from="developer">Fits 89px at 16px. new craft button label</note>
       </trans-unit>
       <trans-unit id="Design.Menu.NewCraft.PromptMessage" extradata="font=Primary" xml:space="preserve" approved="no">
@@ -13883,7 +13883,7 @@ To prevent further crashes, loading of the selected craft and launch location wi
       </trans-unit>
       <trans-unit id="Design.NudgePart.SymmetryActive" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Symmetry active</source>
-        <target state="translated">Simetría Activa</target>
+        <target state="translated">Simetría Activada</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Design.Paint.ColorPicker.Text" maxwidth="120" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:120:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -14167,12 +14167,12 @@ To prevent further crashes, loading of the selected craft and launch location wi
       </trans-unit>
       <trans-unit id="Design.PartsList.Category.Structural.Name" maxwidth="208" size-unit="pixel" extradata="font=Header" weblate-flags="max-size:208:1,font-family:Header,font-size:14,font-weight:bold" xml:space="preserve" approved="no">
         <source>Structural</source>
-        <target state="translated">Estructura</target>
+        <target state="translated">Estructural</target>
         <note from="developer">Fits 208px at 14px bold. part list category</note>
       </trans-unit>
       <trans-unit id="Design.PartsList.Category.Sub Assemblies.Name" maxwidth="208" size-unit="pixel" extradata="font=Header" weblate-flags="max-size:208:1,font-family:Header,font-size:14,font-weight:bold" xml:space="preserve" approved="no">
         <source>Sub Assemblies</source>
-        <target state="translated">Sub Ensamblajes</target>
+        <target state="translated">Subconjuntos</target>
         <note from="developer">Fits 208px at 14px bold. part list category</note>
       </trans-unit>
       <trans-unit id="Design.PartsList.DeleteSubassembly.Confirmation" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -14388,7 +14388,7 @@ To prevent further crashes, loading of the selected craft and launch location wi
       </trans-unit>
       <trans-unit id="Design.StageNode.StageNumber" maxwidth="225" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:225:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>STAGE {0}</source>
-        <target state="translated">Etapa {0}</target>
+        <target state="translated">ETAPA{0}</target>
         <note from="developer">Fits 225px at 16px. property label</note>
       </trans-unit>
       <trans-unit id="Design.Staging.AddStage.Text" maxwidth="350" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:350:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -17705,7 +17705,7 @@ Retry this flight, or just undo and exit?</source>
       </trans-unit>
       <trans-unit id="Fuel.LOX.Description" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Oxygen for use as the oxidizer component in bipropellant rocket engines. Cryogenic in storage, but a scoop can pull it straight from an atmosphere that carries it. Store alongside a compatible fuel (Kerosene, Hydrogen, or Methane) and the engine will burn them together when the combined mixture tank is depleted.</source>
-        <target state="translated">Oxígeno para uso como componente oxidante en motores de cohete bipropelentes. Criogénico en almacenamiento, pero un colector puede extraerlo directamente de una atmósfera que lo contenga. Guárdalo junto a un combustible compatible (queroseno, hidrógeno o metano) y el motor los quemará juntos cuando se agote el tanque combinado de mezcla.</target>
+        <target state="translated">Oxígeno para uso como componente oxidante en motores de cohete bipropelentes. Criogénico en almacenamiento, pero un colector puede extraerlo directamente de una atmósfera que lo contenga. Guárdalo junto a un combustible compatible (RP-1, hidrógeno o metano) y el motor los quemará juntos cuando se agote el tanque combinado de mezcla.</target>
         <note from="developer">fuel description</note>
       </trans-unit>
       <trans-unit id="Fuel.LOX/CH4.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -17715,7 +17715,7 @@ Retry this flight, or just undo and exit?</source>
       </trans-unit>
       <trans-unit id="Fuel.LOX/CH4.Description" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Oxygen and methane for use in rocket engines. Somewhat more efficient than kerolox, but easier to work with than hydrolox.</source>
-        <target state="translated">Oxígeno y metano para uso en motores de cohete. Algo más eficiente que el querolox, pero más fácil de manejar que el hidrolox.</target>
+        <target state="translated">Oxígeno y metano para uso en motores de cohete. Algo más eficiente que el Kerolox, pero más fácil de manejar que el hidrolox.</target>
         <note from="developer">fuel description</note>
       </trans-unit>
       <trans-unit id="Fuel.LOX/LH2.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
@@ -17730,7 +17730,7 @@ Retry this flight, or just undo and exit?</source>
       </trans-unit>
       <trans-unit id="Fuel.LOX/RP1.Name" maxwidth="98" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:98:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>Kerolox</source>
-        <target state="translated">Querolox</target>
+        <target state="translated">Kerolox</target>
         <note from="developer">Fits 98px at 16px. fuel name</note>
       </trans-unit>
       <trans-unit id="Fuel.LOX/RP1.Description" extradata="font=Primary" xml:space="preserve" approved="no">
@@ -18473,7 +18473,7 @@ When you send your fireworks high enough, hitting a house in the village can bec
       </trans-unit>
       <trans-unit id="Menu.LoadCraft.Title" maxwidth="183" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:183:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>LOAD CRAFT</source>
-        <target state="translated">CARGAR CREACIÓN</target>
+        <target state="translated">CARGAR NAVE</target>
         <note from="developer">Fits 183px at 16px. long button label (tightened)</note>
       </trans-unit>
       <trans-unit id="Menu.LoadCraftTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -18816,7 +18816,7 @@ DESACTIVAR</target>
       </trans-unit>
       <trans-unit id="Menu.SaveCraft" maxwidth="183" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:183:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>SAVE CRAFT</source>
-        <target state="translated">Guardar construcción</target>
+        <target state="translated">GUARDAR NAVE</target>
         <note from="developer">Fits 183px at 16px. menu flyout button label</note>
       </trans-unit>
       <trans-unit id="Menu.SaveCraftTooltip" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
@@ -18895,7 +18895,7 @@ DESACTIVAR</target>
       </trans-unit>
       <trans-unit id="MenuUi.WhatsNew.Title" maxwidth="500" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:500:1,font-family:Primary,font-size:18" xml:space="preserve" approved="no">
         <source>WHAT'S NEW</source>
-        <target state="translated">QUÉ HAY DE NUEVO.</target>
+        <target state="translated">QUÉ HAY DE NUEVO</target>
         <note from="developer">Fits 500px at 18px. What's New panel title</note>
       </trans-unit>
       <trans-unit id="MenuUi.WhatsNew.Title.Header" extradata="font=Header" xml:space="preserve" approved="no">
