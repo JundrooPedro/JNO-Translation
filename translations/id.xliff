@@ -8868,12 +8868,14 @@ Rotate Speed</source>
         <target state="translated">Tidak dapat membatalkan saat alat sedang aktif memproses input.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.DesignerScript.EditorCraftLoadError" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.DesignerScript.EditorCraftLoadError" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>An error occurred trying to load the XML for the current editor craft.</source>
+        <target state="translated">Terjadi kesalahan saat mencoba memuat XML untuk editor wahana saat ini.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.DesignerScript.NewCraftPrefixFormat" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.DesignerScript.NewCraftPrefixFormat" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>New {0}</source>
+        <target state="translated">Baru {0}</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.DesignerScript.NoFlightProgramForPartFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
@@ -8881,8 +8883,9 @@ Rotate Speed</source>
         <target state="translated">Tidak bisa mencari program terbang untuk bagian ini {0}.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.DesignerScript.OverwriteConfirm" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.DesignerScript.OverwriteConfirm" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>A craft already exists with that name. Do you wish to overwrite it?</source>
+        <target state="translated">Sudah ada wahana dengan nama tersebut. Apakah Anda ingin menimpanya?</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.DesignerScript.PartManipulationModeFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
@@ -8925,32 +8928,39 @@ Rotate Speed</source>
         <target state="translated">Membatalkan langkah terakhir…</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.DialogSave.MessageText" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.DialogSave.MessageText" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>SAVE CRAFT</source>
+        <target state="translated">SIMPAN WAHANA</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.DialogSave.NamePlaceholder" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.DialogSave.NamePlaceholder" extradata="kind=tooltip;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>CRAFT NAME</source>
+        <target state="translated">NAMA WAHANA</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.Download.Error.GenericFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.Download.Error.GenericFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Failed to download the craft.\n{0}</source>
+        <target state="translated">Gagal untuk mengunduh wahana. \n{0}</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.Download.Error.LoadFailed" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.Download.Error.LoadFailed" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>The craft failed to load.</source>
+        <target state="translated">wahana gagal untuk dimuat.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.Download.Error.NotFoundFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.Download.Error.NotFoundFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Could not find a craft with ID {0}.</source>
+        <target state="translated">Tidak bisa menemukan wahana dengan ID {0}.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Design.Download.Status.DownloadingCraft" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Design.Download.Status.DownloadingCraft" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Downloading Craft…</source>
+        <target state="translated">Mengunduh Wahana…</target>
         <note from="developer">status text</note>
       </trans-unit>
-      <trans-unit id="Design.Download.Status.DownloadingProgressFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Design.Download.Status.DownloadingProgressFormat" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>DOWNLOADING CRAFT: {0}%</source>
+        <target state="translated">MENGUNDUH WAHANA: {0}%</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Design.Download.Status.LoadingCraft" extradata="font=Primary" xml:space="preserve">
@@ -33275,7 +33285,7 @@ Current {1}: {3}</source>
       </trans-unit>
       <trans-unit id="Ui.FpsCounter.MemMono" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>MEM MONO:</source>
-        <target state="translated">MEM TNGGL:</target>
+        <target state="translated">MEM TUNGGL:</target>
         <note from="developer">FPS overlay label</note>
       </trans-unit>
       <trans-unit id="Ui.FpsCounter.MemTotal" extradata="font=Primary" xml:space="preserve" approved="no">
@@ -33300,7 +33310,7 @@ Current {1}: {3}</source>
       </trans-unit>
       <trans-unit id="Ui.FpsCounter.Os" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>OS:</source>
-        <target state="translated">SO:</target>
+        <target state="translated">OS:</target>
         <note from="developer">FPS overlay label</note>
       </trans-unit>
       <trans-unit id="Ui.FpsCounter.Ram" extradata="font=Primary" xml:space="preserve" approved="no">
@@ -33327,19 +33337,22 @@ Current {1}: {3}</source>
       </trans-unit>
       <trans-unit id="Units.Acceleration.Abbrev.FeetPerSecondSquared" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>ft/s2</source>
-        <target state="translated">Ft/s2</target>
+        <target state="translated">ft/s2</target>
         <note from="developer">acceleration unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.Acceleration.Abbrev.MetersPerSecondSquared" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Acceleration.Abbrev.MetersPerSecondSquared" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>m/s2</source>
+        <target state="translated">m/s2</target>
         <note from="developer">acceleration unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.Angle.Abbrev.Degree" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Angle.Abbrev.Degree" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>°</source>
+        <target state="translated">°</target>
         <note from="developer">angle unit symbol</note>
       </trans-unit>
-      <trans-unit id="Units.AngularVelocity.Abbrev.DegreesPerSecond" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.AngularVelocity.Abbrev.DegreesPerSecond" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>deg/s</source>
+        <target state="translated">deg/s</target>
         <note from="developer">angular velocity unit abbreviation</note>
       </trans-unit>
       <trans-unit id="Units.Coordinates.Altitude" extradata="font=Primary" xml:space="preserve" approved="no">
@@ -33357,8 +33370,9 @@ Current {1}: {3}</source>
         <target state="translated">U</target>
         <note from="developer">north hemisphere letter</note>
       </trans-unit>
-      <trans-unit id="Units.Coordinates.South" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Coordinates.South" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>S</source>
+        <target state="translated">S</target>
         <note from="developer">south hemisphere letter</note>
       </trans-unit>
       <trans-unit id="Units.Coordinates.West" extradata="font=Primary" xml:space="preserve" approved="no">
@@ -33366,24 +33380,29 @@ Current {1}: {3}</source>
         <target state="translated">B</target>
         <note from="developer">west hemisphere letter</note>
       </trans-unit>
-      <trans-unit id="Units.Density.Abbrev.GramsPerCubicMeter" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Density.Abbrev.GramsPerCubicMeter" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>g/m3</source>
+        <target state="translated">g/m3</target>
         <note from="developer">density unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.Distance.Abbrev.Foot" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Distance.Abbrev.Foot" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>ft</source>
+        <target state="translated">ft</target>
         <note from="developer">distance unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.Distance.Abbrev.FootArea" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Distance.Abbrev.FootArea" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>ft2</source>
+        <target state="translated">ft2</target>
         <note from="developer">area unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.Distance.Abbrev.Meter" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Distance.Abbrev.Meter" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>m</source>
+        <target state="translated">m</target>
         <note from="developer">distance unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.Distance.Abbrev.MeterArea" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Distance.Abbrev.MeterArea" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>m2</source>
+        <target state="translated">m2</target>
         <note from="developer">area unit abbreviation</note>
       </trans-unit>
       <trans-unit id="Units.Distance.Feet" extradata="font=Primary" xml:space="preserve" approved="no">
@@ -33406,160 +33425,199 @@ Current {1}: {3}</source>
         <target state="translated">Meter</target>
         <note from="developer">distance unit, capitalized</note>
       </trans-unit>
-      <trans-unit id="Units.Energy.Abbrev.WattHour" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Energy.Abbrev.WattHour" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Wh</source>
+        <target state="translated">Wh</target>
         <note from="developer">energy unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.Force.Abbrev.Newton" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Force.Abbrev.Newton" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>N</source>
+        <target state="translated">N</target>
         <note from="developer">force unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.Force.Abbrev.PoundForce" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Force.Abbrev.PoundForce" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>lbf</source>
+        <target state="translated">lbF</target>
         <note from="developer">force unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.Mass.Abbrev.Gram" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Mass.Abbrev.Gram" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>g</source>
+        <target state="translated">g</target>
         <note from="developer">mass unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.Mass.Abbrev.Pound" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Mass.Abbrev.Pound" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>lbs</source>
+        <target state="translated">pon</target>
         <note from="developer">mass unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.Mass.Abbrev.Tonne" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Mass.Abbrev.Tonne" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>t</source>
+        <target state="translated">t</target>
         <note from="developer">mass unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.MassFlowRate.Abbrev.GramsPerSecond" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.MassFlowRate.Abbrev.GramsPerSecond" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>g/s</source>
+        <target state="translated">g/s</target>
         <note from="developer">mass flow rate unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.MassFlowRate.Abbrev.PoundsPerSecond" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.MassFlowRate.Abbrev.PoundsPerSecond" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>lbs/s</source>
+        <target state="translated">pon/d</target>
         <note from="developer">mass flow rate unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.Memory.Abbrev.Byte" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Memory.Abbrev.Byte" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>B</source>
+        <target state="translated">B</target>
         <note from="developer">byte unit abbreviation, combined with the metric prefixes</note>
       </trans-unit>
-      <trans-unit id="Units.Memory.Abbrev.Bytes" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Memory.Abbrev.Bytes" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>bytes</source>
+        <target state="translated">Bytes</target>
         <note from="developer">memory size unit</note>
       </trans-unit>
-      <trans-unit id="Units.MetricPrefix.Centi" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.MetricPrefix.Centi" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>c</source>
+        <target state="translated">c</target>
         <note from="developer">metric prefix (hundredths)</note>
       </trans-unit>
-      <trans-unit id="Units.MetricPrefix.Giga" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.MetricPrefix.Giga" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>G</source>
+        <target state="translated">G</target>
         <note from="developer">metric prefix (billions)</note>
       </trans-unit>
-      <trans-unit id="Units.MetricPrefix.Kilo" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.MetricPrefix.Kilo" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>k</source>
+        <target state="translated">k</target>
         <note from="developer">metric prefix (thousands)</note>
       </trans-unit>
-      <trans-unit id="Units.MetricPrefix.Mega" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.MetricPrefix.Mega" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>M</source>
+        <target state="translated">M</target>
         <note from="developer">metric prefix (millions)</note>
       </trans-unit>
-      <trans-unit id="Units.MetricPrefix.Milli" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.MetricPrefix.Milli" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>m</source>
+        <target state="translated">m</target>
         <note from="developer">metric prefix (thousandths)</note>
       </trans-unit>
-      <trans-unit id="Units.Money.Abbrev.Billion" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Money.Abbrev.Billion" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>B</source>
+        <target state="translated">M</target>
         <note from="developer">money magnitude abbreviation (billions)</note>
       </trans-unit>
-      <trans-unit id="Units.Money.Abbrev.Million" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Money.Abbrev.Million" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>M</source>
+        <target state="translated">Jt</target>
         <note from="developer">money magnitude abbreviation (millions)</note>
       </trans-unit>
-      <trans-unit id="Units.Money.Abbrev.Thousand" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Money.Abbrev.Thousand" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>k</source>
+        <target state="translated">rb</target>
         <note from="developer">money magnitude abbreviation (thousands)</note>
       </trans-unit>
-      <trans-unit id="Units.Money.Symbol" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Money.Symbol" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>$</source>
+        <target state="translated">$</target>
         <note from="developer">currency symbol</note>
       </trans-unit>
-      <trans-unit id="Units.NotAvailable" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.NotAvailable" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>N/A</source>
+        <target state="translated">N/A</target>
         <note from="developer">shown when a value is not available</note>
       </trans-unit>
-      <trans-unit id="Units.Power.Abbrev.Watt" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Power.Abbrev.Watt" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>W</source>
+        <target state="translated">W</target>
         <note from="developer">power unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.Pressure.Abbrev.Pascal" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Pressure.Abbrev.Pascal" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Pa</source>
+        <target state="translated">Pa</target>
         <note from="developer">pressure unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.Ratio.Abbrev.Times" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Ratio.Abbrev.Times" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>x</source>
+        <target state="translated">x</target>
         <note from="developer">ratio multiplier suffix</note>
       </trans-unit>
-      <trans-unit id="Units.Temperature.Abbrev.Celsius" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Temperature.Abbrev.Celsius" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>°C</source>
+        <target state="translated">°C</target>
         <note from="developer">temperature unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.Temperature.Abbrev.Fahrenheit" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Temperature.Abbrev.Fahrenheit" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>°F</source>
+        <target state="translated">°F</target>
         <note from="developer">temperature unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.Time.Abbrev.Day" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Time.Abbrev.Day" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>d</source>
+        <target state="translated">hr</target>
         <note from="developer">time unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.Time.Abbrev.Hour" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Time.Abbrev.Hour" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>h</source>
+        <target state="translated">j</target>
         <note from="developer">time unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.Time.Abbrev.Minute" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Time.Abbrev.Minute" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>min</source>
+        <target state="translated">mnt</target>
         <note from="developer">time unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.Time.Abbrev.MinuteCompact" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Time.Abbrev.MinuteCompact" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>m</source>
+        <target state="translated">m</target>
         <note from="developer">time unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.Time.Abbrev.Second" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Time.Abbrev.Second" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>s</source>
+        <target state="translated">dtk</target>
         <note from="developer">time unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.Time.Abbrev.Year" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Time.Abbrev.Year" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>y</source>
+        <target state="translated">thn</target>
         <note from="developer">time unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.Time.Days" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Time.Days" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>days</source>
+        <target state="translated">hari</target>
         <note from="developer">time unit</note>
       </trans-unit>
-      <trans-unit id="Units.Time.Hours" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Time.Hours" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>hours</source>
+        <target state="translated">jam</target>
         <note from="developer">time unit</note>
       </trans-unit>
-      <trans-unit id="Units.Time.Years" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Time.Years" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>years</source>
+        <target state="translated">tahun</target>
         <note from="developer">time unit</note>
       </trans-unit>
-      <trans-unit id="Units.Torque.Abbrev.NewtonMeter" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Torque.Abbrev.NewtonMeter" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>Nm</source>
+        <target state="translated">Nm</target>
         <note from="developer">torque unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.Velocity.Abbrev.MetersPerSecond" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Velocity.Abbrev.MetersPerSecond" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>m/s</source>
+        <target state="translated">m/s</target>
         <note from="developer">velocity unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.Velocity.Abbrev.MilesPerHour" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Velocity.Abbrev.MilesPerHour" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>mph</source>
+        <target state="translated">mph</target>
         <note from="developer">velocity unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.Volume.Abbrev.Gallon" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Volume.Abbrev.Gallon" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>gal</source>
+        <target state="translated">gal</target>
         <note from="developer">volume unit abbreviation</note>
       </trans-unit>
-      <trans-unit id="Units.Volume.Abbrev.Liter" extradata="font=Primary" xml:space="preserve">
+      <trans-unit id="Units.Volume.Abbrev.Liter" extradata="font=Primary" xml:space="preserve" approved="no">
         <source>L</source>
+        <target state="translated">L</target>
         <note from="developer">volume unit abbreviation</note>
       </trans-unit>
       <trans-unit id="Upload.AccountLoginPrompt" extradata="font=Primary" xml:space="preserve">
@@ -33864,52 +33922,64 @@ To start a new game using this system, select 'New Game' in the main menu. In th
         <source>Could not find valid craft or sandbox URL in your clipboard text. Please, ensure you have the entire URL in your clipboard.</source>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Utilities.RelativeDate.AMinuteAgo" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Utilities.RelativeDate.AMinuteAgo" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>a minute ago</source>
+        <target state="translated">semenit yang lalu</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Utilities.RelativeDate.AnHourAgo" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Utilities.RelativeDate.AnHourAgo" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>an hour ago</source>
+        <target state="translated">sejam yang lalu</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Utilities.RelativeDate.DaysAgo" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Utilities.RelativeDate.DaysAgo" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>{0} days ago</source>
+        <target state="translated">{0} hari lalu</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Utilities.RelativeDate.HoursAgo" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Utilities.RelativeDate.HoursAgo" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>{0} hours ago</source>
+        <target state="translated">{0} jam yang lalu</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Utilities.RelativeDate.MinutesAgo" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Utilities.RelativeDate.MinutesAgo" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>{0} minutes ago</source>
+        <target state="translated">{0} menit yang lalu</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Utilities.RelativeDate.MonthsAgo" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Utilities.RelativeDate.MonthsAgo" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>{0} months ago</source>
+        <target state="translated">{0} bulan yang lalu</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Utilities.RelativeDate.OneMonthAgo" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Utilities.RelativeDate.OneMonthAgo" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>one month ago</source>
+        <target state="translated">satu bulan yang lalu</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Utilities.RelativeDate.OneSecondAgo" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Utilities.RelativeDate.OneSecondAgo" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>one second ago</source>
+        <target state="translated">satu detik yang lalu</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Utilities.RelativeDate.OneYearAgo" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Utilities.RelativeDate.OneYearAgo" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>one year ago</source>
+        <target state="translated">satu tahun yang lalu</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Utilities.RelativeDate.SecondsAgo" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Utilities.RelativeDate.SecondsAgo" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>{0} seconds ago</source>
+        <target state="translated">{0} detik yang lalu</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Utilities.RelativeDate.YearsAgo" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Utilities.RelativeDate.YearsAgo" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>{0} years ago</source>
+        <target state="translated">{0} tahun yang lalu</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Utilities.RelativeDate.Yesterday" extradata="font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Utilities.RelativeDate.Yesterday" extradata="font=Primary;limitless" xml:space="preserve" approved="no">
         <source>yesterday</source>
+        <target state="translated">kemarin</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Vizzy.CraftProperty.Altitude.AGL" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
@@ -33920,8 +33990,9 @@ To start a new game using this system, select 'New Game' in the main menu. In th
         <source>ASF</source>
         <note from="developer">Fits 470px at 16px. Vizzy craft property</note>
       </trans-unit>
-      <trans-unit id="Vizzy.CraftProperty.Altitude.ASL" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
+      <trans-unit id="Vizzy.CraftProperty.Altitude.ASL" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve" approved="no">
         <source>ASL</source>
+        <target state="translated">DPL</target>
         <note from="developer">Fits 470px at 16px. Vizzy craft property</note>
       </trans-unit>
       <trans-unit id="Vizzy.CraftProperty.Atmosphere.AirDensity" maxwidth="470" size-unit="pixel" extradata="font=Primary" weblate-flags="max-size:470:1,font-family:Primary,font-size:16" xml:space="preserve">
