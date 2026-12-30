@@ -11368,12 +11368,14 @@ Are you sure you want to cancel this contract?</source>
         <source>UN-REJECT</source>
         <note from="developer">Fits 150px at 16px. primary button</note>
       </trans-unit>
-      <trans-unit id="Menu.Contracts.RefreshDialog.Message" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Menu.Contracts.RefreshDialog.Message" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Would you like to refresh the current selection of contracts? This will not affect contracts that you have already accepted.</source>
+        <target state="translated">Şu anda seçili kontratları yenilemek ister misiniz? Halihazırda aktif olanları etkilemeyecektir.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
-      <trans-unit id="Menu.Contracts.RejectDialog.Message" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
+      <trans-unit id="Menu.Contracts.RejectDialog.Message" extradata="kind=toast;font=Primary;limitless" xml:space="preserve" approved="no">
         <source>Reject this contract? Rejected contracts won't be shown again, but you can un-reject them anytime by opening the context menu at the top right and toggling the Show Rejected filter.</source>
+        <target state="translated">Bu kontratı reddetmek mi istiyorsunuz? Reddedilen kontratlar tekrar gösterilmez fakat bunu sağ üstteki menüyü açıp "Reddedilenleri Göster" filtresini açarak değiştirebilirsiniz.</target>
         <note from="developer">no length limit</note>
       </trans-unit>
       <trans-unit id="Menu.Contracts.ResetDialog.Message" extradata="kind=toast;font=Primary;limitless" xml:space="preserve">
